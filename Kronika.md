@@ -1,0 +1,697 @@
+# Kronika. Historia wsi od średniowiecza do 2026 roku
+
+Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem `narzedzia/eksport.py` z pliku `index.html`.
+
+## Do 1454 · Dużo wrzosu, spalony młyn
+
+Skowarnki leżą między dwoma jeziorami, niecałe cztery kilometry na zachód od Uniechowa. Do 1945 roku nazywały się Schönwerder. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [49](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Po niemiecku brzmi to jak „piękny ostrów”, czyli kawałek lądu otoczony wodą.
+
+### Cesarz na górze
+
+Na górze niedaleko dworu ktoś znalazł srebrną rzymską monetę. Z jednej strony jest na niej głowa cesarza Antonina Piusa, który rządził w latach 138–161. Z drugiej stoi Triptolemos, bohater greckich mitów, z czarą i kłosami. [2](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=332) Do muzeum w Gdańsku oddał ją W. Winkelmann, który prowadził tutejszą gorzelnię. Pisano o tym w 1899 roku. [2](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=332)
+
+Kto zgubił albo schował monetę, nie wiadomo. Na zboczu przy jeziorze znaleziono też kamienny topór z otworem na trzonek. [1](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=64)
+
+![Moneta z góry](assets/denar1899.webp)
+
+Notatka o monecie: „znaleziona w Schönwerder, w powiecie człuchowskim, na górze niedaleko majątku”. Dalej opis obu stron. [2](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=332)
+
+### Za dużo wrzosu
+
+24 września 1356 roku w Człuchowie wielki mistrz krzyżacki Winrich von Kniprode dał te dobra Mikołajowi Soldanowi. W dokumencie stoi Nyclaus Soldans, „nasz wierny”. Dostał 34 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Miał za to stawać na wojnę jako jeden zbrojny w pancerzu z płyt. Miał też pomagać, gdy zakon budował zamki, i wtedy, gdy je burzył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Zwykłej opłaty od pługa nie płacił. Mistrz zauważył, że majątek „ma dużo wrzosowisk”. Wystarczyło mu dwadzieścia korców owsa rocznie na świętego Marcina. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Słowo „heyde” z dokumentu może też znaczyć suchy bór.
+
+![Dokument dla Soldana](assets/nadanie1356.webp)
+
+Druk z 1921 roku. W dwunastej linijce od góry: „das gut vil heyde hat”, czyli majątek ma dużo wrzosowisk. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+W spisie z 1570 roku wieś ma tylko 24 łany. Tyle samo podaje indeks do wydania krzyżackich dokumentów, inaczej niż sam dokument. Możliwe, że ktoś się pomylił przy przepisywaniu. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up) [6](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Kupione jezioro
+
+Majątek Soldana leżał nad wodą, ale jedno jezioro miał kto inny. Należało do rycerza Pawła Stangego ze [Strzeczony](https://adamzorib.github.io/strzeczona/). 27 sierpnia 1357 roku komtur potwierdził, że Stange sprzedał je Soldanowi, za zgodą i radą swojej żony Katarzyny. Jezioro nazywało się wtedy Tirzebeczin. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Które to z dwóch dzisiejszych jezior, nie wiemy.
+
+![Tirzebeczin](assets/jezioro1357.webp)
+
+Dokument komtura Henryka von Thaba w druku z 1921 roku. W szóstym wierszu pod nagłówkiem nazwa jeziora, w siódmym słowo „vorkouft”, czyli sprzedał. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Prośba o spalony młyn
+
+W 1445 roku gospodarzył tu Lorentcz. 1 czerwca jego sprawę załatwił sam wielki mistrz Konrad von Erlichshausen. Lorentcz przyszedł do niego „z pilnymi, pokornymi prośbami”. Chodziło o miejsce po młynie w jego własnej wsi. Zakon dał je kiedyś komu innemu. W ostatnich wojnach młyn spłonął i od dawna stało tam pustkowie. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Lorentcz dostał miejsce za wierną służbę. Mógł zbudować młyn o jednym kole i nic za niego nie płacić, ale tylko do śmierci. Potem młyn wracał do zakonu. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+Pisarz się przy tym pomylił. W brudnopisie nazwał wieś Schonenwald, czyli „piękny las”. Ktoś skreślił „wald” i wpisał „werder”. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+![Skreślony las](assets/mlyn1445.webp)
+
+Tekst dokumentu dla Lorentcza. W nagłówku wydawca zaznaczył, że nazwę Schonenwald poprawiono na Schonenwerder. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+## 1454–1772 · Mały kościół i wolny człowiek
+
+### Schonnewarnke
+
+W 1570 roku urzędnik spisywał podatek i zapisał wieś jako „Schonnewarnke”. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up) Brzmi to podobnie do dzisiejszej nazwy. Nazwę „Skowarnki” ogłoszono urzędowo w kwietniu 1947 roku. [49](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) Możliwe więc, że nikt jej wtedy nie wymyślił, tylko przypomniano starą. Pewności nie mamy.
+
+Wieś mieli Gerhardt i Lucas Manteufflowie. Na ich ziemi były dwa folwarki, trzej ogrodnicy i młyn o jednym kole, może ten sam, o który prosił Lorentcz. Podatek wyniósł 11 florenów i 20 groszy. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up)
+
+![Schonnewarnke](assets/pobor1570.webp)
+
+Wieś w spisie podatkowym, zapisanym po łacinie. Druk z 1911 roku. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up)
+
+### Kościół, po którym nie ma śladu
+
+Skowarnki miały kiedyś własny kościół, świętego Wawrzyńca. Długo używali go ewangelicy. Około 1650 roku dziedzic Ciecholewski oddał go katolikom. Kościół nie miał żadnego majątku. Proboszcz z Uniechowa przyjeżdżał tu z nabożeństwem tylko kilka razy w roku. [10](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=394)
+
+Spis z 1789 roku jeszcze go wymienia: dwór, folwark, młyn i katolicki kościół, a opiekunem jest kapitan von Kleist. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=351) Potem kościół znika ze źródeł. Kiedy go rozebrano i gdzie stał, nie wiemy.
+
+![Kościół w słowniku](assets/kosciol1889.webp)
+
+Hasło w *Słowniku geograficznym*. W drugiej połowie opis dawnego kościoła świętego Wawrzyńca. [10](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=394)
+
+### Połowa pól
+
+W 1570 roku chłopi uprawiali tu szesnaście łanów. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up) W 1648 roku było ich już tylko osiem. Podatek płacił pan Ciecholewski, także od młyna i od pięciu ogrodników. W 1717 roku obok niego płacili jeszcze Jan Bucholtz i pan Zychki. [9](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=23) Dlaczego ubyło połowy pól, źródła nie mówią.
+
+### Wolny człowiek
+
+W 1712 roku w sąsiednim [Uniechowie](https://adamzorib.github.io/uniechow/#pegelau) wiele gospodarstw stało pustych, bo ludzi zrujnowały wojny i podatki. Jedno z nich wziął Hans Pegelau, „wolny człowiek ze Schönwerder”. Obiecał odbudować je za własne pieniądze i płacić dwadzieścia florenów rocznie. Zapisano mu, że w każdej chwili może odejść i zagrodę sprzedać. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) To było wtedy coś warte. Większość chłopów odejść nie mogła.
+
+Po Ciecholewskich wieś wzięli Kleistowie. [8](https://polona.pl/preview/19815c4e-34c8-479b-a788-bc0562fd307a) W 1772 roku mieszkał tu Franz von Kleist. Należała do niego także część Krzemieniewa. [12](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=35)
+
+## 1772–1871 · Rodzina von Versen
+
+### Ucieczka do Barwic
+
+W styczniu 1807 roku Prusy przegrywały wojnę z Napoleonem. Od strony Czarnego nadchodziło polskie wojsko. Pan von Versen ze Skowarnek uciekł przez Szczecinek do Barwic. Razem z nim dotarł tam pan von Brun. 30 stycznia przynieśli wiadomość, że Polacy są już w Czarnem i chcą wejść na Pomorze. [16](https://www.digitale-sammlungen.de/de/view/bsb11575325?page=80)
+
+Kilka dni później do Barwic uciekali już następni. Stary kapitan von Lembcke szedł przez las nocą, wpadł do wody i zranił nogę. Burmistrz Hollatz i tak kazał mu odejść, tak jak wszystkim uciekinierom. Mieszczanom zabronił ich przyjmować, choćby na krótko. [16](https://www.digitale-sammlungen.de/de/view/bsb11575325?page=80) Czy von Versen jeszcze tam był, nie wiemy. Majątku nie stracił.
+
+### Dwaj synowie
+
+Uciekał najpewniej Johann Friedrich Gustav von Versen, były oficer dragonów i powiatowy poborca podatków. Jego syn Gustav służył w pomorskich huzarach. W 1812 roku poszedł z Napoleonem na Rosję i tam zginął. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
+
+Majątek dostał drugi syn, Karl, urodzony tutaj w 1797 roku. W styczniu 1854 roku rotmistrz von Versen ze Schönwerder, najpewniej on, został posłem do pruskiego sejmu. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272) Jego syn Heinrich urodził się tu w 1835 roku i doszedł do stopnia generała. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
+
+![Ojciec i dwaj synowie](assets/versen1899.webp)
+
+Rodzina von Versen w księdze szlacheckiej. Przy pierwszym synu dopisek: „poległ w Rosji, 1812”. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
+
+### Sąd pana ze dworu
+
+Młyn nie stał przy wsi. Na mapie z około 1800 roku widać go ponad dwa kilometry na północ, w lesie nad Szczyrą. [18](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Trzydzieści lat później miał go Carl Buchholz. Najpewniej miał długi, bo młyn wystawiono na przymusową sprzedaż. Wyceniono go na 576 talarów, 29 srebrnych groszy i 6 fenigów. Licytację wyznaczono na 12 października 1832 roku, na dziewiątą rano, we dworze. [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491)
+
+Ogłoszenie podpisał „sąd patrymonialny Schönwerder”. Tak nazywano sąd, który należał do dziedzica. Kancelarię miał w Człuchowie. [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491) Pan ze dworu był więc sąsiadem młynarza i zarazem gospodarzem jego sądu.
+
+![Młyn na sprzedaż](assets/mlyn1832.webp)
+
+Ogłoszenie z 2 sierpnia 1832 roku. Podpis na dole: „Sąd patrymonialny Schönwerder”. [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491)
+
+Młyn przetrwał. W kwietniu 1900 roku młynarz Noetzel szukał do niego czeladnika. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177) Na mapie z 1935 roku stoi tam już tylko dom. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+![Młyn w lesie](assets/mapa1800.webp)
+
+U góry, nad strumieniem, podpis „Schönwerdersche M.”, czyli młyn Schönwerder. Wieś leży niżej, przy jeziorze. [18](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg)
+
+### Goście w kościele
+
+Do 1829 roku tutejsi ewangelicy nie należeli do żadnej parafii. W kwietniu przydzielono wieś, młyn i leśniczówkę do kościoła w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/), ale tylko jako „gości”. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352) Majątek był gościem gdzie indziej, w [Bińczu](https://adamzorib.github.io/bincze/). Na stałe włączono wszystkich do Krzemieniewa dopiero w 1871 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638) Tam chodziły też do szkoły dzieci z majątku i z młyna. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
+
+## 1871–1945 · Licytacja, rzepik i drzewo
+
+### Majątek pod młotkiem
+
+W 1868 roku właścicielem był już Rudolph Holtz. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217) Holtzowie mieli gorzelnię. [30](https://www.digitale-sammlungen.de/de/view/bsb11187671?page=9) Kościołowi w Krzemieniewie dali w 1873 roku pieniądze na remont. Razem z inną rodziną podarowali mu też brązowy żyrandol i srebrny dzbanek na ołtarz. [28](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+
+Dwanaście lat później nie było już z czego dawać. Na 17 sierpnia 1885 roku, na wpół do dziesiątej rano, sąd w Debrznie wyznaczył przymusową licytację majątku Alberta Holtza: 843 hektary. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) Kto go kupił, nie wiemy.
+
+![Majątek Alberta Holtza](assets/licytacja1885.webp)
+
+Początek ogłoszenia o przymusowej licytacji 17 sierpnia 1885 roku. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829)
+
+Nazwisko z majątku jednak nie zniknęło. W 1893 roku w księdze gruntowej stał porucznik rezerwy Ludwig Holtz. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) W maju berlińska gazeta podała właściciela dóbr Ludwiga Holtza ze Schönwerder wśród zmarłych. [39](https://www.digitale-sammlungen.de/de/view/bsb11461121?page=699) Na 24 października, na jedenastą, znowu wyznaczono przymusową licytację. Tym razem we dworze. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
+
+![Drugi raz](assets/licytacja1893.webp)
+
+„W drodze przymusowej egzekucji”. Ogłoszenie z września 1893 roku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
+
+### Nauczyciel, który słuchał
+
+W 1887 roku wieś miała już własną szkołę. 42 dzieci uczył w niej Robert Krause, który miał niecałe 25 lat. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej ten sam Krause, który potem przeniósł się do [Cierzni](https://adamzorib.github.io/cierznie/#krause), wypytywał ludzi o dawne zwyczaje i wydał o nich książkę. W 1927 roku do szkoły w Skowarnkach chodziło 28 dzieci. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
+
+### Nowość spod młyna
+
+15 sierpnia 1887 roku przyjechał Robert Caspary, profesor botaniki z Królewca. Tego lata zbadał około 120 jezior i stawów w powiecie, dzień po dniu. W wąwozie przy młynie znalazł mieszańca dwóch gatunków rzepiku, rośliny o drobnych żółtych kwiatach. Zapisano, że to nowość dla Prus i wschodnich Niemiec. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+Potem poszedł nad inne jeziora, w stronę Krzemieniewa. Zobaczył tam młody las pełen ciekawych roślin. „Te młodniki to pod względem botanicznym najlepsze, co tu widziałem!”, zanotował. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Była to jedna z jego ostatnich wypraw. Zmarł 18 września, a notatki opracował kto inny. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) [67](https://de.wikipedia.org/wiki/Robert_Caspary)
+
+### Wiosna nad jeziorem
+
+Zimą, na przełomie 1888 i 1889 roku, zniknął robotnik Böse z Krzemieniewa. Pracował w lesie koło Bińcza i pewnego dnia nie wrócił. 1 maja robotnicy ze Skowarnek znaleźli jego ciało w jeziorze tuż przy wsi. Gazeta napisała, że ślady wskazują na zbrodnię: ciało najpierw zakopano, a potem wrzucono do wody. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up) Czy kogoś za to ukarano, nie wiemy.
+
+![Wiadomość z Lędyczka](assets/bose1889.webp)
+
+Gazeta z Gdańska, notatka z 2 maja 1889 roku. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
+
+### Śniadanie w lesie
+
+10 stycznia 1891 roku leśniczy Vogel siedział z robotnikami na zrębie. Jedli śniadanie. Obok stało drzewo, już trochę poluzowane. Runęło w sam środek grupy i zabiło Vogla. Jeden z robotników był tak ciężko ranny, że wątpiono, czy przeżyje. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.012.9953737/page/n1/mode/1up)
+
+![Siedem wierszy](assets/vogel1891.webp)
+
+Wiadomość z Debrzna o śmierci leśniczego Vogla, z 10 stycznia 1891 roku. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.012.9953737/page/n1/mode/1up)
+
+### Sześćset owiec
+
+W 1903 roku majątek miał 892 hektary, 638 owiec, 105 sztuk bydła, 38 koni i parową gorzelnię. Prowadził go najpewniej zarządca wyznaczony przez sąd. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W październiku 1906 roku dobra kupił od pani Bauer bank z Berlina. Takie banki dzieliły majątki na gospodarstwa. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) Tu do tego chyba nie doszło. W 1910 roku dwór miał tyle samo ziemi co przedtem. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+
+Mieszkały na niej wtedy 143 osoby. Osiemnaście z nich mówiło po polsku. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+
+### Dziewiętnaście nazwisk
+
+W indeksie list strat z I wojny światowej jest dziewiętnaście osób z dopiskiem Schönwerder w naszym powiecie. Przy czterech stoi, że nie żyją. [45](https://doi.org/10.5281/zenodo.18330751) Zwykle wpisywano miejsce urodzenia, więc część tych ludzi mogła mieszkać już gdzie indziej. Cały majątek liczył wtedy niecałe półtorej setki mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) Samych list nie oglądaliśmy, tylko ich spis.
+
+### Żuraw i czarny bocian
+
+W 1938 roku ktoś opisał dolinę Szczyry, wtedy Zierfließ. Poniżej leśniczówki wyprostowano strumień i zniknęła rzadka skalnica. Trochę wyżej dolina była jeszcze dzika. Gnieździł się tam żuraw, a czarny bocian mógł „spokojnie szukać pożywienia”. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574)
+
+O wojnie w samych Skowarnkach nie znaleźliśmy żadnej relacji.
+
+## Od 1945 · PGR, jeże i boisko
+
+### Teresa
+
+Pani Teresa pochodziła z okolic Przybyszowa na Rzeszowszczyźnie. W 1947 roku, w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja), przesiedlono ją z mamą, bratem i kuzynami w okolice Cierzni. Do Skowarnek przyszła w 1949 roku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+„W 1948 roku byli tu jeszcze Ruski. Myśmy przyjechali dopiero, gdy oni zniknęli”, opowiadała po latach. Polaków prawie nie było. Niemców zostało sporo, ale „atmosfera między nami była bardzo dobra”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+Miała szesnaście lat, gdy zaczęła pracę w PGR. Pracowała w polu kilkadziesiąt lat. Raz wyprowadziła się do [Olszanowa](https://adamzorib.github.io/olszanowo/), skąd był jej mąż. Wróciła po czterech latach. „Ciągnęło mnie do Skowarnek”, mówiła. Rodzinne strony zobaczyła znowu dopiero w lipcu 2006 roku. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+### Wszyscy w PGR
+
+W [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) pracowali tu prawie wszyscy. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) Rąk i tak brakowało. W 1971 roku dyrekcja dwa razy szukała ludzi przez gazetę: do obory, do pracy w polu, traktorzysty i pastucha. Jesienią obiecywała mieszkanie. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70990) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71265) W pochodzie pierwszomajowym w 1973 roku szła Zofia Wieczorek, która pracowała w oborze. [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72602) „Przynajmniej wszyscy pracę mieli”, wspominał Jan Guzowski, który mieszkał tu od urodzenia. Zaletę wsi widział też w czym innym: „Jak się człowiek wkurzy, zawsze można iść na ryby”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+![Stara szkoła](assets/szkola.webp)
+
+Dawna szkoła w Skowarnkach. Kto i kiedy zrobił zdjęcie, nie wiemy. Wikimedia Commons, domena publiczna. [66](https://commons.wikimedia.org/wiki/File:Skowarnki_Stara_szko%C5%82a.jpg)
+
+W grudniu 1987 roku gazeta napisała, że na osiedlu PGR otwarto sklep. Sklepy były więc już we wszystkich wsiach gminy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
+
+### Na swoim
+
+PGR zlikwidowano i ludzie stracili pracę. W 1999 roku mieszkańcy odłączyli się od Uniechowa i założyli własne sołectwo. Tłumaczyli to „poczuciem zapomnienia”. [63](https://bip.debrzno.pl/200.html?file=3787) W styczniu 2002 roku drogę z Uniechowa zasypały dwumetrowe zaspy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
+
+W 2003 roku gmina wybrała Skowarnki do programu odnowy wsi. Kilku innym sołtysom się to nie podobało. Sołtys Boboszewa chciał losowania. „My szliśmy po cierniach. Nie czekaliśmy na pieniądze gminne”, odpowiedział sołtys Krzysztof Wieczorek. W końcu inni przyjęli decyzję gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) Dwa lata później w dawnej kotłowni otwarto świetlicę. Kosztowała około stu tysięcy złotych „i mnóstwo pracy włożonej przez mieszkańców”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+
+Domy po PGR były jednak w złym stanie. Wiosną 2005 roku w jednym z nich deszcz lał się do pokoi i trzeba było podstawiać wiadra. Remont zaczął się dzień po wizycie dziennikarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783)
+
+### Jeże na eksport
+
+Przyjechał kiedyś „jakiś facet z gór” i zaproponował ludziom, że będzie sprzedawał ich koszyki. Pół wsi zaczęło wyplatać. Potem zniknął z towarem i nie zapłacił. „Zostawił jednak drut i od tego się zaczęło”, opowiadała Maria Wójcik. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+Z drutu i brzozowych gałązek robiła dziki, sowy, wiewiórki i jeże. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783) W 2002 roku jeże sprzedawano już w Szwecji. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67400) W 2003 roku wyroby Wójcików dostały 94,5 punktu na sto. Był to najlepszy wynik w konkursie, który obejmował cztery województwa. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596) Umiała posługiwać się wiertarką i piłą motorową. Mąż przywoził gałęzie, córki pomagały szyć. „Tu trzeba przecież mieć ręce jak imadła”, mówili ci, którzy spróbowali. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67400)
+
+W tym samym czasie Stanisław Michalak, dawny pracownik PGR, rzeźbił ludzi przy pracy, ptaki i zwierzęta. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558)
+
+### Sześćset pięćdziesiąte urodziny
+
+Latem 2006 roku wieś szykowała się do jubileuszu. W oknie sklepu leżał przepis na grochówkę: dziesięć kilogramów marchwi, pięć selera, kilogram soli. Sołtys pojechał po bramki, a potem po kapustę do bigosu. Dzik był już gotowy, upieczono też około trzydziestu ciast. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) Boisko zrobiono parę dni wcześniej, wspólnie. Przyszło trzydzieści albo czterdzieści osób. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+5 sierpnia padał deszcz. Turniej i tak się odbył. Wygrały Cierznie, gospodarze byli drudzy. Bawiono się do czwartej rano. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+W grudniu tego roku mieszkańcy usiedli w świetlicy do wspólnej wigilii. Były jasełka i pierogi z kapustą. Kolędy śpiewano po polsku i po ukraińsku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81647)
+
+### Dwór, szkoła, jeziora
+
+![Dwór jesienią](assets/dwor2007.webp)
+
+Fot. Saszka89, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl). [65](https://commons.wikimedia.org/wiki/File:Skowarnki_Palac.jpg)
+
+Dwór stoi do dziś w parku i jest prywatny. W dawnej szkole jest kaplica. [63](https://bip.debrzno.pl/200.html?file=3787) W jeziorach Czarnowo Duże i Czarnowo Małe żyje różanka, mała ryba pod ochroną. [63](https://bip.debrzno.pl/200.html?file=3787) W 2021 roku w Skowarnkach mieszkały 184 osoby. [64](https://pl.wikipedia.org/wiki/Skowarnki)
+
+## Kalendarium
+
+Wybierz datę, aby przejść do odpowiedniej części kroniki.
+
+**24 IX 1356** — Mikołaj Soldan dostaje 34 łany z wrzosem. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**27 VIII 1357** — Rycerz Paweł Stange sprzedaje jezioro. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1 VI 1445** — Lorentcz może odbudować spalony młyn. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+**1570** — „Schonnewarnke” ma 24 łany i młyn. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up)
+
+**1648** — Ciecholewski płaci już tylko od ośmiu łanów. [9](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=23)
+
+**1650** — Mniej więcej wtedy kościół wraca do katolików. [10](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=394)
+
+**23 IV 1712** — Hans Pegelau bierze puste gospodarstwo w Uniechowie. [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+
+**1772** — Mieszka tu Franz von Kleist. [12](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=35)
+
+**1789** — Spis wymienia jeszcze katolicki kościół. [14](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=351)
+
+**30 I 1807** — Von Versen przynosi do Barwic wiadomość o Polakach. [16](https://www.digitale-sammlungen.de/de/view/bsb11575325?page=80)
+
+**1812** — Huzar Gustav von Versen ginie w Rosji. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
+
+**6 IV 1829** — Ewangelicy zostają gośćmi kościoła w Krzemieniewie. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352)
+
+**12 X 1832** — Dzień licytacji młyna Carla Buchholza. [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491)
+
+**I 1854** — Rotmistrz von Versen zostaje posłem. [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272)
+
+**25 IV 1868** — Rudolph Holtz ogłasza zaręczyny z Emmą Gamp. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217)
+
+**1871** — Wieś i majątek na stałe w parafii Krzemieniewo. [27](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638)
+
+**17 VIII 1885** — Majątek Alberta Holtza trafia na licytację. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829)
+
+**1887** — Robert Krause uczy 42 dzieci. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up)
+
+**15 VIII 1887** — Caspary znajduje mieszańca rzepików. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+**1 V 1889** — Robotnicy znajdują w jeziorze ciało Bösego. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
+
+**10 I 1891** — Drzewo zabija leśniczego Vogla. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.012.9953737/page/n1/mode/1up)
+
+**24 X 1893** — Dzień drugiej licytacji majątku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
+
+**1899** — Muzeum pisze o rzymskiej monecie. [2](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=332)
+
+**IV 1900** — Młynarz Noetzel szuka czeladnika. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
+
+**1903** — Majątek ma 638 owiec i gorzelnię. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
+
+**X 1906** — Dobra kupuje bank z Berlina. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up)
+
+**1938** — Opis doliny Szczyry z żurawiem i czarnym bocianem. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574)
+
+**28 IV 1947** — Urzędowa nazwa: Skowarnki. [49](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e)
+
+**1949** — Do wsi przychodzi Teresa, przesiedlona dwa lata wcześniej. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+**1971** — PGR szuka ludzi do pracy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70990) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71265)
+
+**XII 1987** — Gazeta pisze o nowym sklepie na osiedlu PGR. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
+
+**1999** — Skowarnki mają własne sołectwo. [63](https://bip.debrzno.pl/200.html?file=3787)
+
+**I 2002** — Zaspy na dwa metry. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
+
+**wiosna 2003** — Spór o program odnowy wsi. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549)
+
+**XII 2003** — Najwyższa nota dla wyrobów z brzozy. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596)
+
+**10 IX 2005** — Dożynki i otwarcie świetlicy w kotłowni. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+
+**5 VIII 2006** — Wieś świętuje 650 lat. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+**XII 2006** — Wspólna wigilia i kolędy w dwóch językach. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81647)
+
+## Liczby, nazwy, osoby
+
+### Ile osób mieszkało w Skowarnkach?
+
+*Do lat dwudziestych osobny majątek*
+
+| Rok | Osoby | Co policzono |
+|---|---|---|
+| 1772 | 70 | Według pierwszego pruskiego spisu. [13](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) |
+| 1823 | 60 | Rok wydania książki. Osobno młyn 3 i leśniczówka 2. [17](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=282) |
+| 1847 | 110 | Rok wydania książki. Osobno młyn 7 i leśniczówka 8. [21](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=963) |
+| 1867 | 157 | Sam dwór. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1871 | 187 | Dwór, 17 domów. Osobno część królewska: 9 osób. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) |
+| 1885 | 204 | 19 domów. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) |
+| 1895 | 163 | 15 domów. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
+| 1905 | 138 | 12 domów. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
+| 1910 | 143 | 10 domów. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) |
+| 2008 | 164 | Dane gminy. [63](https://bip.debrzno.pl/200.html?file=3787) |
+| 2021 | 184 | Spis powszechny. [64](https://pl.wikipedia.org/wiki/Skowarnki) |
+
+### Imiona i nazwiska
+
+**Mikołaj Soldan** — dostał majątek w 1356 roku
+
+**Paweł Stange i Katarzyna** — sprzedali jezioro w 1357 roku
+
+**Lorentcz** — prosił o spalony młyn, 1445 rok
+
+**Gerhardt i Lucas Manteufflowie** — właściciele, 1570 rok
+
+**Ciecholewscy** — właściciele w XVII i na początku XVIII wieku
+
+**Jan Bucholtz i Zychki** — płacili tu podatek w 1717 roku
+
+**Hans Pegelau** — wolny człowiek, 1712 rok
+
+**Franz von Kleist** — właściciel, 1772 rok
+
+**Johann Friedrich Gustav von Versen** — właściciel, zmarł tutaj w 1821 roku
+
+**Gustav von Versen** — huzar, zginął w Rosji w 1812 roku
+
+**Karl von Versen** — rotmistrz, właściciel, najpewniej poseł
+
+**Carl Buchholz** — młynarz, 1832 rok
+
+**Rudolph, Albert i Ludwig Holtzowie** — właściciele, 1868–1893
+
+**Noetzel** — młynarz, 1900 rok
+
+**Robert Krause** — nauczyciel, 1887 rok
+
+**Robert Caspary** — botanik, był tu w 1887 roku
+
+**Böse** — robotnik z Krzemieniewa, zaginął zimą 1888/1889 roku
+
+**Vogel** — leśniczy, zginął w 1891 roku
+
+**W. Winkelmann** — prowadził gorzelnię, oddał monetę do muzeum
+
+**Jan Guzowski** — mieszkał tu od urodzenia, 2006 rok
+
+**Zofia Wieczorek** — pracowała w oborze PGR, 1973 rok
+
+**Maria i Antoni Wójcikowie** — zwierzęta z brzozowych gałązek
+
+**Stanisław Michalak** — rzeźbiarz, 2003 rok
+
+**Krzysztof Wieczorek** — sołtys w latach 2001–2006
+
+### Gdzie szukać śladów rodziny?
+
+Szukaj zestawu *Schönwerder, Kreis Schlochau*, najlepiej z dopiskiem *bei Peterswalde*, czyli koło Cierzni. Miejscowości o nazwie Schönwerder było w Niemczech wiele. Dawne dokumenty piszą też *Schonewerder*, *Schonnewarnke* i *Szonwardt*. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up) [8](https://polona.pl/preview/19815c4e-34c8-479b-a788-bc0562fd307a)
+
+Od 1874 roku urząd stanu cywilnego był w Krummensee, czyli w Krzemieniewie. [29](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Tam też należeli ewangelicy, najpierw jako goście, a od 1871 roku na stałe. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352) [27](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638) Pastor mieszkał w Lędyczku, więc warto szukać i tam. Katolicy należeli do Uniechowa. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) Prawie wszyscy mieszkańcy byli ewangelikami. W 1885 roku było tu 198 ewangelików i sześciu katolików. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
+
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
+
+### Co warto odnaleźć w domowych zbiorach?
+
+Zdjęcia z PGR, ze szkoły i z dworu, gdy mieszkali w nim ludzie. Zdjęcia z jubileuszu w 2006 roku. Zwierzęta z brzozowych gałązek. Wspomnienia o tym, jak wieś wyglądała w 1945 roku.
+
+## Mapa okolicy
+
+Dotknij punktu na mapie, aby poznać jego związek ze Skowarnkami. Możesz przełączać polskie i niemieckie podpisy.
+
+### Skowarnki (Schönwerder)
+
+Dwór, podwórze i domy robotników między dwoma jeziorami. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Krzemieniewo (Krummensee)
+
+Tu był kościół i urząd, a przed 1887 rokiem także szkoła dla dzieci z majątku. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352) [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) [29](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402)
+
+### Uniechów (Heinrichswalde)
+
+Dawna parafia. Hans Pegelau wziął tu puste gospodarstwo. Skowarnki należały do sołectwa Uniechów do 1999 roku. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up) [11](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [63](https://bip.debrzno.pl/200.html?file=3787)
+
+### Cierznie (Peterswalde)
+
+W te okolice przesiedlono w 1947 roku rodzinę pani Teresy. W 2006 roku drużyna z Cierzni wygrała turniej w Skowarnkach. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+### Leśniczówka (Schönwerder)
+
+Królewska leśniczówka Schönwerder. W 1823 roku mieszkały tu dwie osoby. [17](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=282) [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Dawny młyn (Schönwerder-Mühle)
+
+Młyn nad Szczyrą. Miejsce ustaliliśmy z porównania map z 1800 i 1935 roku, więc jest przybliżone. [18](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Dolina Szczyry (Zierfließ)
+
+W 1938 roku gnieździł się tu żuraw, a w dolinie bywał czarny bocian. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574)
+
+### Domisław (Domslaff)
+
+Wieś po drugiej stronie lasu. Ma [własną kronikę](https://adamzorib.github.io/domislaw/). [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Jezioro Garzer See (Garzer See)
+
+Jedno z jezior, które botanik Caspary zbadał 15 sierpnia 1887 roku. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+### Bińcze (Bärenwalde)
+
+Do kościoła w Bińczu należeli jako goście ludzie z majątku. W tutejszym lesie pracował zimą 1888/1889 roku robotnik Böse. [27](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638) [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
+
+**Kroniki okolicy** [Cierznie](https://adamzorib.github.io/cierznie/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Rozwory](https://adamzorib.github.io/rozwory/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Prusinowo](https://adamzorib.github.io/prusinowo/) · [Barkowo](https://adamzorib.github.io/barkowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+
+## Skowarnki na mapie z 1935 roku
+
+Zaczynamy od jeziora i idziemy przez wieś ku drogom. Dwór i jego park są prywatne.
+
+### Duże jezioro (Großer See)
+
+Dziś Czarnowo Duże. Które jezioro kupił Mikołaj Soldan w 1357 roku, nie wiemy. [63](https://bip.debrzno.pl/200.html?file=3787) [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+### Podwórze (Gutshof)
+
+Najdłuższy budynek na mapie stał na skraju podwórza, tuż przy jeziorze. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Ogród (Garten)
+
+Przez ogród płynął strumień z małego jeziora. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Domy przy drodze (Arbeiterhäuser)
+
+Najpewniej mieszkali w nich robotnicy z majątku. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) [63](https://bip.debrzno.pl/200.html?file=3787)
+
+### Małe jezioro ()
+
+Dziś Czarnowo Małe. W obu jeziorach żyje różanka, mała chroniona ryba. [63](https://bip.debrzno.pl/200.html?file=3787)
+
+### Cmentarz (Friedhof)
+
+Mały cmentarz przy małym jeziorze, zaznaczony na mapie krzyżykami. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Strumień (Bach)
+
+Płynie głębokim jarem do Szczyry. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg)
+
+### Droga do Uniechowa (Weg nach Heinrichswalde)
+
+W styczniu 2002 roku leżały na niej dwumetrowe zaspy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
+
+## Schönwerder im Kreis Schlochau
+
+Skowarnki, bis 1945 Schönwerder, liegt zwischen zwei Seen westlich von Heinrichswalde. [47](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) 1356 verlieh Hochmeister Winrich von Kniprode dem Nyclaus Soldans hier 34 Hufen. Weil das Gut „vil heyde hat“, zahlte er statt des Pflugkorns nur 20 Scheffel Hafer. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) 1570 gehörte das Dorf Gerhardt und Lucas Manteuffel, 1772 Franz von Kleist. [7](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up) [12](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=35)
+
+Um 1800 bis in die 1850er Jahre saß hier die Familie von Versen, danach Holtz. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) [23](https://www.digitale-sammlungen.de/de/view/bsb10455594?page=251) [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217) 1885 und 1893 wurde die Zwangsversteigerung des Gutes angesetzt. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) 1906 kaufte es die Landbank in Berlin. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up)
+
+Einwohner des Gutsbezirks: 187 im Jahr 1871, 204 im Jahr 1885, 138 im Jahr 1905, 143 im Jahr 1910. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+
+Zur Familienforschung: Standesamt und evangelische Kirche Krummensee. [29](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) [27](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638)
+
+## Źródła i opracowania
+
+Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego sprawdzenia” zbiera rozbieżności w datach i statystykach oraz teczki znane z opisów. W grupie niemieckiej są także indeksy niemieckich dokumentów.
+
+1. [A. Lissauer, Die prähistorischen Denkmäler der Provinz Westpreussen, 1887](https://www.digitale-sammlungen.de/de/view/bsb11470501?page=64) · DE  
+   Kamienny topór z otworem na trzonek, znaleziony na zboczu przy jeziorze. — Tekst rozpoznany maszynowo · XII 2026
+
+2. [Sprawozdanie Muzeum Prowincjonalnego w Gdańsku w drukach 22. sejmiku prowincji Prusy Zachodnie, 1899](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=332) · DE  
+   Nr 5: srebrny denar Antonina Piusa z góry niedaleko dworu, dar zarządcy gorzelni W. Winkelmanna. — Odczyt ze skanu · XII 2026
+
+3. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 58](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 73: wielki mistrz Winrych von Kniprode nadaje Mikołajowi Soldanowi 34 łany w Schonewerder, Człuchów, 24 IX 1356. — Odczyt ze skanu · XII 2026
+
+4. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 66](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 82: rycerz Paweł Stange ze Strzeczony sprzedaje Mikołajowi Soldanowi jezioro „Tirzebeczin”, 27 VIII 1357. — Odczyt ze skanu · XII 2026
+
+5. [P. Panske, Handfesten der Komturei Schlochau, 1921, nr 181](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   S. 192–193: Lorentcz z Schonenwerder dostaje dożywotnio spalone miejsce młyńskie, 1 VI 1445. — Odczyt ze skanu · XII 2026
+
+6. [P. Panske, Handfesten der Komturei Schlochau, 1921, indeks](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) · DE  
+   Schönwerder: „24 H.”, inaczej niż w tekście dokumentu. — Tekst rozpoznany maszynowo · XII 2026
+
+7. [A. Baranowski, Źródła dziejowe XXIII: Prusy Królewskie, rejestr poborowy 1570](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGDRUK048573/page/n242/mode/1up) · ŁAC  
+   S. 223, „Schonnewarnke”: 24 łany, dwa folwarki, Gerhardt i Lucas Manteuffel, trzech ogrodników, młyn o jednym kole. — Odczyt ze skanu · XII 2026
+
+8. [Rody ziem pruskich, 1927](https://polona.pl/preview/19815c4e-34c8-479b-a788-bc0562fd307a) · PL  
+   S. 174: właściciele Schönwerder: 1570 Manteuffel, 1682 („Szonwardt”) Ciecholewski, potem Kleist. — Tekst rozpoznany maszynowo · XII 2026
+
+9. [Słownik geograficzny Królestwa Polskiego, t. XII, 1892, hasło „Szonwart”](https://www.digitale-sammlungen.de/de/view/bsb11523042?page=23) · PL  
+   S. 19–20: nadanie z 1356 r. (34 włóki), jezioro „Cierbięcin (?)”, podatki Ciecholewskiego z 1648 i 1717 r. — Odczyt ze skanu · XII 2026
+
+10. [Słownik geograficzny Królestwa Polskiego, t. X, 1889, hasło „Schoenwerder”](https://www.digitale-sammlungen.de/de/view/bsb11523040?page=394) · PL  
+   S. 390–391: dobra z gorzelnią i szkołą; dawny kościół św. Wawrzyńca oddany katolikom około 1650 r., istniał jeszcze w 1766 r. — Odczyt ze skanu · XII 2026
+
+11. [Documenta Capitaneatus Slochoviensis, Fontes 28, 1935, nr 157](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) · DE  
+   S. 179: umowa Hansa Pegelaua, „ein freyer Man auß Schönwerder”, na puste gospodarstwo w Uniechowie, 23 IV 1712. — Odczyt ze skanu · XII 2026
+
+12. [G. Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=35) · DE  
+   S. 25: Franz von Kleist, ewangelik, mieszka w Schönwerder; z częścią Krzemieniewa ma 19 łanów. — Tekst rozpoznany maszynowo · XII 2026
+
+13. [G. Dabinnus, Die ländliche Bevölkerung Pommerellens im Jahre 1772, 1953, tabela](https://www.digitale-sammlungen.de/de/view/bsb00096791?page=138) · DE  
+   S. 128, nr 469: Schönwerder, F. von Kleist, 14 łanów, 70 mieszkańców. — Odczyt ze skanu · XII 2026
+
+14. [J. F. Goldbeck, Vollständige Topographie des Königreichs Preussen, cz. 2, 1789](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=351) · DE  
+   S. 203: dwór, folwark, młyn i kościół katolicki, 14 dymów, patron kapitan von Kleist. — Odczyt ze skanu · XII 2026
+
+15. [Jahrbuch des deutschen Adels, t. 3, 1899, hasło „von Versen”](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) · DE  
+   S. 705–706: trzy pokolenia Versenów w Schönwerder, 1797–1854. — Odczyt ze skanu · XII 2026
+
+16. [Monatsblätter der Gesellschaft für Pommersche Geschichte, 1895](https://www.digitale-sammlungen.de/de/view/bsb11575325?page=80) · DE  
+   S. 76: von Versen z Schönwerder przynosi do Barwic wiadomość o wojsku polskim, 30 I 1807. — Odczyt ze skanu · XII 2026
+
+17. [A. A. Mützell, Neues topographisch-statistisch-geographisches Wörterbuch des Preussischen Staats, t. 3, 1823](https://www.digitale-sammlungen.de/de/view/bsb10000948?page=282) · DE  
+   S. 274, nr 2881–2883: wieś 60 mieszkańców, młyn 3, leśniczówka 2. — Odczyt ze skanu · XII 2026
+
+18. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802: wieś nad jeziorem, dalej na północ młyn, leśniczówka i „Königl. Schönwerdersches Revier”. — Odczyt ze skanu · XII 2026
+
+19. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1829](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352) · DE  
+   Zarządzenie z 6 IV 1829: wieś, młyn i leśniczówka przydzielone jako goście do kościoła ewangelickiego w Krzemieniewie. — Odczyt ze skanu · XII 2026
+
+20. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1832](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491) · DE  
+   S. 209: przymusowa sprzedaż młyna Carla Buchholza, termin 12 X 1832 we dworze. — Odczyt ze skanu · XII 2026
+
+21. [Topographisch-statistisch-historisches Lexikon von Deutschland, 1847](https://www.digitale-sammlungen.de/de/view/bsb11416183?page=963) · DE  
+   Wieś: 16 domów i 110 mieszkańców; młyn 7; leśniczówka 8. — Tekst rozpoznany maszynowo · XII 2026
+
+22. [Magdeburgische Zeitung, 28 I 1854](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272) · DE  
+   Rotmistrz von Versen z Schönwerder wybrany do drugiej izby w okręgu Wałcz–Człuchów–Złotów. — Tekst rozpoznany maszynowo · XII 2026
+
+23. [Alphabetischer Nachweis (Adressbuch) des in den Preussischen Staaten ansässigen Adels i in., 1857](https://www.digitale-sammlungen.de/de/view/bsb10455594?page=251) · DE  
+   Właścicielka: „Frau v. Versen”. — Tekst rozpoznany maszynowo · XII 2026
+
+24. [Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) · DE  
+   S. 144–145, nr 282–284: majątek z gospodarstwem chłopskim 129 osób, królewski Abbau 14, młyn 12. — Odczyt ze skanu · XII 2026
+
+25. [Berlinische Nachrichten, 30 IV 1868](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217) · DE  
+   Zaręczyny właściciela majątku Rudolpha Holtza z Emmą Gamp z Gr. Popplow, 25 IV 1868. — Tekst rozpoznany maszynowo · XII 2026
+
+26. [Die Gemeinden und Gutsbezirke der Provinz Preussen und ihre Bevölkerung, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) · DE  
+   S. 486–487, nr 81: część królewska 9 osób. S. 490–491, nr 170: dwór 187 osób (1867: 157). — Odczyt ze skanu · XII 2026
+
+27. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1871](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638) · DE  
+   S. 150: dekret o stałym włączeniu wsi, leśniczówki i majątku do kościoła ewangelickiego w Krzemieniewie. — Odczyt ze skanu · XII 2026
+
+28. [Przewodnik po dziedzictwie ewangelickim: Krzemieniewo](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) · PL  
+   Holtzowie ze Skowarnek wspierają kościół w Krzemieniewie, 1873. — Opracowanie wtórne · odczyt XII 2026
+
+29. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) · DE  
+   Dwór i obręb leśny w urzędzie stanu cywilnego Krummensee. — Tekst rozpoznany maszynowo · XII 2026
+
+30. [Adressbuch aller Länder der Erde, 1874](https://www.digitale-sammlungen.de/de/view/bsb11187671?page=9) · DE  
+   Holtz w spisie gorzelni powiatu człuchowskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+31. [Oeffentlicher Anzeiger, dodatek do Amtsblatt der Kgl. Regierung zu Marienwerder, 1885](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) · DE  
+   S. 587, nr 102: przymusowa licytacja majątku Alberta Holtza, Debrzno, 17 VIII 1885. — Odczyt ze skanu · XII 2026
+
+32. [Gemeindelexikon für die Provinz Westpreussen (spis z 1 XII 1885), 1887](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) · DE  
+   S. 164–165, nr 135: 892 ha, 19 domów, 204 osoby. — Odczyt ze skanu · XII 2026
+
+33. [Wykaz szkół ludowych prowincji Prusy Zachodnie, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) · DE  
+   S. 84, nr 38: szkoła jednoklasowa, 42 uczniów, nauczyciel Robert Krause, patron Holz. — Odczyt ze skanu · XII 2026
+
+34. [Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1889](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) · DE  
+   S. 89: wyprawa R. Caspary’ego nad jeziora w Schönwerder, 15 VIII 1887. — Odczyt ze skanu · XII 2026
+
+35. [Danziger Zeitung nr 17663, 3 V 1889](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up) · DE  
+   Korespondencja z Lędyczka z 2 V: zwłoki robotnika Bösego w jeziorze przy Schönwerder. — Odczyt ze skanu · XII 2026
+
+36. [Altpreussische Zeitung nr 12, 15 I 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.012.9953737/page/n1/mode/1up) · DE  
+   Leśniczy Vogel zabity przez drzewo w czasie śniadania, 10 I 1891. — Odczyt ze skanu · XII 2026
+
+37. [Der Gesellige nr 209, 6 IX 1893, ogłoszenia](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) · DE  
+   Przymusowa licytacja majątku Ludwiga Holtza, porucznika rezerwy: 24 X 1893, godz. 11, we dworze. — Odczyt ze skanu · XII 2026
+
+38. [Der Gesellige nr 78, 3 IV 1900, ogłoszenia](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177) · DE  
+   E. Noetzel z młyna Schönwerder szuka czeladnika młynarskiego. — Tekst rozpoznany maszynowo · XII 2026
+
+39. [Berliner Börsen-Courier nr 245, 28 V 1893, dodatek](https://www.digitale-sammlungen.de/de/view/bsb11461121?page=699) · DE  
+   Właściciel dóbr Ludwig Holtz (Schönwerder) w rubryce zgonów. — Odczyt ze skanu · XII 2026
+
+40. [Gemeindelexikon für die Provinz Westpreussen (spis z 2 XII 1895), 1898](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) · DE  
+   S. 162–163, nr 135: 891,7 ha, 15 domów, 163 osoby. — Odczyt ze skanu · XII 2026
+
+41. [Westpreußisches Güter-Adreßbuch, 1903](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) · DE  
+   S. 146–147: 892 ha, 38 koni, 638 owiec, gorzelnia parowa; właściciel Blume, zarządca przymusowy Wolf. — Odczyt ze skanu · XII 2026
+
+42. [Gemeindelexikon für die Provinz Westpreußen (spis z 1 XII 1905), 1908](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) · DE  
+   S. 116–117, nr 137: 12 domów, 138 osób. — Odczyt ze skanu · XII 2026
+
+43. [Thorner Zeitung, 16 X 1906](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) · DE  
+   Landbank w Berlinie kupuje majątek od pani Bauer, 3530 mórg. — Odczyt ze skanu · XII 2026
+
+44. [Gemeindelexikon, spis z 1 XII 1910](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) · DE  
+   S. 56–57, nr 137: 10 domów i jedno inne pomieszczenie, 143 osoby. — Odczyt ze skanu · XII 2026
+
+45. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks list strat: 23 wpisy z miejscem „Schönwerder, Schlochau”, 19 osób, 4 zabitych. Druku list nie oglądano. — Opracowanie wtórne · odczyt XII 2026
+
+46. [Statystyka szkół ludowych, stan z 1 V 1927](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up) · DE  
+   S. 77, nr 383: szkoła ewangelicka, 1 klasa, 28 dzieci. — Odczyt ze skanu · XII 2026
+
+47. [Topographische Karte 1∶25 000, arkusze 2468 Peterswalde i 2368 Ruthenberg, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2468_Peterswalde_1935.jpg) · MAPA  
+   Dwór między dwoma jeziorami; dwa kilometry na północ dom „zu Schönwerder” nad Zierfließ i leśniczówka „F. Schönwerder”. — Odczyt ze skanu · XII 2026
+
+48. [Heimat-Kalender für den Kreis Deutsch Krone, 1938](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574) · DE  
+   S. 99–100: dolina Zierfließ przy Schönwerder: żuraw, bocian czarny, zniszczona skalnica. — Tekst rozpoznany maszynowo · XII 2026
+
+49. [Szczeciński Dziennik Wojewódzki 1947, nr 7](https://polona.pl/preview/c6677c81-d420-493b-9dfc-976a86b5c07e) · PL  
+   S. 15: urzędowe nazwy „Skowarnki” i „Skowarnki, leśn.”, 28 IV 1947. — Tekst rozpoznany maszynowo · XII 2026
+
+50. [Głos Słupski nr 152, 1 VI 1971, ogłoszenia](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70990) · PL  
+   PGR szuka osoby do obory wydojowej i rodziny do produkcji roślinnej. — Tekst rozpoznany maszynowo · XII 2026
+
+51. [Głos Słupski nr 279, XI 1971, ogłoszenia](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71265) · PL  
+   PGR szuka dwóch rodzin do pracy w polu, traktorzysty i pastucha, zapewnia mieszkanie. — Tekst rozpoznany maszynowo · XII 2026
+
+52. [Głos Słupski nr 122, V 1973](https://bibliotekacyfrowa.eu/dlibra/publication/edition/72602) · PL  
+   Pracownica obory PGR Skowarnki w pochodzie pierwszomajowym. — Tekst rozpoznany maszynowo · XII 2026
+
+53. [Głos Pomorza nr 301, XII 1987](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848) · PL  
+   GS otwiera sklep na osiedlu PGR w Skowarnkach. — Tekst rozpoznany maszynowo · XII 2026
+
+54. [Dziennik Człuchowski, 25 I 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387) · PL  
+   Dwumetrowe zaspy na drodze Uniechów–Skowarnki. — Tekst rozpoznany maszynowo · XII 2026
+
+55. [Dziennik Człuchowski, 14 VI 2002](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67400) · PL  
+   Zwierzęta z brzozowych gałązek rodziny Wójcików. — Tekst rozpoznany maszynowo · XII 2026
+
+56. [Dziennik Człuchowski, 2 V 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) · PL  
+   Spór na sesji o wybór Skowarnek do programu odnowy wsi. — Tekst rozpoznany maszynowo · XII 2026
+
+57. [Dziennik Człuchowski, 6 VI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558) · PL  
+   Wystawa rzeźb Stanisława Michalaka. — Tekst rozpoznany maszynowo · XII 2026
+
+58. [Dziennik Człuchowski, 19 XII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596) · PL  
+   Wyroby z brzozy: 94,5 punktu, najlepszy wynik konkursu na markę lokalną. — Tekst rozpoznany maszynowo · XII 2026
+
+59. [Dziennik Człuchowski, 20 V 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783) · PL  
+   Przeciekający dach domu po PGR; certyfikaty Cepelii. — Tekst rozpoznany maszynowo · XII 2026
+
+60. [Dziennik Człuchowski, 16 IX 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) · PL  
+   Dożynki gminne i otwarcie świetlicy w dawnej kotłowni, 10 IX 2005 (dzień według zapowiedzi w numerze z 9 IX). — Tekst rozpoznany maszynowo · XII 2026
+
+61. [Dziennik Człuchowski, 11 VIII 2006: „Wieś inna niż wszystkie”](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) · PL  
+   650-lecie wsi, wspomnienia mieszkańców, stan pałacyku i cmentarza. — Tekst rozpoznany maszynowo · XII 2026
+
+62. [Dziennik Człuchowski, 22 XII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81647) · PL  
+   Wspólna wigilia z kolędami po polsku i ukraińsku. — Tekst rozpoznany maszynowo · XII 2026
+
+63. [Plan odnowy miejscowości Skowarnki na lata 2009–2016, Miasto i Gmina Debrzno, VI 2009](https://bip.debrzno.pl/200.html?file=3787) · PL  
+   Położenie, ludność, sołectwo od 1999 r., dwór, szkoła, cmentarz, przyroda. — Sprawdzono ze źródłem · XII 2026
+
+64. [Skowarnki, Wikipedia](https://pl.wikipedia.org/wiki/Skowarnki) · PL  
+   Współrzędne z państwowego rejestru nazw, 184 mieszkańców w spisie z 2021 r. — Opracowanie wtórne · odczyt XII 2026
+
+65. [Dwór w Skowarnkach, fot. Saszka89, 2007](https://commons.wikimedia.org/wiki/File:Skowarnki_Palac.jpg) · PL  
+   Wikimedia Commons, licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
+
+66. [Stara szkoła w Skowarnkach, zdjęcie bez daty](https://commons.wikimedia.org/wiki/File:Skowarnki_Stara_szko%C5%82a.jpg) · PL  
+   Wikimedia Commons, oznaczone jako domena publiczna. — Sprawdzono ze źródłem · XII 2026
+
+67. [Wikipedia (niemiecka): Robert Caspary](https://de.wikipedia.org/wiki/Robert_Caspary) · DE  
+   Data i miejsce śmierci: 18 września 1887 roku, Illowo. — Opracowanie wtórne · odczyt XII 2026
+
+68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+   Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+## O opracowaniu
+
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Artykuły z gazet po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1911–1946 wiemy bardzo mało. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
