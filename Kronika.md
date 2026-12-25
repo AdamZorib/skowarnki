@@ -146,6 +146,8 @@ W 1887 roku wieś miała już własną szkołę. 42 dzieci uczył w niej Robe
 
 Potem poszedł nad inne jeziora, w stronę Krzemieniewa. Zobaczył tam młody las pełen ciekawych roślin. „Te młodniki to pod względem botanicznym najlepsze, co tu widziałem!”, zanotował. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Była to jedna z jego ostatnich wypraw. Zmarł 18 września, a notatki opracował kto inny. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) [67](https://de.wikipedia.org/wiki/Robert_Caspary)
 
+W 1891 roku opisano jeszcze jedno jezioro przy wsi, Barschsee, czyli Okoniowe. Miało pięć hektarów i sześć metrów głębokości. Leżało w sosnowym lesie i należało do państwa. Rosły w nim żółte grążele, a oprócz okoni żyły szczupaki, liny, karasie i raki. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
 ### Wiosna nad jeziorem
 
 Zimą, na przełomie 1888 i 1889 roku, zniknął robotnik Böse z Krzemieniewa. Pracował w lesie koło Bińcza i pewnego dnia nie wrócił. 1 maja robotnicy ze Skowarnek znaleźli jego ciało w jeziorze tuż przy wsi. Gazeta napisała, że ślady wskazują na zbrodnię: ciało najpierw zakopano, a potem wrzucono do wody. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up) Czy kogoś za to ukarano, nie wiemy.
@@ -691,6 +693,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+69. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) · DE  
+   S. 118: Barschsee koło Schönwerder. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
