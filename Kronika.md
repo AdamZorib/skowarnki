@@ -122,9 +122,9 @@ Do 1829 roku tutejsi ewangelicy nie należeli do żadnej parafii. W kwietniu p
 
 ### Majątek pod młotkiem
 
-W 1868 roku właścicielem był już Rudolph Holtz. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217) Holtzowie mieli gorzelnię. [30](https://www.digitale-sammlungen.de/de/view/bsb11187671?page=9) Kościołowi w Krzemieniewie dali w 1873 roku pieniądze na remont. Razem z inną rodziną podarowali mu też brązowy żyrandol i srebrny dzbanek na ołtarz. [28](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
+W 1868 roku właścicielem był już Rudolph Holtz. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217) Holtzowie mieli gorzelnię. [30](https://www.digitale-sammlungen.de/de/view/bsb11187671?page=9) Kościołowi w Krzemieniewie dali w 1873 roku pieniądze na remont. Razem z inną rodziną podarowali mu też brązowy żyrandol i srebrny dzbanek na ołtarz. [28](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) Obok dworu istniała jeszcze osobna, maleńka gmina. W 1871 roku był to jeden dom i dziewięć osób. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) W listopadzie 1874 roku król zgodził się połączyć ją z dworem. [70](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=455)
 
-Dwanaście lat później nie było już z czego dawać. Na 17 sierpnia 1885 roku, na wpół do dziesiątej rano, sąd w [Debrznie](https://adamzorib.github.io/debrzno/) wyznaczył przymusową licytację majątku Alberta Holtza: 843 hektary. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) Kto go kupił, nie wiemy.
+Dwanaście lat po tych darach nie było już z czego dawać. Na 17 sierpnia 1885 roku, na wpół do dziesiątej rano, sąd w [Debrznie](https://adamzorib.github.io/debrzno/) wyznaczył przymusową licytację majątku Alberta Holtza: 843 hektary. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) Kto go kupił, nie wiemy.
 
 ![Majątek Alberta Holtza](assets/licytacja1885.webp)
 
@@ -696,6 +696,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 69. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) · DE  
    S. 118: Barschsee koło Schönwerder. — Odczyt ze skanu · XII 2026
+
+70. [Amtsblatt der Regierung zu Marienwerder, XII 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=455) · DE  
+   Obwieszczenie z 25 listopada 1874 roku: 11 listopada król zgodził się połączyć gminę Schönwerder w powiecie człuchowskim z obszarem dworskim. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
