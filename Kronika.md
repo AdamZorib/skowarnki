@@ -124,7 +124,7 @@ Do 1829 roku tutejsi ewangelicy nie należeli do żadnej parafii. W kwietniu p
 
 W 1868 roku właścicielem był już Rudolph Holtz. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217) Holtzowie mieli gorzelnię. [30](https://www.digitale-sammlungen.de/de/view/bsb11187671?page=9) Kościołowi w Krzemieniewie dali w 1873 roku pieniądze na remont. Razem z inną rodziną podarowali mu też brązowy żyrandol i srebrny dzbanek na ołtarz. [28](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) Obok dworu istniała jeszcze osobna, maleńka gmina. W 1871 roku był to jeden dom i dziewięć osób. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) W listopadzie 1874 roku król zgodził się połączyć ją z dworem. [70](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=455)
 
-Dwanaście lat po tych darach nie było już z czego dawać. Na 17 sierpnia 1885 roku, na wpół do dziesiątej rano, sąd w [Debrznie](https://adamzorib.github.io/debrzno/) wyznaczył przymusową licytację majątku Alberta Holtza: 843 hektary. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) Kto go kupił, nie wiemy.
+Dwanaście lat po tych darach nie było już z czego dawać. Na 17 sierpnia 1885 roku, na wpół do dziesiątej rano, sąd w Debrznie wyznaczył przymusową licytację majątku Alberta Holtza: 843 hektary. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) Kto go kupił, nie wiemy.
 
 ![Majątek Alberta Holtza](assets/licytacja1885.webp)
 
@@ -164,9 +164,21 @@ Gazeta z Gdańska, notatka z 2 maja 1889 roku. [35](https://archive.org/detai
 
 Wiadomość z Debrzna o śmierci leśniczego Vogla, z 10 stycznia 1891 roku. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.012.9953737/page/n1/mode/1up)
 
+### Cztery kare konie
+
+2 września 1891 roku na manewry w tej okolicy przyjechał koleją książę Albrecht pruski. Rządził wtedy Brunszwikiem. Wysiadł w [Bińczu](https://adamzorib.github.io/bincze/), zjadł śniadanie i z generałem von Winterem wsiadł do odświętnego powozu. Ciągnęły go cztery kare konie. Pojechali do Schönwerder, na paradę wojska. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2) Jak wyglądała, gazeta nie napisała.
+
+Pan Holtz wydzierżawił tu wojsku na dziesięć lat plac ćwiczeń. We wrześniu 1891 roku miała na nim ćwiczyć cała brygada, czyli kilka tysięcy ludzi. Jedzenie dla żołnierzy i koni kupowano w [Debrznie](https://adamzorib.github.io/debrzno/). Tak mocno podrożało, że podniosły się nawet ceny stancji. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) Dwa lata później wyznaczono przymusową licytację majątku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) Jak długo wojsko tu ćwiczyło, nie wiemy.
+
+### Zakaz targów
+
+W listopadzie 1897 roku bydło w majątku zachorowało na pryszczycę, zaraźliwą chorobę pyska i racic. Na dworcu w [Bińczu](https://adamzorib.github.io/bincze/) nie wolno było ładować do wagonów krów, owiec i świń, a w Debrznie odwołano targ. Zwierząt nie wolno też było pędzić na cotygodniowe targi w Debrznie i [Lędyczku](https://adamzorib.github.io/ledyczek/). [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) W lipcu 1898 roku choroba wróciła. Znowu zakazano pędzić zwierzęta na targi w Lędyczku i Debrznie. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4)
+
+Na początku sierpnia 1898 roku gazeta podała, że w szkole w Schönwerder jest wolne miejsce. Był tam tylko jeden nauczyciel. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n4)
+
 ### Sześćset owiec
 
-W 1903 roku majątek miał 892 hektary, 638 owiec, 105 sztuk bydła, 38 koni i parową gorzelnię. Prowadził go najpewniej zarządca wyznaczony przez sąd. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W październiku 1906 roku dobra kupił od pani Bauer bank z Berlina. Takie banki dzieliły majątki na gospodarstwa. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) Tu do tego chyba nie doszło. W 1910 roku dwór miał tyle samo ziemi co przedtem. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+W 1903 roku majątek miał 892 hektary, 638 owiec, 105 sztuk bydła, 38 koni i parową gorzelnię. Prowadził go najpewniej zarządca wyznaczony przez sąd. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W czerwcu 1905 roku Karl Bauer kupił majątek Schönwerder za 466 500 marek. Wcześniej należał do prawnika nazwiskiem Calow. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) Gazeta napisała, że majątek leży koło Lipki. Najpewniej chodziło jednak o Skowarnki, bo rok później sprzedawała je pani Bauer. W październiku 1906 roku tutejsze dobra kupił od pani Bauer bank z Berlina. Takie banki dzieliły majątki na gospodarstwa. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) Tu do tego chyba nie doszło. W 1910 roku dwór miał tyle samo ziemi co przedtem. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
 
 Mieszkały na niej wtedy 143 osoby. Osiemnaście z nich mówiło po polsku. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
 
@@ -278,13 +290,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 I 1891** — Drzewo zabija leśniczego Vogla. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.012.9953737/page/n1/mode/1up)
 
+**2 IX 1891** — Książę Albrecht pruski przyjeżdża tu na paradę wojska. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2)
+
 **24 X 1893** — Dzień drugiej licytacji majątku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
+
+**XI 1897** — Pryszczyca w majątku. Zakaz ładowania bydła na dworcu w Bińczu. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4)
 
 **1899** — Muzeum pisze o rzymskiej monecie. [2](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=332)
 
 **IV 1900** — Młynarz Noetzel szuka czeladnika. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
 
 **1903** — Majątek ma 638 owiec i gorzelnię. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
+
+**VI 1905** — Karl Bauer kupuje majątek, najpewniej ten. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2)
 
 **X 1906** — Dobra kupuje bank z Berlina. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up)
 
@@ -699,6 +717,24 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 70. [Amtsblatt der Regierung zu Marienwerder, XII 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=455) · DE  
    Obwieszczenie z 25 listopada 1874 roku: 11 listopada król zgodził się połączyć gminę Schönwerder w powiecie człuchowskim z obszarem dworskim. — Tekst rozpoznany maszynowo · XII 2026
+
+71. [„Der Gesellige”, Grudziądz, nr 206, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2) · DE  
+   Wiadomość z Hammersteinu z 2 września: książę Albrecht jedzie na paradę — Odczyt ze skanu · XII 2026
+
+72. [„Der Gesellige”, Grudziądz, nr 162, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4) · DE  
+   Wiadomość z lipca 1898: pryszczyca w majątku Schönwerder, powiat człuchowski — Odczyt ze skanu · XII 2026
+
+73. [„Der Gesellige”, Grudziądz, nr 271, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) · DE  
+   Wiadomość z listopada 1897: pryszczyca w majątku Schönwerder, powiat człuchowski — Odczyt ze skanu · XII 2026
+
+74. [„Der Gesellige”, Grudziądz, nr 179, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n4) · DE  
+   Lista wolnych posad nauczycielskich, sierpień 1898 — Odczyt ze skanu · XII 2026
+
+75. [„Thorner Zeitung”, nr 154, 4 lipca 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) · DE  
+   Sprzedaż majątku Schönwerder panu Karlowi Bauerowi — Odczyt ze skanu · XII 2026
+
+76. [„Der Gesellige”, Grudziądz, nr 204, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) · DE  
+   Wiadomość z Debrzna z 31 sierpnia: plac ćwiczeń w Schönwerder — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
