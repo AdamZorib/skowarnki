@@ -124,7 +124,7 @@ Do 1829 roku tutejsi ewangelicy nie należeli do żadnej parafii. W kwietniu p
 
 W 1868 roku właścicielem był już Rudolph Holtz. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217) Holtzowie mieli gorzelnię. [30](https://www.digitale-sammlungen.de/de/view/bsb11187671?page=9) Kościołowi w Krzemieniewie dali w 1873 roku pieniądze na remont. Razem z inną rodziną podarowali mu też brązowy żyrandol i srebrny dzbanek na ołtarz. [28](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html)
 
-Dwanaście lat później nie było już z czego dawać. Na 17 sierpnia 1885 roku, na wpół do dziesiątej rano, sąd w Debrznie wyznaczył przymusową licytację majątku Alberta Holtza: 843 hektary. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) Kto go kupił, nie wiemy.
+Dwanaście lat później nie było już z czego dawać. Na 17 sierpnia 1885 roku, na wpół do dziesiątej rano, sąd w [Debrznie](https://adamzorib.github.io/debrzno/) wyznaczył przymusową licytację majątku Alberta Holtza: 843 hektary. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) Kto go kupił, nie wiemy.
 
 ![Majątek Alberta Holtza](assets/licytacja1885.webp)
 
