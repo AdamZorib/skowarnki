@@ -18,7 +18,7 @@ Notatka o monecie: „znaleziona w Schönwerder, w powiecie człuchowskim, na
 
 ### Za dużo wrzosu
 
-24 września 1356 roku w Człuchowie wielki mistrz krzyżacki Winrich von Kniprode dał te dobra Mikołajowi Soldanowi. W dokumencie stoi Nyclaus Soldans, „nasz wierny”. Dostał 34 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Miał za to stawać na wojnę jako jeden zbrojny w pancerzu z płyt. Miał też pomagać, gdy zakon budował zamki, i wtedy, gdy je burzył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+24 września 1356 roku w [Człuchowie](https://adamzorib.github.io/czluchow/) wielki mistrz krzyżacki Winrich von Kniprode dał te dobra Mikołajowi Soldanowi. W dokumencie stoi Nyclaus Soldans, „nasz wierny”. Dostał 34 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Miał za to stawać na wojnę jako jeden zbrojny w pancerzu z płyt. Miał też pomagać, gdy zakon budował zamki, i wtedy, gdy je burzył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 Zwykłej opłaty od pługa nie płacił. Mistrz zauważył, że majątek „ma dużo wrzosowisk”. Wystarczyło mu dwadzieścia korców owsa rocznie na świętego Marcina. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Słowo „heyde” z dokumentu może też znaczyć suchy bór.
 
