@@ -130,7 +130,7 @@ Dwanaście lat po tych darach nie było już z czego dawać. Na 17 sierpnia 188
 
 Początek ogłoszenia o przymusowej licytacji 17 sierpnia 1885 roku. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829)
 
-Nazwisko z majątku jednak nie zniknęło. W 1893 roku w księdze gruntowej stał porucznik rezerwy Ludwig Holtz. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) W maju berlińska gazeta podała właściciela dóbr Ludwiga Holtza ze Schönwerder wśród zmarłych. [39](https://www.digitale-sammlungen.de/de/view/bsb11461121?page=699) Na 24 października, na jedenastą, znowu wyznaczono przymusową licytację. Tym razem we dworze. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
+Nazwisko z majątku jednak nie zniknęło. W 1893 roku w księdze gruntowej stał porucznik rezerwy Ludwig Holtz. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) W maju berlińska gazeta podała właściciela dóbr Ludwiga Holtza ze Schönwerder wśród zmarłych. [39](https://www.digitale-sammlungen.de/de/view/bsb11461121?page=699) Na 25 września komornik z Debrzna zapowiedział tu sprzedaż tego, co po nim zostało: mebli, łóżek, bielizny i żelaznej szafy na pieniądze. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_225_246297/page/n6) Na 24 października, na jedenastą, znowu wyznaczono przymusową licytację. Tym razem we dworze. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
 
 ![Drugi raz](assets/licytacja1893.webp)
 
@@ -735,6 +735,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 76. [„Der Gesellige”, Grudziądz, nr 204, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) · DE  
    Wiadomość z Debrzna z 31 sierpnia: plac ćwiczeń w Schönwerder — Odczyt ze skanu · XII 2026
+
+77. [„Der Gesellige”, Grudziądz, nr 225, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_225_246297/page/n6) · DE  
+   Ogłoszenie komornika z Debrzna z 22 września: rzeczy po poruczniku Holtzu — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
