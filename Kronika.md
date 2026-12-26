@@ -156,6 +156,10 @@ Nazwisko z majątku jednak nie zniknęło. W 1893 roku w księdze gruntowej 
 
 W 1887 roku wieś miała już własną szkołę. 42 dzieci uczył w niej Robert Krause, który miał niecałe 25 lat. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up) To najpewniej ten sam Krause, który potem przeniósł się do [Cierzni](https://adamzorib.github.io/cierznie/#krause), wypytywał ludzi o dawne zwyczaje i wydał o nich książkę. W 1927 roku do szkoły w Skowarnkach chodziło 28 dzieci. [46](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n84/mode/1up)
 
+### Wykupione pastwisko
+
+Dwór albo młyn w Schönwerder, dzisiejszych Skowarnkach, miał prawo paść zwierzęta w lasach królewskich. W kwietniu 1887 roku urząd ogłosił, że to prawo zostanie wykupione. Kto miał w tej sprawie coś do powiedzenia, musiał się zgłosić do 1 lipca. To samo dotyczyło miasta [Lędyczek](https://adamzorib.github.io/ledyczek/) i gospodarzy z [Krzemieniewa](https://adamzorib.github.io/krzemieniewo/) i [Sierpowa](https://adamzorib.github.io/sierpowo/). Ile zapłacono, ogłoszenie nie podaje. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
+
 ### Nowość spod młyna
 
 15 sierpnia 1887 roku przyjechał Robert Caspary, profesor botaniki z Królewca. Tego lata zbadał około 120 jezior i stawów w powiecie, dzień po dniu. W wąwozie przy młynie znalazł mieszańca dwóch gatunków rzepiku, rośliny o drobnych żółtych kwiatach. Zapisano, że to nowość dla Prus i wschodnich Niemiec. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
@@ -206,7 +210,7 @@ Pod koniec sierpnia rower wciąż był na sprzedaż, za tyle samo. Tym razem Gr�
 
 ### Zakaz targów
 
-W listopadzie 1897 roku bydło w majątku zachorowało na pryszczycę, zaraźliwą chorobę pyska i racic. Na dworcu w [Bińczu](https://adamzorib.github.io/bincze/) nie wolno było ładować do wagonów krów, owiec i świń, a w Debrznie odwołano targ. Zwierząt nie wolno też było pędzić na cotygodniowe targi w Debrznie i [Lędyczku](https://adamzorib.github.io/ledyczek/). [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) W lipcu 1898 roku choroba wróciła. Znowu zakazano pędzić zwierzęta na targi w Lędyczku i Debrznie. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4)
+W listopadzie 1897 roku bydło w majątku zachorowało na pryszczycę, zaraźliwą chorobę pyska i racic. Na dworcu w [Bińczu](https://adamzorib.github.io/bincze/) nie wolno było ładować do wagonów krów, owiec i świń, a w Debrznie odwołano targ. Zwierząt nie wolno też było pędzić na cotygodniowe targi w Debrznie i Lędyczku. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) W lipcu 1898 roku choroba wróciła. Znowu zakazano pędzić zwierzęta na targi w Lędyczku i Debrznie. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4)
 
 Na początku sierpnia 1898 roku gazeta podała, że w szkole w Schönwerder jest wolne miejsce. Był tam tylko jeden nauczyciel. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n4) W wykazie z listopada 1900 roku posada jest nadal jedna. Przy wsi wpisano oba wyznania. [84](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560)
 
@@ -383,6 +387,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **17 VIII 1885** — Majątek Alberta Holtza trafia na licytację. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829)
 
 **1887** — Robert Krause uczy 42 dzieci. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up)
+
+**23 IV 1887** — Urząd zapowiada wykup prawa wypasu w lasach królewskich. [122](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14)
 
 **15 VIII 1887** — Caspary znajduje mieszańca rzepików. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
@@ -1007,6 +1013,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 121. [Głos Słupski, nr 55, 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
    Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Deutscher Reichsanzeiger, 23 IV 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) · DE  
+   S. 14, ogłoszenie rejencji: wykup prawa wypasu w lasach królewskich, między innymi dworu albo młyna w Schönwerder. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
