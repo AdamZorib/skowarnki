@@ -228,13 +228,19 @@ We wrześniu 1908 roku gazeta podała, że majątek kupił Paech, porucznik rez
 
 W sierpniu 1913 roku gazeta podała, że majątek kupił Neitzke. Zapłacił 900 000 marek za 3000 mórg. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
 
+W grudniu 1917 roku gazeta z Torunia pisała, że w powiecie człuchowskim majątki wciąż zmieniają właścicieli. Niektóre przeszły już w trzecie i czwarte ręce, a ceny ciągle rosły. Wśród sprzedanych wymieniła Skowarnki. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285) Kto je kupił, nie podała. We wrześniu 1918 roku ogłoszenie dworu podpisał już „zarząd dóbr Kaestnera”. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9)
+
 ### Dziewiętnaście nazwisk
 
 W indeksie list strat z I wojny światowej jest dziewiętnaście osób z dopiskiem Schönwerder w naszym powiecie. Przy czterech stoi, że nie żyją. [45](https://doi.org/10.5281/zenodo.18330751) Zwykle wpisywano miejsce urodzenia, więc część tych ludzi mogła mieszkać już gdzie indziej. Cały majątek liczył wtedy niecałe półtorej setki mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) Samych list nie oglądaliśmy, tylko ich spis.
 
 ### Kieszonkowe za żniwa
 
-Pod koniec wojny i zaraz po niej dwór w Skowarnkach stale szukał rąk do pracy. W sierpniu 1918 roku potrzebował fachowca, który uporządkuje 200 mórg łąk nad rzeką. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLIP2CDD7B2RG2Q3YDEKU747ASWOLNU3?issuepage=6) We wrześniu szukał pługa parowego, żeby zaorać około 1000 mórg. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) W styczniu 1919 roku chciał zatrudnić przodownika z całą grupą: dwadzieścia dziewcząt, sześciu mężczyzn i czterech chłopaków. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XCG2WDSL26F6DM7Q5D6PKCXCUUCR3B4?issuepage=4)
+Pod koniec wojny i zaraz po niej dwór w Skowarnkach stale szukał rąk do pracy. W sierpniu 1918 roku potrzebował fachowca, który uporządkuje 200 mórg łąk nad rzeką. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLIP2CDD7B2RG2Q3YDEKU747ASWOLNU3?issuepage=6) We wrześniu szukał pługa parowego, żeby zaorać około 1000 mórg. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) W styczniu 1919 roku chciał zatrudnić przodownika z całą grupą: dwadzieścia dziewcząt, sześciu mężczyzn i czterech chłopaków. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XCG2WDSL26F6DM7Q5D6PKCXCUUCR3B4?issuepage=4) Dwór też sprzedawał. W październiku 1917 roku miał sadzonki zimowej kapusty, tysiąc sztuk za 7 marek i 50 fenigów. [123](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F4GUQIPO7CI7LULEKYRK6UXQ6PV5I27N?issuepage=6) W styczniu 1919 roku chciał sprzedać barana merynosa. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U53WCYUNIXAD3MOPLP7BYVQTWLLG257E?issuepage=11)
+
+![Baran na sprzedaż](assets/u_baran1919.webp)
+
+Dwór w Skowarnkach sprzedaje barana, styczeń 1919 roku. „Merino-Fleisch-Schafbock” to merynos na mięso. [125](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U53WCYUNIXAD3MOPLP7BYVQTWLLG257E?issuepage=11)
 
 W lipcu 1919 roku ukazało się ogłoszenie „Landaufenthalt”, czyli „Pobyt na wsi”. Dziesięcioro młodych ludzi miało przyjechać na osiem tygodni do żniw. Dwór dawał jedzenie, nocleg i 50 marek kieszonkowego miesięcznie. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7) Czy ktoś się zgłosił, nie wiemy.
 
@@ -423,6 +429,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1908** — Gazeta podaje, że majątek kupił porucznik Paech. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10)
 
 **VIII 1913** — Gazeta podaje, że Neitzke kupił majątek za 900 000 marek. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
+
+**XII 1917** — Gazeta wymienia Skowarnki wśród sprzedanych majątków. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285)
 
 **VII 1919** — Dwór szuka dziesięciorga młodych ludzi do żniw. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
 
@@ -1016,6 +1024,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 122. [Deutscher Reichsanzeiger, 23 IV 1887](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WHQXVCV3S6H7FLCM77UAEYVLFKNFLDFE?issuepage=14) · DE  
    S. 14, ogłoszenie rejencji: wykup prawa wypasu w lasach królewskich, między innymi dworu albo młyna w Schönwerder. — Odczyt ze skanu · XII 2026
+
+123. [Deutsche Tageszeitung, Berlin, 5 X 1917](https://www.deutsche-digitale-bibliothek.de/newspaper/item/F4GUQIPO7CI7LULEKYRK6UXQ6PV5I27N?issuepage=6) · DE  
+   S. 6: dwór „Schönwerder, Kreis Schlochau” sprzedaje sadzonki kapusty. — Odczyt ze skanu · XII 2026
+
+124. [„Die Presse”, Toruń, nr 292, XII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285) · DE  
+   Handel majątkami w powiecie człuchowskim, wymieniony „Schönwerder”. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Deutsche Tageszeitung, Berlin, 28 I 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U53WCYUNIXAD3MOPLP7BYVQTWLLG257E?issuepage=11) · DE  
+   S. 11: dwór „Schönwerder, Krs. Schlochau” sprzedaje barana. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
