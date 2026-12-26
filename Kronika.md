@@ -92,13 +92,13 @@ Kilka dni później do Barwic uciekali już następni. Stary kapitan von Lembcke
 
 Uciekał najpewniej Johann Friedrich Gustav von Versen, były oficer dragonów i powiatowy poborca podatków. Jego syn Gustav służył w pomorskich huzarach. W 1812 roku poszedł z Napoleonem na Rosję i tam zginął. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
 
-Majątek dostał drugi syn, Karl, urodzony tutaj w 1797 roku. W styczniu 1854 roku rotmistrz von Versen ze Schönwerder, najpewniej on, został posłem do pruskiego sejmu. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272) Jego syn Heinrich urodził się tu w 1835 roku i doszedł do stopnia generała. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) W 1864 roku walczył jako młody oficer w wojnie z Danią. Został ciężko ranny i dostał order. Zmarł w Schöneberg pod Berlinem. Gazeta napisała o tym w listopadzie 1900 roku. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4) [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
+Majątek dostał drugi syn, Karl, urodzony tutaj w 1797 roku. W styczniu 1854 roku rotmistrz von Versen ze Schönwerder, najpewniej on, został posłem do pruskiego sejmu. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272) Jego syn Heinrich urodził się tu w 1835 roku i doszedł do stopnia generała. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) W 1864 roku walczył jako młody oficer w wojnie z Danią. Został ciężko ranny i dostał order. Zmarł w Schöneberg pod Berlinem. Gazeta napisała o tym w listopadzie 1900 roku. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4) [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
 
-Karl miał więcej dzieci. Najstarszy syn, Otto, umarł 13 września 1859 roku w Gdańsku. Miał trzydzieści cztery lata. Do gazety napisali o tym rodzice, rotmistrz von Versen i jego żona, z domu von Wangenheim. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7) [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) Dwa lata wcześniej doktorem filozofii uniwersytetu w Lipsku został Alexander von Versen ze Schönwerder, który zajmował się rolnictwem. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S3FWW3Z2OKQSK3WL5OR4FKRJL46SEUEF?issuepage=6) Powiatu gazeta nie podała, ale to najpewniej ktoś z tej samej rodziny.
+Karl miał więcej dzieci. Najstarszy syn, Otto, umarł 13 września 1859 roku w Gdańsku. Miał trzydzieści cztery lata. Do gazety napisali o tym rodzice, rotmistrz von Versen i jego żona, z domu von Wangenheim. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7) [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) Dwa lata wcześniej doktorem filozofii uniwersytetu w Lipsku został Alexander von Versen ze Schönwerder, który zajmował się rolnictwem. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S3FWW3Z2OKQSK3WL5OR4FKRJL46SEUEF?issuepage=6) Powiatu gazeta nie podała, ale to najpewniej ktoś z tej samej rodziny.
 
-Alexander von Versen, najpewniej ten sam, pisał też dla rolników. W 1854 roku berlińska gazeta wydrukowała odezwę „Do rolników Niemiec”. Polecała ona jego książkę „Die Natur in ihrem Walten”, czyli „Natura w działaniu”. Nazwała go praktycznym rolnikiem, który dobrze poznał nauki przyrodnicze. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PQQK5M267PLGYRARVWC6KZA2ZCQVSKM?issuepage=10) Od kwietnia 1856 roku wydawał w Gdańsku gazetę dla rolników „Ceres”. Wychodziła w piątki. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RKGQRJRALCCJ4GM2477UYEIYGKLEONAQ?issuepage=6)
+Alexander von Versen, najpewniej ten sam, pisał też dla rolników. W 1854 roku berlińska gazeta wydrukowała odezwę „Do rolników Niemiec”. Polecała ona jego książkę „Die Natur in ihrem Walten”, czyli „Natura w działaniu”. Nazwała go praktycznym rolnikiem, który dobrze poznał nauki przyrodnicze. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PQQK5M267PLGYRARVWC6KZA2ZCQVSKM?issuepage=10) Od kwietnia 1856 roku wydawał w Gdańsku gazetę dla rolników „Ceres”. Wychodziła w piątki. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RKGQRJRALCCJ4GM2477UYEIYGKLEONAQ?issuepage=6)
 
-13 stycznia 1857 roku rolnicy w Heepen pod Bielefeldem spierali się, czy pole musi czasem leżeć odłogiem. Jeden z nich przeczytał fragment książki Versena. Było tam napisane, że to niepotrzebne, jeśli ziemię się osusza, nawozi i dobrze uprawia. Prawie wszyscy uznali jednak, że odłóg jest potrzebny. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQKQ2FTXNEOLU7TN5W3L6NTEPAQFJUOB?issuepage=3) Skąd był autor, te trzy gazety nie podają.
+13 stycznia 1857 roku rolnicy w Heepen pod Bielefeldem spierali się, czy pole musi czasem leżeć odłogiem. Jeden z nich przeczytał fragment książki Versena. Było tam napisane, że to niepotrzebne, jeśli ziemię się osusza, nawozi i dobrze uprawia. Prawie wszyscy uznali jednak, że odłóg jest potrzebny. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQKQ2FTXNEOLU7TN5W3L6NTEPAQFJUOB?issuepage=3) Skąd był autor, te trzy gazety nie podają.
 
 ![Ojciec i dwaj synowie](assets/versen1899.webp)
 
@@ -106,9 +106,9 @@ Rodzina von Versen w księdze szlacheckiej. Przy pierwszym synu dopisek: „pol
 
 ### Pościel, bydło i konie
 
-W 1824 roku młyn wodny niedaleko Skowarnek trzymał Johann Neumann. Miał go w dzierżawie wieczystej, czyli mógł go zostawić dzieciom, ale musiał płacić stały czynsz. 14 lutego ogłoszono licytację młyna i dwóch łanów ziemi. Wyceniono je na 588 talarów, 12 srebrnych groszy i 6 fenigów. Termin wyznaczono na 13 maja. [112](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n198/mode/1up)
+W 1824 roku młyn wodny niedaleko Skowarnek trzymał Johann Neumann. Miał go w dzierżawie wieczystej, czyli mógł go zostawić dzieciom, ale musiał płacić stały czynsz. 14 lutego ogłoszono licytację młyna i dwóch łanów ziemi. Wyceniono je na 588 talarów, 12 srebrnych groszy i 6 fenigów. Termin wyznaczono na 13 maja. [114](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n198/mode/1up)
 
-W sierpniu sąd dworski zapowiedział jeszcze jedną sprzedaż. 17 września o dziewiątej rano miały iść w młynie sprzęty, pościel, bydło i konie. Płacić trzeba było od razu. [113](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up) Czyje to były rzeczy, ogłoszenie nie mówi. Najpewniej Neumanna.
+W sierpniu sąd dworski zapowiedział jeszcze jedną sprzedaż. 17 września o dziewiątej rano miały iść w młynie sprzęty, pościel, bydło i konie. Płacić trzeba było od razu. [115](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up) Czyje to były rzeczy, ogłoszenie nie mówi. Najpewniej Neumanna.
 
 ### Sąd pana ze dworu
 
@@ -132,13 +132,13 @@ Do 1829 roku tutejsi ewangelicy nie należeli do żadnej parafii. W kwietniu p
 
 ### Pustkowie numer 1
 
-Pustkowie to samotna zagroda daleko od wsi. Latem 1848 roku sąd w Człuchowie ogłosił licytację pustkowia Schönwerder numer 1, najpewniej koło Skowarnek. Trzymali je w dzierżawie wieczystej Carl Drews i jego żona Marie Auguste z domu Koch. Samo prawo dzierżawy wyceniono na ponad tysiąc talarów, a budynki na 600. Czynsz wynosił osiem talarów rocznie. Licytację wyznaczono na 3 listopada, a potem jeszcze raz na początek stycznia 1849 roku. [114](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642) [115](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) Jak skończyła się licytacja, nie wiemy.
+Pustkowie to samotna zagroda daleko od wsi. Latem 1848 roku sąd w Człuchowie ogłosił licytację pustkowia Schönwerder numer 1, najpewniej koło Skowarnek. Trzymali je w dzierżawie wieczystej Carl Drews i jego żona Marie Auguste z domu Koch. Samo prawo dzierżawy wyceniono na ponad tysiąc talarów, a budynki na 600. Czynsz wynosił osiem talarów rocznie. Licytację wyznaczono na 3 listopada, a potem jeszcze raz na początek stycznia 1849 roku. [116](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642) [117](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) Jak skończyła się licytacja, nie wiemy.
 
 ## 1871–1945 · Licytacja, rzepik i drzewo
 
 ### Majątek pod młotkiem
 
-W 1868 roku właścicielem był już Rudolph Holtz. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217) Holtzowie mieli gorzelnię. [30](https://www.digitale-sammlungen.de/de/view/bsb11187671?page=9) Kościołowi w Krzemieniewie dali w 1873 roku pieniądze na remont. Razem z inną rodziną podarowali mu też brązowy żyrandol i srebrny dzbanek na ołtarz. [28](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) Obok dworu istniała jeszcze osobna, maleńka gmina. W 1871 roku był to jeden dom i dziewięć osób. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) W listopadzie 1874 roku król zgodził się połączyć ją z dworem. [70](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=455)
+W 1868 roku właścicielem był już Rudolph Holtz. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217) Holtzowie mieli gorzelnię. [30](https://www.digitale-sammlungen.de/de/view/bsb11187671?page=9) Kościołowi w Krzemieniewie dali w 1873 roku pieniądze na remont. Razem z inną rodziną podarowali mu też brązowy żyrandol i srebrny dzbanek na ołtarz. [28](https://poewangelicku.pl/przewodnik/dziedzictwo/krzemieniewo.html) Obok dworu istniała jeszcze osobna, maleńka gmina. W 1871 roku był to jeden dom i dziewięć osób. [26](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=504) W listopadzie 1874 roku król zgodził się połączyć ją z dworem. [72](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=455)
 
 Dwanaście lat po tych darach nie było już z czego dawać. Na 17 sierpnia 1885 roku, na wpół do dziesiątej rano, sąd w Debrznie wyznaczył przymusową licytację majątku Alberta Holtza: 843 hektary. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829) Kto go kupił, nie wiemy.
 
@@ -146,7 +146,7 @@ Dwanaście lat po tych darach nie było już z czego dawać. Na 17 sierpnia 188
 
 Początek ogłoszenia o przymusowej licytacji 17 sierpnia 1885 roku. [31](https://www.digitale-sammlungen.de/de/view/bsb11575911?page=829)
 
-Nazwisko z majątku jednak nie zniknęło. W 1893 roku w księdze gruntowej stał porucznik rezerwy Ludwig Holtz. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) W maju berlińska gazeta podała właściciela dóbr Ludwiga Holtza ze Schönwerder wśród zmarłych. [39](https://www.digitale-sammlungen.de/de/view/bsb11461121?page=699) Na 25 września komornik z Debrzna zapowiedział tu sprzedaż tego, co po nim zostało: mebli, łóżek, bielizny i żelaznej szafy na pieniądze. [77](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_225_246297/page/n6) Na 24 października, na jedenastą, znowu wyznaczono przymusową licytację. Tym razem we dworze. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
+Nazwisko z majątku jednak nie zniknęło. W 1893 roku w księdze gruntowej stał porucznik rezerwy Ludwig Holtz. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) W maju berlińska gazeta podała właściciela dóbr Ludwiga Holtza ze Schönwerder wśród zmarłych. [39](https://www.digitale-sammlungen.de/de/view/bsb11461121?page=699) Na 25 września komornik z Debrzna zapowiedział tu sprzedaż tego, co po nim zostało: mebli, łóżek, bielizny i żelaznej szafy na pieniądze. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_225_246297/page/n6) Na 24 października, na jedenastą, znowu wyznaczono przymusową licytację. Tym razem we dworze. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
 
 ![Drugi raz](assets/licytacja1893.webp)
 
@@ -160,9 +160,9 @@ W 1887 roku wieś miała już własną szkołę. 42 dzieci uczył w niej Robe
 
 15 sierpnia 1887 roku przyjechał Robert Caspary, profesor botaniki z Królewca. Tego lata zbadał około 120 jezior i stawów w powiecie, dzień po dniu. W wąwozie przy młynie znalazł mieszańca dwóch gatunków rzepiku, rośliny o drobnych żółtych kwiatach. Zapisano, że to nowość dla Prus i wschodnich Niemiec. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
 
-Potem poszedł nad inne jeziora, w stronę Krzemieniewa. Zobaczył tam młody las pełen ciekawych roślin. „Te młodniki to pod względem botanicznym najlepsze, co tu widziałem!”, zanotował. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Była to jedna z jego ostatnich wypraw. Zmarł 18 września, a notatki opracował kto inny. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) [67](https://de.wikipedia.org/wiki/Robert_Caspary)
+Potem poszedł nad inne jeziora, w stronę Krzemieniewa. Zobaczył tam młody las pełen ciekawych roślin. „Te młodniki to pod względem botanicznym najlepsze, co tu widziałem!”, zanotował. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Była to jedna z jego ostatnich wypraw. Zmarł 18 września, a notatki opracował kto inny. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) [69](https://de.wikipedia.org/wiki/Robert_Caspary)
 
-W 1891 roku opisano jeszcze jedno jezioro przy wsi, Barschsee, czyli Okoniowe. Miało pięć hektarów i sześć metrów głębokości. Leżało w sosnowym lesie i należało do państwa. Rosły w nim żółte grążele, a oprócz okoni żyły szczupaki, liny, karasie i raki. [69](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+W 1891 roku opisano jeszcze jedno jezioro przy wsi, Barschsee, czyli Okoniowe. Miało pięć hektarów i sześć metrów głębokości. Leżało w sosnowym lesie i należało do państwa. Rosły w nim żółte grążele, a oprócz okoni żyły szczupaki, liny, karasie i raki. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
 
 ### Wiosna nad jeziorem
 
@@ -182,47 +182,47 @@ Wiadomość z Debrzna o śmierci leśniczego Vogla, z 10 stycznia 1891 roku.
 
 ### Cztery kare konie
 
-2 września 1891 roku na manewry w tej okolicy przyjechał koleją książę Albrecht pruski. Rządził wtedy Brunszwikiem. Wysiadł w [Bińczu](https://adamzorib.github.io/bincze/), zjadł śniadanie i z generałem von Winterem wsiadł do odświętnego powozu. Ciągnęły go cztery kare konie. Pojechali do Schönwerder, na paradę wojska. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2) Jak wyglądała, gazeta nie napisała.
+2 września 1891 roku na manewry w tej okolicy przyjechał koleją książę Albrecht pruski. Rządził wtedy Brunszwikiem. Wysiadł w [Bińczu](https://adamzorib.github.io/bincze/), zjadł śniadanie i z generałem von Winterem wsiadł do odświętnego powozu. Ciągnęły go cztery kare konie. Pojechali do Schönwerder, na paradę wojska. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2) Jak wyglądała, gazeta nie napisała.
 
-Pan Holtz wydzierżawił tu wojsku na dziesięć lat plac ćwiczeń. We wrześniu 1891 roku miała na nim ćwiczyć cała brygada, czyli kilka tysięcy ludzi. Jedzenie dla żołnierzy i koni kupowano w [Debrznie](https://adamzorib.github.io/debrzno/). Tak mocno podrożało, że podniosły się nawet ceny stancji. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) Dwa lata później wyznaczono przymusową licytację majątku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) Jak długo wojsko tu ćwiczyło, nie wiemy.
+Pan Holtz wydzierżawił tu wojsku na dziesięć lat plac ćwiczeń. We wrześniu 1891 roku miała na nim ćwiczyć cała brygada, czyli kilka tysięcy ludzi. Jedzenie dla żołnierzy i koni kupowano w [Debrznie](https://adamzorib.github.io/debrzno/). Tak mocno podrożało, że podniosły się nawet ceny stancji. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) Dwa lata później wyznaczono przymusową licytację majątku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) Jak długo wojsko tu ćwiczyło, nie wiemy.
 
 ### Maszyna do ziemniaków
 
-Jesienią 1891 roku przez kilka dni próbowano w okolicy nowej maszyny do kopania ziemniaków. Pracowała na dwóch polach: u pana Schmidta w Cierzniach i u pana Holtza w Skowarnkach. Zbudował ją Bathke, właściciel majątku w Cierzniach. Ciągnęły ją dwa konie albo dwa woły. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) Możliwe, że to ten sam Bathke, który w 1873 roku na wyborach [urządził losowanie z nożem](https://adamzorib.github.io/cierznie/#noz1873). Mógł to być też ktoś z jego rodziny.
+Jesienią 1891 roku przez kilka dni próbowano w okolicy nowej maszyny do kopania ziemniaków. Pracowała na dwóch polach: u pana Schmidta w Cierzniach i u pana Holtza w Skowarnkach. Zbudował ją Bathke, właściciel majątku w Cierzniach. Ciągnęły ją dwa konie albo dwa woły. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) Możliwe, że to ten sam Bathke, który w 1873 roku na wyborach [urządził losowanie z nożem](https://adamzorib.github.io/cierznie/#noz1873). Mógł to być też ktoś z jego rodziny.
 
-Pole Schmidta było mokre i tak zarośnięte, że przypominało łąkę. Maszyna wyrzucała ziemniaki na pas szeroki na metr. Zbierało je od sześciorga do ośmiorga dzieci ze szkoły, do naczyń z przeciętych beczek po śledziach. W Skowarnkach ziemia była trochę lepsza i maszyna spisała się „znakomicie”. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4)
+Pole Schmidta było mokre i tak zarośnięte, że przypominało łąkę. Maszyna wyrzucała ziemniaki na pas szeroki na metr. Zbierało je od sześciorga do ośmiorga dzieci ze szkoły, do naczyń z przeciętych beczek po śledziach. W Skowarnkach ziemia była trochę lepsza i maszyna spisała się „znakomicie”. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4)
 
-Bathke dorobił też urządzenie, które miało zbierać ziemniaki zamiast ludzi. Zrezygnował z niego, bo nie oddzielało kamieni, darni i grud gliny. Same maszyny chciał wyrabiać masowo i sprzedawać po 100 do 125 marek. Kilku gospodarzy zamówiło je już na następną jesień. Opisał to gazecie jeden z uczestników prób, więc mógł trochę chwalić. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) Czy Bathke zrobił więcej takich maszyn, nie wiemy.
+Bathke dorobił też urządzenie, które miało zbierać ziemniaki zamiast ludzi. Zrezygnował z niego, bo nie oddzielało kamieni, darni i grud gliny. Same maszyny chciał wyrabiać masowo i sprzedawać po 100 do 125 marek. Kilku gospodarzy zamówiło je już na następną jesień. Opisał to gazecie jeden z uczestników prób, więc mógł trochę chwalić. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) Czy Bathke zrobił więcej takich maszyn, nie wiemy.
 
 ### Rower bez szosy
 
-W lipcu 1896 roku w gazecie z Grudziądza ukazało się ogłoszenie. Grünewald, inspektor gospodarczy ze Schönwerder, sprzedawał „prawie nowy” rower z mocnymi oponami. Chciał za niego 120 marek. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_165_257728/page/n7) Inspektor to był zarządca, najpewniej w tutejszym majątku.
+W lipcu 1896 roku w gazecie z Grudziądza ukazało się ogłoszenie. Grünewald, inspektor gospodarczy ze Schönwerder, sprzedawał „prawie nowy” rower z mocnymi oponami. Chciał za niego 120 marek. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_165_257728/page/n7) Inspektor to był zarządca, najpewniej w tutejszym majątku.
 
 ![„Ein fast neues Zweirad”](assets/u_rower1896a.webp)
 
-Po polsku: prawie nowy rower. Schönwerder bei Peterswalde to Skowarnki koło Cierzni. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_165_257728/page/n7)
+Po polsku: prawie nowy rower. Schönwerder bei Peterswalde to Skowarnki koło Cierzni. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_165_257728/page/n7)
 
-Pod koniec sierpnia rower wciąż był na sprzedaż, za tyle samo. Tym razem Grünewald napisał dlaczego: „bo nie ma tu dojazdu do szosy”. Zgadzał się na dogodną spłatę. Mógł też wziąć w zamian „pożyteczne rzeczy”. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_203_257766/page/n3) Czy ktoś się zamienił, nie wiemy.
+Pod koniec sierpnia rower wciąż był na sprzedaż, za tyle samo. Tym razem Grünewald napisał dlaczego: „bo nie ma tu dojazdu do szosy”. Zgadzał się na dogodną spłatę. Mógł też wziąć w zamian „pożyteczne rzeczy”. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_203_257766/page/n3) Czy ktoś się zamienił, nie wiemy.
 
 ### Zakaz targów
 
-W listopadzie 1897 roku bydło w majątku zachorowało na pryszczycę, zaraźliwą chorobę pyska i racic. Na dworcu w [Bińczu](https://adamzorib.github.io/bincze/) nie wolno było ładować do wagonów krów, owiec i świń, a w Debrznie odwołano targ. Zwierząt nie wolno też było pędzić na cotygodniowe targi w Debrznie i [Lędyczku](https://adamzorib.github.io/ledyczek/). [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) W lipcu 1898 roku choroba wróciła. Znowu zakazano pędzić zwierzęta na targi w Lędyczku i Debrznie. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4)
+W listopadzie 1897 roku bydło w majątku zachorowało na pryszczycę, zaraźliwą chorobę pyska i racic. Na dworcu w [Bińczu](https://adamzorib.github.io/bincze/) nie wolno było ładować do wagonów krów, owiec i świń, a w Debrznie odwołano targ. Zwierząt nie wolno też było pędzić na cotygodniowe targi w Debrznie i [Lędyczku](https://adamzorib.github.io/ledyczek/). [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) W lipcu 1898 roku choroba wróciła. Znowu zakazano pędzić zwierzęta na targi w Lędyczku i Debrznie. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4)
 
-Na początku sierpnia 1898 roku gazeta podała, że w szkole w Schönwerder jest wolne miejsce. Był tam tylko jeden nauczyciel. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n4) W wykazie z listopada 1900 roku posada jest nadal jedna, a szkoła wspólna dla katolików i ewangelików. [82](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560)
+Na początku sierpnia 1898 roku gazeta podała, że w szkole w Schönwerder jest wolne miejsce. Był tam tylko jeden nauczyciel. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n4) W wykazie z listopada 1900 roku posada jest nadal jedna. Przy wsi wpisano oba wyznania. [84](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560)
 
 ### Sześćset owiec
 
-W 1903 roku majątek miał 892 hektary, 638 owiec, 105 sztuk bydła, 38 koni i parową gorzelnię. Prowadził go najpewniej zarządca wyznaczony przez sąd. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W czerwcu 1905 roku Karl Bauer kupił majątek Schönwerder za 466 500 marek. Wcześniej należał do prawnika nazwiskiem Calow. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) Gazeta napisała, że majątek leży koło Lipki. Najpewniej chodziło jednak o Skowarnki, bo rok później sprzedawała je pani Bauer. Berlińska gazeta pisała o tym zakupie już w styczniu 1904 roku. Według niej Bauer kupił w powiecie człuchowskim majątek Schönwerder, około 2000 mórg, za 295 000 marek. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XS6O3SQE436N3UGUKM3FFU7ZHP377HSU?issuepage=8) Dlaczego daty i ceny są różne, nie wiemy. W październiku 1906 roku tutejsze dobra kupił od pani Bauer bank z Berlina. Takie banki dzieliły majątki na gospodarstwa. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) Tu do tego chyba nie doszło. W 1910 roku dwór miał tyle samo ziemi co przedtem. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+W 1903 roku majątek miał 892 hektary, 638 owiec, 105 sztuk bydła, 38 koni i parową gorzelnię. Prowadził go najpewniej zarządca wyznaczony przez sąd. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W czerwcu 1905 roku Karl Bauer kupił majątek Schönwerder za 466 500 marek. Wcześniej należał do prawnika nazwiskiem Calow. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) Gazeta napisała, że majątek leży koło Lipki. Najpewniej chodziło jednak o Skowarnki, bo rok później sprzedawała je pani Bauer. Berlińska gazeta pisała o tym zakupie już w styczniu 1904 roku. Według niej Bauer kupił w powiecie człuchowskim majątek Schönwerder, około 2000 mórg, za 295 000 marek. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XS6O3SQE436N3UGUKM3FFU7ZHP377HSU?issuepage=8) Dlaczego daty i ceny są różne, nie wiemy. W październiku 1906 roku tutejsze dobra kupił od pani Bauer bank z Berlina. Takie banki dzieliły majątki na gospodarstwa. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) Tu do tego chyba nie doszło. W 1910 roku dwór miał tyle samo ziemi co przedtem. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
 
 Mieszkały na niej wtedy 143 osoby. Osiemnaście z nich mówiło po polsku. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
 
 ### Dziesięć pokoi nad jeziorem
 
-Bank szukał kupca prawie dwa lata. W marcu 1907 roku miał Skowarnki na długiej liście majątków. Oferował 884 hektary z młynem i gorzelnią. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRCPL4FMZWVRMGNV5XSWL6VV535PODLM?issuepage=33) W listopadzie ogłoszenie mówiło już tylko o 576 hektarach. Zachwalało dwór w starym parku nad jeziorem, z salą, dziesięcioma pokojami i wodociągiem. Były też buki, które miały do osiemdziesięciu lat, i jeziora pełne ryb. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6AQ7DBUWCRYKWTRWZEXB4GZRYZLSFTAK?issuepage=10)
+Bank szukał kupca prawie dwa lata. W marcu 1907 roku miał Skowarnki na długiej liście majątków. Oferował 884 hektary z młynem i gorzelnią. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRCPL4FMZWVRMGNV5XSWL6VV535PODLM?issuepage=33) W listopadzie ogłoszenie mówiło już tylko o 576 hektarach. Zachwalało dwór w starym parku nad jeziorem, z salą, dziesięcioma pokojami i wodociągiem. Były też buki, które miały do osiemdziesięciu lat, i jeziora pełne ryb. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6AQ7DBUWCRYKWTRWZEXB4GZRYZLSFTAK?issuepage=10)
 
-We wrześniu 1908 roku gazeta podała, że majątek kupił Paech, porucznik rezerwy. Dostał 2304 morgi, czyli niecałe 600 hektarów. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10) W grudniu 1910 roku pisał jednak o „swoim majątku” na 3600 mórg. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=20) To znowu mniej więcej tyle, ile było na początku. Skąd wziął resztę ziemi, nie wiemy.
+We wrześniu 1908 roku gazeta podała, że majątek kupił Paech, porucznik rezerwy. Dostał 2304 morgi, czyli niecałe 600 hektarów. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10) W grudniu 1910 roku pisał jednak o „swoim majątku” na 3600 mórg. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=20) To znowu mniej więcej tyle, ile było na początku. Skąd wziął resztę ziemi, nie wiemy.
 
-W sierpniu 1913 roku gazeta podała, że majątek kupił Neitzke. Zapłacił 900 000 marek za 3000 mórg. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
+W sierpniu 1913 roku gazeta podała, że majątek kupił Neitzke. Zapłacił 900 000 marek za 3000 mórg. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
 
 ### Dziewiętnaście nazwisk
 
@@ -230,47 +230,47 @@ W indeksie list strat z I wojny światowej jest dziewiętnaście osób z dop
 
 ### Kieszonkowe za żniwa
 
-Pod koniec wojny i zaraz po niej dwór w Skowarnkach stale szukał rąk do pracy. W sierpniu 1918 roku potrzebował fachowca, który uporządkuje 200 mórg łąk nad rzeką. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLIP2CDD7B2RG2Q3YDEKU747ASWOLNU3?issuepage=6) We wrześniu szukał pługa parowego, żeby zaorać około 1000 mórg. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) W styczniu 1919 roku chciał zatrudnić przodownika z całą grupą: dwadzieścia dziewcząt, sześciu mężczyzn i czterech chłopaków. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XCG2WDSL26F6DM7Q5D6PKCXCUUCR3B4?issuepage=4)
+Pod koniec wojny i zaraz po niej dwór w Skowarnkach stale szukał rąk do pracy. W sierpniu 1918 roku potrzebował fachowca, który uporządkuje 200 mórg łąk nad rzeką. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLIP2CDD7B2RG2Q3YDEKU747ASWOLNU3?issuepage=6) We wrześniu szukał pługa parowego, żeby zaorać około 1000 mórg. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) W styczniu 1919 roku chciał zatrudnić przodownika z całą grupą: dwadzieścia dziewcząt, sześciu mężczyzn i czterech chłopaków. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XCG2WDSL26F6DM7Q5D6PKCXCUUCR3B4?issuepage=4)
 
-W lipcu 1919 roku ukazało się ogłoszenie „Landaufenthalt”, czyli „Pobyt na wsi”. Dziesięcioro młodych ludzi miało przyjechać na osiem tygodni do żniw. Dwór dawał jedzenie, nocleg i 50 marek kieszonkowego miesięcznie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7) Czy ktoś się zgłosił, nie wiemy.
+W lipcu 1919 roku ukazało się ogłoszenie „Landaufenthalt”, czyli „Pobyt na wsi”. Dziesięcioro młodych ludzi miało przyjechać na osiem tygodni do żniw. Dwór dawał jedzenie, nocleg i 50 marek kieszonkowego miesięcznie. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7) Czy ktoś się zgłosił, nie wiemy.
 
 ![„Landaufenthalt”](assets/u_praca1919.webp)
 
-Po polsku: pobyt na wsi. Dwór szuka dziesięciorga młodych ludzi do żniw, na osiem tygodni. Schönwerder to Skowarnki. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
+Po polsku: pobyt na wsi. Dwór szuka dziesięciorga młodych ludzi do żniw, na osiem tygodni. Schönwerder to Skowarnki. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
 
 ### Szkoła obok chlewa
 
-W maju 1920 roku, w czasie kampanii wyborczej, szkołę w Skowarnkach opisała gazeta „Vorwärts”. Był to dziennik socjaldemokratów, a tekst miał uderzyć w konserwatywnych właścicieli ziemskich. Znamy więc tylko głos jednej strony. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
+W maju 1920 roku, w czasie kampanii wyborczej, szkołę w Skowarnkach opisała gazeta „Vorwärts”. Był to dziennik socjaldemokratów, a tekst miał uderzyć w konserwatywnych właścicieli ziemskich. Znamy więc tylko głos jednej strony. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
 
-Według gazety nauczyciel od dziesięciu lat mieszkał w domu robotników dworskich, najpierw na poddaszu. 1 maja 1911 roku zapadła się pod nim podłoga wyłożona gliną. Dostał przepukliny i przeszedł dwie operacje. Potem nowy właściciel majątku chciał dać to poddasze pomocnikowi dojarza. Nauczyciela przeniesiono do innego domu robotników, na przedzielone poddasze. Poprosił o coś większego, ale mu odmówiono. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
+Według gazety nauczyciel od dziesięciu lat mieszkał w domu robotników dworskich, najpierw na poddaszu. 1 maja 1911 roku zapadła się pod nim podłoga wyłożona gliną. Dostał przepukliny i przeszedł dwie operacje. Potem nowy właściciel majątku chciał dać to poddasze pomocnikowi dojarza. Nauczyciela przeniesiono do innego domu robotników, na przedzielone poddasze. Poprosił o coś większego, ale mu odmówiono. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
 
 ![Nauczyciel i pomocnik dojarza](assets/u_szkola1920.webp)
 
-Początek kpiącego tekstu o szkole w Skowarnkach, gazeta socjaldemokratów „Vorwärts” z 26 maja 1920 roku. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
+Początek kpiącego tekstu o szkole w Skowarnkach, gazeta socjaldemokratów „Vorwärts” z 26 maja 1920 roku. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
 
-Podwórza szkoły nie ogrodzono. Ściany między izbą lekcyjną a chlewem miało nie być od 1911 roku. Gazeta kpiła, że świnie są „mile widzianymi gośćmi” na lekcjach. Nazwiska właściciela nie znała. Mimo to napisała, że pewnie wydaje on pieniądze na nowy zamach stanu. Dowodu nie podała. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3) Czy reszta się zgadzała i co odpowiedział dwór, nie wiemy.
+Podwórza szkoły nie ogrodzono. Ściany między izbą lekcyjną a chlewem miało nie być od 1911 roku. Gazeta kpiła, że świnie są „mile widzianymi gośćmi” na lekcjach. Nazwiska właściciela nie znała. Mimo to napisała, że pewnie wydaje on pieniądze na nowy zamach stanu. Dowodu nie podała. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3) Czy reszta się zgadzała i co odpowiedział dwór, nie wiemy.
 
 ### Kto tu rządził?
 
-Właściciele często się tu zmieniali. W 1918 roku ogłoszenie podpisał „zarząd dóbr Kaestnera”. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) We wrześniu 1920 roku mieszkali tu Hans Menz, rotmistrz w stanie spoczynku, i jego żona Käthe. Właśnie urodził im się syn. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) W marcu 1927 roku podpis brzmiał już „zarząd dóbr Kefersteina”. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
+Właściciele często się tu zmieniali. W 1918 roku ogłoszenie podpisał „zarząd dóbr Kaestnera”. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) We wrześniu 1920 roku mieszkali tu Hans Menz, rotmistrz w stanie spoczynku, i jego żona Käthe. Właśnie urodził im się syn. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) W marcu 1927 roku podpis brzmiał już „zarząd dóbr Kefersteina”. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
-Majątek miał wtedy 3600 mórg, około 900 hektarów. Szukał młodego człowieka, który chciał się uczyć gospodarowania. Taki uczeń zwykle nie dostawał pensji, tylko sam płacił za utrzymanie. Ile, miano dopiero uzgodnić. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
+Majątek miał wtedy 3600 mórg, około 900 hektarów. Szukał młodego człowieka, który chciał się uczyć gospodarowania. Taki uczeń zwykle nie dostawał pensji, tylko sam płacił za utrzymanie. Ile, miano dopiero uzgodnić. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
-Nazwisko Menza drukowano różnie. W sierpniu 1919 roku w urzędowym spisie pól ze zbożem na siew właścicielem Skowarnek jest „Mentz”. Miał tu 42 i pół hektara żyta. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) To ten sam człowiek. We wrześniu 1920 roku inna gazeta wydrukowała z kolei „Meng”. Naprawdę nazywał się Hans Menz. Tak podpisał w październiku 1919 roku ogłoszenie o zaręczynach z Käthe Kreuzberg z domu Kemp. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
+Nazwisko Menza drukowano różnie. W sierpniu 1919 roku w urzędowym spisie pól ze zbożem na siew właścicielem Skowarnek jest „Mentz”. Miał tu 42 i pół hektara żyta. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) To ten sam człowiek. We wrześniu 1920 roku inna gazeta wydrukowała z kolei „Meng”. Naprawdę nazywał się Hans Menz. Tak podpisał w październiku 1919 roku ogłoszenie o zaręczynach z Käthe Kreuzberg z domu Kemp. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
 
 ![Hans Menz się zaręcza](assets/u_menz1919.webp)
 
-Rotmistrz Hans Menz ze Skowarnek ogłasza zaręczyny. Kölnische Zeitung, 17 października 1919 roku. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
+Rotmistrz Hans Menz ze Skowarnek ogłasza zaręczyny. Kölnische Zeitung, 17 października 1919 roku. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
 
-W styczniu 1926 roku majątek nadal należał do Menza. Piętnastego sąd w Debrznie wyznaczył mu nadzór. Menz sam o to prosił. Miało go to uchronić przed bankructwem. Jego interesów pilnował Ernst Barz z Buchhof. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) W kwietniu sąd skończył nadzór, bo Menz przez trzy miesiące nie złożył dobrego wniosku o układ z wierzycielami. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25)
+W styczniu 1926 roku majątek nadal należał do Menza. Piętnastego sąd w Debrznie wyznaczył mu nadzór. Menz sam o to prosił. Miało go to uchronić przed bankructwem. Jego interesów pilnował Ernst Barz z Buchhof. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) W kwietniu sąd skończył nadzór, bo Menz przez trzy miesiące nie złożył dobrego wniosku o układ z wierzycielami. [120](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25)
 
-Keferstein to nazwisko znane wtedy w powiecie. W 1925 roku człowiek o tym nazwisku kierował w Człuchowie związkiem rolników i nacjonalistyczną partią DNVP. Sąd skazał go na 130 marek grzywny za obrażenie przywódców katolickiej partii Centrum i naczelnika okręgu z [Koczały](https://adamzorib.github.io/koczala/). Pisała o tym wroga mu gazeta z Berlina. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LW33JR2H7LNTGVPPB3M7CV4F4XHGXO73?issuepage=6) Walter Keferstein, właściciel majątku Lisewo, zmarł w sierpniu 1928 roku. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) Czy któryś z nich miał Skowarnki, nie wiemy.
+Keferstein to nazwisko znane wtedy w powiecie. W 1925 roku człowiek o tym nazwisku kierował w Człuchowie związkiem rolników i nacjonalistyczną partią DNVP. Sąd skazał go na 130 marek grzywny za obrażenie przywódców katolickiej partii Centrum i naczelnika okręgu z [Koczały](https://adamzorib.github.io/koczala/). Pisała o tym wroga mu gazeta z Berlina. [106](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LW33JR2H7LNTGVPPB3M7CV4F4XHGXO73?issuepage=6) Walter Keferstein, właściciel majątku Lisewo, zmarł w sierpniu 1928 roku. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) Czy któryś z nich miał Skowarnki, nie wiemy.
 
 ### Żuraw i czarny bocian
 
 W 1938 roku ktoś opisał dolinę Szczyry, wtedy Zierfließ. Poniżej leśniczówki wyprostowano strumień i zniknęła rzadka skalnica. Trochę wyżej dolina była jeszcze dzika. Gnieździł się tam żuraw, a czarny bocian mógł „spokojnie szukać pożywienia”. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574)
 
-O wojnie w samych Skowarnkach nie znaleźliśmy żadnej relacji.
+O wojnie w samych Skowarnkach nie znaleźliśmy żadnej relacji. Sąsiednie wsie, Uniechów i [Cierznie](https://adamzorib.github.io/cierznie/), zajęła 24 lutego 1945 roku radziecka 19. Armia. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 ## Od 1945 · PGR, jeże i boisko
 
@@ -288,15 +288,15 @@ W [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) pracowali tu prawie
 
 ![Stara szkoła](assets/szkola.webp)
 
-Dawna szkoła w Skowarnkach. Kto i kiedy zrobił zdjęcie, nie wiemy. Wikimedia Commons, domena publiczna. [66](https://commons.wikimedia.org/wiki/File:Skowarnki_Stara_szko%C5%82a.jpg)
+Dawna szkoła w Skowarnkach. Kto i kiedy zrobił zdjęcie, nie wiemy. Wikimedia Commons, domena publiczna. [68](https://commons.wikimedia.org/wiki/File:Skowarnki_Stara_szko%C5%82a.jpg)
 
-W 1985 roku działał tu punkt biblioteczny, czyli miejsce, gdzie można było wypożyczyć książki. Prowadzono go społecznie, czyli bez zapłaty. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) W grudniu 1987 roku gazeta napisała, że na osiedlu PGR otwarto sklep. Sklepy były więc już we wszystkich wsiach gminy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
+W 1985 roku działał tu punkt biblioteczny, czyli miejsce, gdzie można było wypożyczyć książki. Prowadzono go społecznie, czyli bez zapłaty. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) W grudniu 1987 roku gazeta napisała, że na osiedlu PGR otwarto sklep. Sklepy były więc już we wszystkich wsiach gminy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
 
 ### Na swoim
 
 PGR zlikwidowano i ludzie stracili pracę. W 1999 roku mieszkańcy odłączyli się od Uniechowa i założyli własne sołectwo. Tłumaczyli to „poczuciem zapomnienia”. [63](https://bip.debrzno.pl/200.html?file=3787) W styczniu 2002 roku drogę z Uniechowa zasypały dwumetrowe zaspy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
 
-W 2003 roku gmina wybrała Skowarnki do programu odnowy wsi. Kilku innym sołtysom się to nie podobało. Sołtys Boboszewa chciał losowania. „My szliśmy po cierniach. Nie czekaliśmy na pieniądze gminne”, odpowiedział sołtys Krzysztof Wieczorek. W końcu inni przyjęli decyzję gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) Dwa lata później w dawnej kotłowni otwarto świetlicę. Kosztowała około stu tysięcy złotych „i mnóstwo pracy włożonej przez mieszkańców”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Z tej okazji dożynki całej gminy Debrzno urządzono właśnie w Skowarnkach. Wystąpiły zespoły folklorystyczne, między innymi Słowinki z Debrzna. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Rok wcześniej zbudowano też wodociąg od strony Uniechowa. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Przedtem, jak wspominał sołtys, woda „była bardzo paskudna”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+W 2003 roku gmina wybrała Skowarnki do programu odnowy wsi. Kilku innym sołtysom się to nie podobało. Sołtys Boboszewa chciał losowania. „My szliśmy po cierniach. Nie czekaliśmy na pieniądze gminne”, odpowiedział sołtys Krzysztof Wieczorek. W końcu inni przyjęli decyzję gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) Dwa lata później w dawnej kotłowni otwarto świetlicę. Kosztowała około stu tysięcy złotych „i mnóstwo pracy włożonej przez mieszkańców”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Z tej okazji dożynki całej gminy Debrzno urządzono właśnie w Skowarnkach. Wystąpiły zespoły folklorystyczne, między innymi Słowinki z Debrzna. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Rok wcześniej zbudowano też wodociąg od strony Uniechowa. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Przedtem, jak wspominał sołtys, woda „była bardzo paskudna”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
 Domy po PGR były jednak w złym stanie. Wiosną 2005 roku w jednym z nich deszcz lał się do pokoi i trzeba było podstawiać wiadra. Remont zaczął się dzień po wizycie dziennikarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783)
 
@@ -318,21 +318,21 @@ W grudniu tego roku mieszkańcy usiedli w świetlicy do wspólnej wigilii. By�
 
 ### Gwóźdź na czas
 
-W maju 2005 roku dzieci ze Skowarnek zagrały w Debrznie sztukę „Kocie królestwo”. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781) Jesienią 2006 roku bawiły się na festynie z dziećmi ze świetlic w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/), [Słupi](https://adamzorib.github.io/slupia/), [Cierzniach](https://adamzorib.github.io/cierznie/) i [Rozworach](https://adamzorib.github.io/rozwory/). Festyn był najpewniej w Skowarnkach, bo tak zaczyna się tytuł wiadomości. Dzieci miały dziesięć konkurencji. Osobną wymyślono dla opiekunek. Wbijały na czas gwóźdź w pieniek. Najszybszej zajęło to 3,23 sekundy. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637)
+W maju 2005 roku dzieci ze Skowarnek zagrały w Debrznie sztukę „Kocie królestwo”. [87](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781) Jesienią 2006 roku bawiły się na festynie z dziećmi ze świetlic w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/), [Słupi](https://adamzorib.github.io/slupia/), [Cierzniach](https://adamzorib.github.io/cierznie/) i [Rozworach](https://adamzorib.github.io/rozwory/). Festyn był najpewniej w Skowarnkach, bo tak zaczyna się tytuł wiadomości. Dzieci miały dziesięć konkurencji. Osobną wymyślono dla opiekunek. Wbijały na czas gwóźdź w pieniek. Najszybszej zajęło to 3,23 sekundy. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637)
 
 ### Boisko i kulig
 
-Boisko, które skończono tuż przed jubileuszem, powstało z programu odnowy wsi. Wiosną 2007 roku gazeta pisała, że jest jednym z najlepszych w gminie. Pięć z piętnastu sołectw nie miało wtedy żadnego. Klub z Debrzna miał grać w Skowarnkach mecze ligowe, kiedy jego stadion będzie w remoncie. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051) Czy grał, nie wiemy.
+Boisko, które skończono tuż przed jubileuszem, powstało z programu odnowy wsi. Wiosną 2007 roku gazeta pisała, że jest jednym z najlepszych w gminie. Pięć z piętnastu sołectw nie miało wtedy żadnego. Klub z Debrzna miał grać w Skowarnkach mecze ligowe, kiedy jego stadion będzie w remoncie. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051) Czy grał, nie wiemy.
 
-Pod koniec 2007 roku wsi przyznano dwa tysiące złotych na zajęcia dla dzieci w ferie. Projekt nazywał się „Odlotowe ferie nie tylko na sankach”. O pieniądze starały się 292 sołectwa i organizacje z całego kraju, dostało je 179 projektów. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274) W ferie 2010 roku w Skowarnkach i w Uniechówku zajęcia były codziennie. Dzieci piekły kiełbaski, lepiły bałwana, były na kuligu i na dyskotece. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+Pod koniec 2007 roku wsi przyznano dwa tysiące złotych na zajęcia dla dzieci w ferie. Projekt nazywał się „Odlotowe ferie nie tylko na sankach”. O pieniądze starały się 292 sołectwa i organizacje z całego kraju, dostało je 179 projektów. [109](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274) W ferie 2010 roku w Skowarnkach i w Uniechówku zajęcia były codziennie. Dzieci piekły kiełbaski, lepiły bałwana, były na kuligu i na dyskotece. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 ### Dwór, szkoła, jeziora
 
 ![Dwór jesienią](assets/dwor2007.webp)
 
-Fot. Saszka89, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl). [65](https://commons.wikimedia.org/wiki/File:Skowarnki_Palac.jpg)
+Fot. Saszka89, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl). [67](https://commons.wikimedia.org/wiki/File:Skowarnki_Palac.jpg)
 
-Dwór stoi do dziś w parku i jest prywatny. W dawnej szkole jest kaplica. [63](https://bip.debrzno.pl/200.html?file=3787) W jeziorach Czarnowo Duże i Czarnowo Małe żyje różanka, mała ryba pod ochroną. [63](https://bip.debrzno.pl/200.html?file=3787) W 2002 roku spis naliczył tu 196 osób w 55 gospodarstwach domowych. W osiemnastu z nich mieszkało pięć osób albo więcej. [87](https://www.polskawliczbach.pl/osada_Skowarnki) W 2021 roku w Skowarnkach mieszkały 184 osoby. [64](https://pl.wikipedia.org/wiki/Skowarnki)
+Dwór stoi do dziś w parku i jest prywatny. W dawnej szkole jest kaplica. [63](https://bip.debrzno.pl/200.html?file=3787) Na początku 2010 roku mszę odprawiano w niej w niedziele o dziewiątej. Należała do parafii w Uniechowie. [65](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) W jeziorach Czarnowo Duże i Czarnowo Małe żyje różanka, mała ryba pod ochroną. [63](https://bip.debrzno.pl/200.html?file=3787) Jesienią 2009 roku słupski okręg Polskiego Związku Wędkarskiego wygrał przetarg na jezioro przy Skowarnkach. Gazeta nazwała je Ostrów Duży. Od 1 grudnia mogli tam łowić członkowie związku. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) W 2002 roku spis naliczył tu 196 osób w 55 gospodarstwach domowych. W osiemnastu z nich mieszkało pięć osób albo więcej. [89](https://www.polskawliczbach.pl/osada_Skowarnki) W 2021 roku w Skowarnkach mieszkały 184 osoby. [66](https://pl.wikipedia.org/wiki/Skowarnki)
 
 ## Kalendarium
 
@@ -360,21 +360,21 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1812** — Huzar Gustav von Versen ginie w Rosji. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
 
-**13 V 1824** — Termin licytacji młyna Johanna Neumanna. [112](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n198/mode/1up)
+**13 V 1824** — Termin licytacji młyna Johanna Neumanna. [114](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n198/mode/1up)
 
-**17 IX 1824** — Termin sprzedaży sprzętów i bydła w młynie. [113](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up)
+**17 IX 1824** — Termin sprzedaży sprzętów i bydła w młynie. [115](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up)
 
 **6 IV 1829** — Ewangelicy zostają gośćmi kościoła w Krzemieniewie. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352)
 
 **12 X 1832** — Dzień licytacji młyna Carla Buchholza. [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491)
 
-**3 XI 1848** — Pierwszy termin licytacji pustkowia numer 1. [114](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642)
+**3 XI 1848** — Pierwszy termin licytacji pustkowia numer 1. [116](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642)
 
 **I 1854** — Rotmistrz von Versen zostaje posłem. [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272)
 
-**IV 1856** — Alexander von Versen zaczyna wydawać w Gdańsku gazetę dla rolników. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RKGQRJRALCCJ4GM2477UYEIYGKLEONAQ?issuepage=6)
+**IV 1856** — Alexander von Versen zaczyna wydawać w Gdańsku gazetę dla rolników. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RKGQRJRALCCJ4GM2477UYEIYGKLEONAQ?issuepage=6)
 
-**13 IX 1859** — W Gdańsku umiera Otto von Versen, najstarszy syn dziedzica. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7)
+**13 IX 1859** — W Gdańsku umiera Otto von Versen, najstarszy syn dziedzica. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7)
 
 **25 IV 1868** — Rudolph Holtz ogłasza zaręczyny z Emmą Gamp. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217)
 
@@ -390,41 +390,41 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **10 I 1891** — Drzewo zabija leśniczego Vogla. [36](https://archive.org/details/dlibra.bibliotekaelblaska.pl.012.9953737/page/n1/mode/1up)
 
-**2 IX 1891** — Książę Albrecht pruski przyjeżdża tu na paradę wojska. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2)
+**2 IX 1891** — Książę Albrecht pruski przyjeżdża tu na paradę wojska. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2)
 
-**Jesień 1891** — Próby maszyny do kopania ziemniaków. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4)
+**Jesień 1891** — Próby maszyny do kopania ziemniaków. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4)
 
 **24 X 1893** — Dzień drugiej licytacji majątku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
 
-**VIII 1896** — Inspektor Grünewald nadal sprzedaje rower, bo nie ma tu dojazdu do szosy. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_203_257766/page/n3)
+**VIII 1896** — Inspektor Grünewald nadal sprzedaje rower, bo nie ma tu dojazdu do szosy. [82](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_203_257766/page/n3)
 
-**XI 1897** — Pryszczyca w majątku. Zakaz ładowania bydła na dworcu w Bińczu. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4)
+**XI 1897** — Pryszczyca w majątku. Zakaz ładowania bydła na dworcu w Bińczu. [75](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4)
 
 **1899** — Muzeum pisze o rzymskiej monecie. [2](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=332)
 
 **IV 1900** — Młynarz Noetzel szuka czeladnika. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
 
-**XI 1900** — Wiadomość o śmierci generała Heinricha von Versena. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4)
+**XI 1900** — Wiadomość o śmierci generała Heinricha von Versena. [83](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4)
 
 **1903** — Majątek ma 638 owiec i gorzelnię. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
-**VI 1905** — Karl Bauer kupuje majątek, najpewniej ten. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2)
+**VI 1905** — Karl Bauer kupuje majątek, najpewniej ten. [77](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2)
 
 **X 1906** — Dobra kupuje bank z Berlina. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up)
 
-**XI 1907** — Bank ogłasza sprzedaż majątku z dworem nad jeziorem. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6AQ7DBUWCRYKWTRWZEXB4GZRYZLSFTAK?issuepage=10)
+**XI 1907** — Bank ogłasza sprzedaż majątku z dworem nad jeziorem. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6AQ7DBUWCRYKWTRWZEXB4GZRYZLSFTAK?issuepage=10)
 
-**IX 1908** — Gazeta podaje, że majątek kupił porucznik Paech. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10)
+**IX 1908** — Gazeta podaje, że majątek kupił porucznik Paech. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10)
 
-**VIII 1913** — Gazeta podaje, że Neitzke kupił majątek za 900 000 marek. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
+**VIII 1913** — Gazeta podaje, że Neitzke kupił majątek za 900 000 marek. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
 
-**VII 1919** — Dwór szuka dziesięciorga młodych ludzi do żniw. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
+**VII 1919** — Dwór szuka dziesięciorga młodych ludzi do żniw. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
 
-**26 V 1920** — Gazeta socjaldemokratów drukuje przed wyborami skargę na szkołę obok chlewa. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
+**26 V 1920** — Gazeta socjaldemokratów drukuje przed wyborami skargę na szkołę obok chlewa. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
 
-**15 I 1926** — Sąd wyznacza nadzór nad majątkiem Hansa Menza. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26)
+**15 I 1926** — Sąd wyznacza nadzór nad majątkiem Hansa Menza. [119](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26)
 
-**III 1927** — Zarząd Kefersteina szuka praktykanta. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
+**III 1927** — Zarząd Kefersteina szuka praktykanta. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
 **1938** — Opis doliny Szczyry z żurawiem i czarnym bocianem. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574)
 
@@ -434,7 +434,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1971** — PGR szuka ludzi do pracy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70990) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71265)
 
-**III 1985** — We wsi działa punkt biblioteczny. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
+**III 1985** — We wsi działa punkt biblioteczny. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
 
 **XII 1987** — Gazeta pisze o nowym sklepie na osiedlu PGR. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
 
@@ -450,13 +450,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **5 VIII 2006** — Wieś świętuje 650 lat. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
-**X 2006** — Gazeta opisuje festyn świetlic. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637)
+**X 2006** — Gazeta opisuje festyn świetlic. [88](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637)
 
 **XII 2006** — Wspólna wigilia i kolędy w dwóch językach. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81647)
 
-**V 2007** — Gazeta chwali boisko w Skowarnkach. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051)
+**V 2007** — Gazeta chwali boisko w Skowarnkach. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051)
 
-**II 2010** — Gazeta o feriach: kulig, bałwan i dyskoteka. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
+**II 2010** — Gazeta o feriach: kulig, bałwan i dyskoteka. [110](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 ## Liczby, nazwy, osoby
 
@@ -475,9 +475,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 163 | 15 domów. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
 | 1905 | 138 | 12 domów. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
 | 1910 | 143 | 10 domów. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) |
-| 2002 | 196 | Spis powszechny. [87](https://www.polskawliczbach.pl/osada_Skowarnki) |
+| 2002 | 196 | Spis powszechny. [89](https://www.polskawliczbach.pl/osada_Skowarnki) |
 | 2008 | 164 | Dane gminy. [63](https://bip.debrzno.pl/200.html?file=3787) |
-| 2021 | 184 | Spis powszechny. [64](https://pl.wikipedia.org/wiki/Skowarnki) |
+| 2021 | 184 | Spis powszechny. [66](https://pl.wikipedia.org/wiki/Skowarnki) |
 
 ### Imiona i nazwiska
 
@@ -543,7 +543,7 @@ Szukaj zestawu *Schönwerder, Kreis Schlochau*, najlepiej z dopiskiem *bei Pete
 
 Od 1874 roku urząd stanu cywilnego był w Krummensee, czyli w Krzemieniewie. [29](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=402) Tam też należeli ewangelicy, najpierw jako goście, a od 1871 roku na stałe. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352) [27](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638) Pastor mieszkał w Lędyczku, więc warto szukać i tam. Katolicy należeli do Uniechowa. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up) [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178) Prawie wszyscy mieszkańcy byli ewangelikami. W 1885 roku było tu 198 ewangelików i sześciu katolików. [32](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=178)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [70](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -834,170 +834,179 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 63. [Plan odnowy miejscowości Skowarnki na lata 2009–2016, Miasto i Gmina Debrzno, VI 2009](https://bip.debrzno.pl/200.html?file=3787) · PL  
    Położenie, ludność, sołectwo od 1999 r., dwór, szkoła, cmentarz, przyroda. — Sprawdzono ze źródłem · XII 2026
 
-64. [Skowarnki, Wikipedia](https://pl.wikipedia.org/wiki/Skowarnki) · PL  
+64. [Dziennik Człuchowski, 27 XI 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466) · PL  
+   Jezioro przy Skowarnkach przejmuje PZW Słupsk. — Tekst rozpoznany maszynowo · XII 2026
+
+65. [Dziennik Człuchowski, 15 I 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82603) · PL  
+   Kaplica w Skowarnkach, msza w niedzielę o 9. — Tekst rozpoznany maszynowo · XII 2026
+
+66. [Skowarnki, Wikipedia](https://pl.wikipedia.org/wiki/Skowarnki) · PL  
    Współrzędne z państwowego rejestru nazw, 184 mieszkańców w spisie z 2021 r. — Opracowanie wtórne · odczyt XII 2026
 
-65. [Dwór w Skowarnkach, fot. Saszka89, 2007](https://commons.wikimedia.org/wiki/File:Skowarnki_Palac.jpg) · PL  
+67. [Dwór w Skowarnkach, fot. Saszka89, 2007](https://commons.wikimedia.org/wiki/File:Skowarnki_Palac.jpg) · PL  
    Wikimedia Commons, licencja CC BY-SA 4.0. — Sprawdzono ze źródłem · XII 2026
 
-66. [Stara szkoła w Skowarnkach, zdjęcie bez daty](https://commons.wikimedia.org/wiki/File:Skowarnki_Stara_szko%C5%82a.jpg) · PL  
+68. [Stara szkoła w Skowarnkach, zdjęcie bez daty](https://commons.wikimedia.org/wiki/File:Skowarnki_Stara_szko%C5%82a.jpg) · PL  
    Wikimedia Commons, oznaczone jako domena publiczna. — Sprawdzono ze źródłem · XII 2026
 
-67. [Wikipedia (niemiecka): Robert Caspary](https://de.wikipedia.org/wiki/Robert_Caspary) · DE  
+69. [Wikipedia (niemiecka): Robert Caspary](https://de.wikipedia.org/wiki/Robert_Caspary) · DE  
    Data i miejsce śmierci: 18 września 1887 roku, Illowo. — Opracowanie wtórne · odczyt XII 2026
 
-68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-69. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) · DE  
+71. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131) · DE  
    S. 118: Barschsee koło Schönwerder. — Odczyt ze skanu · XII 2026
 
-70. [Amtsblatt der Regierung zu Marienwerder, XII 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=455) · DE  
+72. [Amtsblatt der Regierung zu Marienwerder, XII 1874](https://www.digitale-sammlungen.de/de/view/bsb11182581?page=455) · DE  
    Obwieszczenie z 25 listopada 1874 roku: 11 listopada król zgodził się połączyć gminę Schönwerder w powiecie człuchowskim z obszarem dworskim. — Tekst rozpoznany maszynowo · XII 2026
 
-71. [„Der Gesellige”, Grudziądz, nr 206, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2) · DE  
+73. [„Der Gesellige”, Grudziądz, nr 206, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2) · DE  
    Wiadomość z Hammersteinu z 2 września: książę Albrecht jedzie na paradę — Odczyt ze skanu · XII 2026
 
-72. [„Der Gesellige”, Grudziądz, nr 162, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4) · DE  
+74. [„Der Gesellige”, Grudziądz, nr 162, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4) · DE  
    Wiadomość z lipca 1898: pryszczyca w majątku Schönwerder, powiat człuchowski — Odczyt ze skanu · XII 2026
 
-73. [„Der Gesellige”, Grudziądz, nr 271, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) · DE  
+75. [„Der Gesellige”, Grudziądz, nr 271, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) · DE  
    Wiadomość z listopada 1897: pryszczyca w majątku Schönwerder, powiat człuchowski — Odczyt ze skanu · XII 2026
 
-74. [„Der Gesellige”, Grudziądz, nr 179, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n4) · DE  
+76. [„Der Gesellige”, Grudziądz, nr 179, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n4) · DE  
    Lista wolnych posad nauczycielskich, sierpień 1898 — Odczyt ze skanu · XII 2026
 
-75. [„Thorner Zeitung”, nr 154, 4 lipca 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) · DE  
+77. [„Thorner Zeitung”, nr 154, 4 lipca 1905](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) · DE  
    Sprzedaż majątku Schönwerder panu Karlowi Bauerowi — Odczyt ze skanu · XII 2026
 
-76. [„Der Gesellige”, Grudziądz, nr 204, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) · DE  
+78. [„Der Gesellige”, Grudziądz, nr 204, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) · DE  
    Wiadomość z Debrzna z 31 sierpnia: plac ćwiczeń w Schönwerder — Odczyt ze skanu · XII 2026
 
-77. [„Der Gesellige”, Grudziądz, nr 225, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_225_246297/page/n6) · DE  
+79. [„Der Gesellige”, Grudziądz, nr 225, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_225_246297/page/n6) · DE  
    Ogłoszenie komornika z Debrzna z 22 września: rzeczy po poruczniku Holtzu — Odczyt ze skanu · XII 2026
 
-78. [„Der Gesellige”, Grudziądz, nr 269, 17 listopada 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) · DE  
+80. [„Der Gesellige”, Grudziądz, nr 269, 17 listopada 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) · DE  
    List jednego z gospodarzy: maszyna Bathkego do kopania ziemniaków próbowana w Peterswalde i u Holtza w Schönwerder. Dalszy ciąg na następnej stronie. — Odczyt ze skanu · XII 2026
 
-79. [„Der Gesellige”, Grudziądz, nr 165, 16 lipca 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_165_257728/page/n7) · DE  
+81. [„Der Gesellige”, Grudziądz, nr 165, 16 lipca 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_165_257728/page/n7) · DE  
    Ogłoszenie: Grünewald, inspektor gospodarczy ze Schönwerder koło Peterswalde, sprzedaje prawie nowy rower za 120 marek — Odczyt ze skanu · XII 2026
 
-80. [„Der Gesellige”, Grudziądz, nr 203, 29 sierpnia 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_203_257766/page/n3) · DE  
+82. [„Der Gesellige”, Grudziądz, nr 203, 29 sierpnia 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_203_257766/page/n3) · DE  
    Drugie ogłoszenie Grünewalda: rower na sprzedaż, bo nie ma tu dojazdu do szosy — Odczyt ze skanu · XII 2026
 
-81. [„Der Gesellige”, Grudziądz, nr 268, 15 listopada 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4) · DE  
+83. [„Der Gesellige”, Grudziądz, nr 268, 15 listopada 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4) · DE  
    Wiadomość o śmierci generała majora Heinricha von Versena, urodzonego w Schönwerder w Prusach Zachodnich — Odczyt ze skanu · XII 2026
 
-82. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560) · DE  
+84. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 484, powiat Schlochau, nr 76: Schönwerder, oba wyznania („par.”), jedna posada nauczyciela. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
-83. [Głos Pomorza, 22 III 1985, nr 69 (10195)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) · PL  
+85. [Głos Pomorza, 22 III 1985, nr 69 (10195)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) · PL  
    Punkty biblioteczne prowadzone społecznie w Buce, Drozdowie, Prusinowie i Skowarnkach. — Tekst rozpoznany maszynowo · XII 2026
 
-84. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+86. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
    Płatny tekst gminy Debrzno. 2004 rok: budowa wodociągu Uniechów Wybudowanie–Skowarnki. — Tekst rozpoznany maszynowo · XII 2026
 
-85. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 V 2005, nr 18 (347)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781) · PL  
+87. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 V 2005, nr 18 (347)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781) · PL  
    Przegląd teatrów dziecięcych w Debrznie. Dzieci ze Skowarnek zagrały „Kocie królestwo”. — Tekst rozpoznany maszynowo · XII 2026
 
-86. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637) · PL  
+88. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637) · PL  
    „Skowarnki. Integracja świetlic”: pierwszy Festyn Integracyjny Świetlic Środowiskowych gminy Debrzno. Miejsce tylko z tytułu. — Tekst rozpoznany maszynowo · XII 2026
 
-87. [Osada Skowarnki w liczbach, polskawliczbach.pl](https://www.polskawliczbach.pl/osada_Skowarnki) · PL  
+89. [Osada Skowarnki w liczbach, polskawliczbach.pl](https://www.polskawliczbach.pl/osada_Skowarnki) · PL  
    Spis powszechny 2002: 196 mieszkańców, 55 gospodarstw domowych, w tym 18 liczących pięć osób lub więcej. — Opracowanie wtórne · odczyt XII 2026
 
-88. [„Norddeutsche allgemeine Zeitung”, 27 I 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XS6O3SQE436N3UGUKM3FFU7ZHP377HSU?issuepage=8) · DE  
+90. [„Norddeutsche allgemeine Zeitung”, 27 I 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XS6O3SQE436N3UGUKM3FFU7ZHP377HSU?issuepage=8) · DE  
    S. 8: Bauer kupił Schönwerder w powiecie człuchowskim za 295 000 marek — Odczyt ze skanu · XII 2026
 
-89. [„Berliner Börsen-Zeitung”, 9 III 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRCPL4FMZWVRMGNV5XSWL6VV535PODLM?issuepage=33) · DE  
+91. [„Berliner Börsen-Zeitung”, 9 III 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRCPL4FMZWVRMGNV5XSWL6VV535PODLM?issuepage=33) · DE  
    S. 33: lista majątków banku Landbank, numer 229: Schönwerder, 884 hektary — Odczyt ze skanu · XII 2026
 
-90. [„Deutsche Tageszeitung”, 10 XI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6AQ7DBUWCRYKWTRWZEXB4GZRYZLSFTAK?issuepage=10) · DE  
+92. [„Deutsche Tageszeitung”, 10 XI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6AQ7DBUWCRYKWTRWZEXB4GZRYZLSFTAK?issuepage=10) · DE  
    S. 10: ogłoszenie o sprzedaży majątku Schönwerder, 576 hektarów — Odczyt ze skanu · XII 2026
 
-91. [„Berliner Börsen-Zeitung”, 2 IX 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10) · DE  
+93. [„Berliner Börsen-Zeitung”, 2 IX 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10) · DE  
    S. 10: Landbank sprzedał majątek porucznikowi rezerwy Paechowi — Odczyt ze skanu · XII 2026
 
-92. [„Deutsche Tageszeitung”, 31 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=20) · DE  
+94. [„Deutsche Tageszeitung”, 31 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=20) · DE  
    S. 20: ogłoszenie Paecha z wielkością majątku — Odczyt ze skanu · XII 2026
 
-93. [„Berliner Tageblatt”, 27 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21) · DE  
+95. [„Berliner Tageblatt”, 27 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21) · DE  
    S. 21: Neitzke kupił majątek za 900 000 marek — Odczyt ze skanu · XII 2026
 
-94. [„Deutsche Tageszeitung”, 7 VIII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLIP2CDD7B2RG2Q3YDEKU747ASWOLNU3?issuepage=6) · DE  
+96. [„Deutsche Tageszeitung”, 7 VIII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLIP2CDD7B2RG2Q3YDEKU747ASWOLNU3?issuepage=6) · DE  
    S. 6: ogłoszenie: majątek szuka łąkarza — Odczyt ze skanu · XII 2026
 
-95. [„Deutsche Tageszeitung”, 6 IX 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) · DE  
+97. [„Deutsche Tageszeitung”, 6 IX 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) · DE  
    S. 9: ogłoszenie zarządu Kaestnera: pług parowy na 1000 mórg — Odczyt ze skanu · XII 2026
 
-96. [„Deutsche Tageszeitung”, 24 I 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XCG2WDSL26F6DM7Q5D6PKCXCUUCR3B4?issuepage=4) · DE  
+98. [„Deutsche Tageszeitung”, 24 I 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XCG2WDSL26F6DM7Q5D6PKCXCUUCR3B4?issuepage=4) · DE  
    S. 4: ogłoszenie: przodownik z trzydziestoma ludźmi — Odczyt ze skanu · XII 2026
 
-97. [„Deutsche Tageszeitung”, 16 VII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7) · DE  
+99. [„Deutsche Tageszeitung”, 16 VII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7) · DE  
    S. 7: ogłoszenie „Landaufenthalt”: dziesięcioro młodych do żniw — Odczyt ze skanu · XII 2026
 
-98. [„Deutsche Tageszeitung”, 22 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) · DE  
+100. [„Deutsche Tageszeitung”, 22 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) · DE  
    S. 4: Hans Menz i jego żona donoszą o narodzinach syna. W druku z błędem: „Meng” — Odczyt ze skanu · XII 2026
 
-99. [„Merseburger Tageblatt”, 4 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8) · DE  
+101. [„Merseburger Tageblatt”, 4 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8) · DE  
    S. 8: ogłoszenie zarządu Kefersteina: majątek szuka praktykanta. To samo ogłoszenie: „Saale-Zeitung”, 5 III 1927 — Odczyt tekstu maszynowego · XII 2026
 
-100. [Leipziger Zeitung, 13 X 1857](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S3FWW3Z2OKQSK3WL5OR4FKRJL46SEUEF?issuepage=6) · DE  
+102. [Leipziger Zeitung, 13 X 1857](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S3FWW3Z2OKQSK3WL5OR4FKRJL46SEUEF?issuepage=6) · DE  
    S. 6: nowi doktorzy filozofii uniwersytetu w Lipsku, od kwietnia do września 1857 roku. — Odczyt ze skanu · XII 2026
 
-101. [Berlinische Nachrichten, 20 IX 1859](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7) · DE  
+103. [Berlinische Nachrichten, 20 IX 1859](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7) · DE  
    S. 7: rodzice zawiadamiają o śmierci Ottona von Versena. — Odczyt ze skanu · XII 2026
 
-102. [Vorwärts, 26 V 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3) · DE  
+104. [Vorwärts, 26 V 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3) · DE  
    S. 3, „Schulmeister und Untermelker. Der Schweinestall als Schule”: skarga na szkołę w majątku Schönwerder w powiecie człuchowskim, tekst z kampanii wyborczej. — Odczyt ze skanu · XII 2026
 
-103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 VIII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) · DE  
+105. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 VIII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) · DE  
    S. 6, spis pól z uznanym zbożem na siew: „Mentz, Rittergutsbesitzer, Schönwerder”, 42,50 ha żyta. — Odczyt ze skanu · XII 2026
 
-104. [Berliner Tageblatt, 3 VII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LW33JR2H7LNTGVPPB3M7CV4F4XHGXO73?issuepage=6) · DE  
+106. [Berliner Tageblatt, 3 VII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LW33JR2H7LNTGVPPB3M7CV4F4XHGXO73?issuepage=6) · DE  
    S. 6: Keferstein, przewodniczący Landbundu i DNVP w Człuchowie, skazany na 130 marek grzywny. — Odczyt ze skanu · XII 2026
 
-105. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) · DE  
+107. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) · DE  
    S. 21: spadek po Walterze Kefersteinie z Lisewa, zmarłym 25 VIII 1928. — Odczyt ze skanu · XII 2026
 
-106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051) · PL  
+108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051) · PL  
    S. 11: plany budowy obiektów sportowych w gminie Debrzno, boisko w Skowarnkach i liczba sołectw bez boisk. — Tekst rozpoznany maszynowo · XII 2026
 
-107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274) · PL  
+109. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274) · PL  
    S. 5: dotacja dla Skowarnek na zajęcia w czasie ferii zimowych. — Tekst rozpoznany maszynowo · XII 2026
 
-108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
+110. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
    S. 14: zajęcia dla dzieci w Skowarnkach i Uniechówku podczas ferii. — Tekst rozpoznany maszynowo · XII 2026
 
-109. [Berlinische Nachrichten, 5 IX 1854](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PQQK5M267PLGYRARVWC6KZA2ZCQVSKM?issuepage=10) · DE  
+111. [Berlinische Nachrichten, 5 IX 1854](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PQQK5M267PLGYRARVWC6KZA2ZCQVSKM?issuepage=10) · DE  
    S. 10: zachęta do kupna książki Alexandra von Versena. — Tekst rozpoznany maszynowo · XII 2026
 
-110. [Berlinische Nachrichten, 10 VII 1856](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RKGQRJRALCCJ4GM2477UYEIYGKLEONAQ?issuepage=6) · DE  
+112. [Berlinische Nachrichten, 10 VII 1856](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RKGQRJRALCCJ4GM2477UYEIYGKLEONAQ?issuepage=6) · DE  
    S. 6: nowa gazeta „Ceres” w Gdańsku. — Tekst rozpoznany maszynowo · XII 2026
 
-111. [Bielefelder Kreisblatt, 7 II 1857](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQKQ2FTXNEOLU7TN5W3L6NTEPAQFJUOB?issuepage=3) · DE  
+113. [Bielefelder Kreisblatt, 7 II 1857](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQKQ2FTXNEOLU7TN5W3L6NTEPAQFJUOB?issuepage=3) · DE  
    S. 3: rolnicy czytają na zebraniu fragment książki Versena. — Tekst rozpoznany maszynowo · XII 2026
 
-112. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 119](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n198/mode/1up) · DE  
+114. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 119](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n198/mode/1up) · DE  
    licytacja młyna Johanna Neumanna, 14 lutego 1824 roku — Odczyt ze skanu · XII 2026
 
-113. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 267–268](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up) · DE  
+115. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 267–268](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up) · DE  
    sprzedaż sprzętów i bydła w młynie, sierpień 1824 roku — Odczyt ze skanu · XII 2026
 
-114. [Amtsblatt der Regierung zu Marienwerder, 1848](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642) · DE  
+116. [Amtsblatt der Regierung zu Marienwerder, 1848](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642) · DE  
    pierwszy termin licytacji pustkowia Schönwerder nr 1, 3 listopada 1848 roku — Tekst rozpoznany maszynowo · XII 2026
 
-115. [Amtsblatt der Regierung zu Marienwerder, 1848, s. 649](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) · DE  
+117. [Amtsblatt der Regierung zu Marienwerder, 1848, s. 649](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) · DE  
    licytacja pustkowia Schönwerder nr 1, małżeństwo Drews — Tekst rozpoznany maszynowo · XII 2026
 
-116. [Kölnische Zeitung, 17 X 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2) · DE  
+118. [Kölnische Zeitung, 17 X 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2) · DE  
    S. 2: Hans Menz ze Skowarnek ogłasza zaręczyny. — Odczyt ze skanu · XII 2026
 
-117. [Deutscher Reichsanzeiger, 19 I 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) · DE  
+119. [Deutscher Reichsanzeiger, 19 I 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) · DE  
    S. 26: nadzór sądu nad majątkiem Hansa Menza. — Odczyt ze skanu · XII 2026
 
-118. [Deutscher Reichsanzeiger, 20 IV 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25) · DE  
+120. [Deutscher Reichsanzeiger, 20 IV 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25) · DE  
    S. 25: koniec nadzoru. — Odczyt ze skanu · XII 2026
+
+121. [Głos Słupski, nr 55, 24 II 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) · PL  
+   Kalendarz walk z 1945 roku: miejscowości i dni ich zajęcia. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
