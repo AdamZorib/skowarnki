@@ -224,11 +224,27 @@ W lipcu 1919 roku ukazało się ogłoszenie „Landaufenthalt”, czyli „Pob
 
 Po polsku: pobyt na wsi. Dwór szuka dziesięciorga młodych ludzi do żniw, na osiem tygodni. Schönwerder to Skowarnki. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
 
+### Szkoła obok chlewa
+
+W maju 1920 roku, w czasie kampanii wyborczej, szkołę w Skowarnkach opisała gazeta „Vorwärts”. Był to dziennik socjaldemokratów, a tekst miał uderzyć w konserwatywnych właścicieli ziemskich. Znamy więc tylko głos jednej strony. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
+
+Według gazety nauczyciel od dziesięciu lat mieszkał w domu robotników dworskich, najpierw na poddaszu. 1 maja 1911 roku zapadła się pod nim podłoga wyłożona gliną. Dostał przepukliny i przeszedł dwie operacje. Potem nowy właściciel majątku chciał dać to poddasze pomocnikowi dojarza. Nauczyciela przeniesiono do innego domu robotników, na przedzielone poddasze. Poprosił o coś większego, ale mu odmówiono. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
+
+![Nauczyciel i pomocnik dojarza](assets/u_szkola1920.webp)
+
+Początek kpiącego tekstu o szkole w Skowarnkach, gazeta socjaldemokratów „Vorwärts” z 26 maja 1920 roku. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
+
+Podwórza szkoły nie ogrodzono. Ściany między izbą lekcyjną a chlewem miało nie być od 1911 roku. Gazeta kpiła, że świnie są „mile widzianymi gośćmi” na lekcjach. Nazwiska właściciela nie znała. Mimo to napisała, że pewnie wydaje on pieniądze na nowy zamach stanu. Dowodu nie podała. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3) Czy reszta się zgadzała i co odpowiedział dwór, nie wiemy.
+
 ### Kto tu rządził?
 
 Kto był wtedy właścicielem, trudno powiedzieć. W 1918 roku ogłoszenie podpisał „zarząd dóbr Kaestnera”. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) We wrześniu 1920 roku mieszkali tu Hans Meng, rotmistrz w stanie spoczynku, i jego żona Käthe. Właśnie urodził im się syn. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) W marcu 1927 roku podpis brzmiał już „zarząd dóbr Kefersteina”. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
 Majątek miał wtedy 3600 mórg, około 900 hektarów. Szukał młodego człowieka, który chciał się uczyć gospodarowania. Taki uczeń zwykle nie dostawał pensji, tylko sam płacił za utrzymanie. Ile, miano dopiero uzgodnić. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
+
+Jest jeszcze jedno nazwisko. W sierpniu 1919 roku w urzędowym spisie pól ze zbożem na siew właścicielem Skowarnek jest „Mentz”. Miał tu 42 i pół hektara żyta. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) Możliwe, że to Meng, tylko źle wydrukowany.
+
+Keferstein to nazwisko znane wtedy w powiecie. W 1925 roku człowiek o tym nazwisku kierował w Człuchowie związkiem rolników i nacjonalistyczną partią DNVP. Sąd skazał go na 130 marek grzywny za obrażenie przywódców katolickiej partii Centrum i naczelnika okręgu z [Koczały](https://adamzorib.github.io/koczala/). Pisała o tym wroga mu gazeta z Berlina. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LW33JR2H7LNTGVPPB3M7CV4F4XHGXO73?issuepage=6) Walter Keferstein, właściciel majątku Lisewo, zmarł w sierpniu 1928 roku. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) Czy któryś z nich miał Skowarnki, nie wiemy.
 
 ### Żuraw i czarny bocian
 
@@ -369,6 +385,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VIII 1913** — Gazeta podaje, że Neitzke kupił majątek za 900 000 marek. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
 
 **VII 1919** — Dwór szuka dziesięciorga młodych ludzi do żniw. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
+
+**26 V 1920** — Gazeta socjaldemokratów drukuje przed wyborami skargę na szkołę obok chlewa. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
 
 **III 1927** — Zarząd Kefersteina szuka praktykanta. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
@@ -887,6 +905,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 101. [Berlinische Nachrichten, 20 IX 1859](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7) · DE  
    S. 7: rodzice zawiadamiają o śmierci Ottona von Versena. — Odczyt ze skanu · XII 2026
+
+102. [Vorwärts, 26 V 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3) · DE  
+   S. 3, „Schulmeister und Untermelker. Der Schweinestall als Schule”: skarga na szkołę w majątku Schönwerder w powiecie człuchowskim, tekst z kampanii wyborczej. — Odczyt ze skanu · XII 2026
+
+103. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 28 VIII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) · DE  
+   S. 6, spis pól z uznanym zbożem na siew: „Mentz, Rittergutsbesitzer, Schönwerder”, 42,50 ha żyta. — Odczyt ze skanu · XII 2026
+
+104. [Berliner Tageblatt, 3 VII 1925](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LW33JR2H7LNTGVPPB3M7CV4F4XHGXO73?issuepage=6) · DE  
+   S. 6: Keferstein, przewodniczący Landbundu i DNVP w Człuchowie, skazany na 130 marek grzywny. — Odczyt ze skanu · XII 2026
+
+105. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) · DE  
+   S. 21: spadek po Walterze Kefersteinie z Lisewa, zmarłym 25 VIII 1928. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
