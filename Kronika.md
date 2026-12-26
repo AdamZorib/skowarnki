@@ -276,7 +276,7 @@ W 1985 roku działał tu punkt biblioteczny, czyli miejsce, gdzie można było
 
 PGR zlikwidowano i ludzie stracili pracę. W 1999 roku mieszkańcy odłączyli się od Uniechowa i założyli własne sołectwo. Tłumaczyli to „poczuciem zapomnienia”. [63](https://bip.debrzno.pl/200.html?file=3787) W styczniu 2002 roku drogę z Uniechowa zasypały dwumetrowe zaspy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
 
-W 2003 roku gmina wybrała Skowarnki do programu odnowy wsi. Kilku innym sołtysom się to nie podobało. Sołtys Boboszewa chciał losowania. „My szliśmy po cierniach. Nie czekaliśmy na pieniądze gminne”, odpowiedział sołtys Krzysztof Wieczorek. W końcu inni przyjęli decyzję gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) Dwa lata później w dawnej kotłowni otwarto świetlicę. Kosztowała około stu tysięcy złotych „i mnóstwo pracy włożonej przez mieszkańców”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Rok wcześniej zbudowano też wodociąg od strony Uniechowa. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Przedtem, jak wspominał sołtys, woda „była bardzo paskudna”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+W 2003 roku gmina wybrała Skowarnki do programu odnowy wsi. Kilku innym sołtysom się to nie podobało. Sołtys Boboszewa chciał losowania. „My szliśmy po cierniach. Nie czekaliśmy na pieniądze gminne”, odpowiedział sołtys Krzysztof Wieczorek. W końcu inni przyjęli decyzję gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) Dwa lata później w dawnej kotłowni otwarto świetlicę. Kosztowała około stu tysięcy złotych „i mnóstwo pracy włożonej przez mieszkańców”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Z tej okazji dożynki całej gminy Debrzno urządzono właśnie w Skowarnkach. Wystąpiły zespoły folklorystyczne, między innymi Słowinki z Debrzna. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Rok wcześniej zbudowano też wodociąg od strony Uniechowa. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Przedtem, jak wspominał sołtys, woda „była bardzo paskudna”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
 Domy po PGR były jednak w złym stanie. Wiosną 2005 roku w jednym z nich deszcz lał się do pokoi i trzeba było podstawiać wiadra. Remont zaczął się dzień po wizycie dziennikarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783)
 
@@ -299,6 +299,12 @@ W grudniu tego roku mieszkańcy usiedli w świetlicy do wspólnej wigilii. By�
 ### Gwóźdź na czas
 
 W maju 2005 roku dzieci ze Skowarnek zagrały w Debrznie sztukę „Kocie królestwo”. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781) Jesienią 2006 roku bawiły się na festynie z dziećmi ze świetlic w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/), [Słupi](https://adamzorib.github.io/slupia/), [Cierzniach](https://adamzorib.github.io/cierznie/) i [Rozworach](https://adamzorib.github.io/rozwory/). Festyn był najpewniej w Skowarnkach, bo tak zaczyna się tytuł wiadomości. Dzieci miały dziesięć konkurencji. Osobną wymyślono dla opiekunek. Wbijały na czas gwóźdź w pieniek. Najszybszej zajęło to 3,23 sekundy. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637)
+
+### Boisko i kulig
+
+Boisko, które skończono tuż przed jubileuszem, powstało z programu odnowy wsi. Wiosną 2007 roku gazeta pisała, że jest jednym z najlepszych w gminie. Pięć z piętnastu sołectw nie miało wtedy żadnego. Klub z Debrzna miał grać w Skowarnkach mecze ligowe, kiedy jego stadion będzie w remoncie. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051) Czy grał, nie wiemy.
+
+Pod koniec 2007 roku wsi przyznano dwa tysiące złotych na zajęcia dla dzieci w ferie. Projekt nazywał się „Odlotowe ferie nie tylko na sankach”. O pieniądze starały się 292 sołectwa i organizacje z całego kraju, dostało je 179 projektów. [107](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274) W ferie 2010 roku w Skowarnkach i w Uniechówku zajęcia były codziennie. Dzieci piekły kiełbaski, lepiły bałwana, były na kuligu i na dyskotece. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 ### Dwór, szkoła, jeziora
 
@@ -417,6 +423,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **X 2006** — Gazeta opisuje festyn świetlic. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637)
 
 **XII 2006** — Wspólna wigilia i kolędy w dwóch językach. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81647)
+
+**V 2007** — Gazeta chwali boisko w Skowarnkach. [106](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051)
+
+**II 2010** — Gazeta o feriach: kulig, bałwan i dyskoteka. [108](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609)
 
 ## Liczby, nazwy, osoby
 
@@ -917,6 +927,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 105. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 21 III 1929](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) · DE  
    S. 21: spadek po Walterze Kefersteinie z Lisewa, zmarłym 25 VIII 1928. — Odczyt ze skanu · XII 2026
+
+106. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82051) · PL  
+   S. 11: plany budowy obiektów sportowych w gminie Debrzno, boisko w Skowarnkach i liczba sołectw bez boisk. — Tekst rozpoznany maszynowo · XII 2026
+
+107. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 14 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82274) · PL  
+   S. 5: dotacja dla Skowarnek na zajęcia w czasie ferii zimowych. — Tekst rozpoznany maszynowo · XII 2026
+
+108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
+   S. 14: zajęcia dla dzieci w Skowarnkach i Uniechówku podczas ferii. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
