@@ -104,6 +104,12 @@ Alexander von Versen, najpewniej ten sam, pisał też dla rolników. W 1854 ro
 
 Rodzina von Versen w księdze szlacheckiej. Przy pierwszym synu dopisek: „poległ w Rosji, 1812”. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
 
+### Pościel, bydło i konie
+
+W 1824 roku młyn wodny niedaleko Skowarnek trzymał Johann Neumann. Miał go w dzierżawie wieczystej, czyli mógł go zostawić dzieciom, ale musiał płacić stały czynsz. 14 lutego ogłoszono licytację młyna i dwóch łanów ziemi. Wyceniono je na 588 talarów, 12 srebrnych groszy i 6 fenigów. Termin wyznaczono na 13 maja. [112](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n198/mode/1up)
+
+W sierpniu sąd dworski zapowiedział jeszcze jedną sprzedaż. 17 września o dziewiątej rano miały iść w młynie sprzęty, pościel, bydło i konie. Płacić trzeba było od razu. [113](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up) Czyje to były rzeczy, ogłoszenie nie mówi. Najpewniej Neumanna.
+
 ### Sąd pana ze dworu
 
 Młyn nie stał przy wsi. Na mapie z około 1800 roku widać go ponad dwa kilometry na północ, w lesie nad Szczyrą. [18](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) Trzydzieści lat później miał go Carl Buchholz. Najpewniej miał długi, bo młyn wystawiono na przymusową sprzedaż. Wyceniono go na 576 talarów, 29 srebrnych groszy i 6 fenigów. Licytację wyznaczono na 12 października 1832 roku, na dziewiątą rano, we dworze. [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491)
@@ -123,6 +129,10 @@ U góry, nad strumieniem, podpis „Schönwerdersche M.”, czyli młyn Schönw
 ### Goście w kościele
 
 Do 1829 roku tutejsi ewangelicy nie należeli do żadnej parafii. W kwietniu przydzielono wieś, młyn i leśniczówkę do kościoła w [Krzemieniewie](https://adamzorib.github.io/krzemieniewo/), ale tylko jako „gości”. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352) Majątek był gościem gdzie indziej, w [Bińczu](https://adamzorib.github.io/bincze/). Na stałe włączono wszystkich do Krzemieniewa dopiero w 1871 roku. [27](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=638) Tam chodziły też do szkoły dzieci z majątku i z młyna. [24](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n229/mode/1up)
+
+### Pustkowie numer 1
+
+Pustkowie to samotna zagroda daleko od wsi. Jesienią 1848 roku sąd w Człuchowie ogłosił licytację pustkowia Schönwerder numer 1, najpewniej koło Skowarnek. Trzymali je w dzierżawie wieczystej Carl Drews i jego żona Marie Auguste z domu Koch. Samo prawo dzierżawy wyceniono na ponad tysiąc talarów, a budynki na 600. Czynsz wynosił osiem talarów rocznie. Termin wyznaczono na początek stycznia 1849 roku. [114](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) Jak skończyła się licytacja, nie wiemy.
 
 ## 1871–1945 · Licytacja, rzepik i drzewo
 
@@ -344,9 +354,15 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1812** — Huzar Gustav von Versen ginie w Rosji. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
 
+**13 V 1824** — Termin licytacji młyna Johanna Neumanna. [112](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n198/mode/1up)
+
+**17 IX 1824** — Termin sprzedaży sprzętów i bydła w młynie. [113](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up)
+
 **6 IV 1829** — Ewangelicy zostają gośćmi kościoła w Krzemieniewie. [19](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352)
 
 **12 X 1832** — Dzień licytacji młyna Carla Buchholza. [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491)
+
+**I 1849** — Termin licytacji pustkowia numer 1. [114](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up)
 
 **I 1854** — Rotmistrz von Versen zostaje posłem. [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272)
 
@@ -953,6 +969,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 111. [Bielefelder Kreisblatt, 7 II 1857](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQKQ2FTXNEOLU7TN5W3L6NTEPAQFJUOB?issuepage=3) · DE  
    S. 3: rolnicy czytają na zebraniu fragment książki Versena. — Tekst rozpoznany maszynowo · XII 2026
+
+112. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 119](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n198/mode/1up) · DE  
+   licytacja młyna Johanna Neumanna, 14 lutego 1824 roku — Odczyt ze skanu · XII 2026
+
+113. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 267–268](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up) · DE  
+   sprzedaż sprzętów i bydła w młynie, sierpień 1824 roku — Odczyt ze skanu · XII 2026
+
+114. [Amtsblatt der Regierung zu Marienwerder, 1848, s. 649](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) · DE  
+   licytacja pustkowia Schönwerder nr 1, małżeństwo Drews — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
