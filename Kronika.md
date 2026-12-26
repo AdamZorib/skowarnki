@@ -226,9 +226,9 @@ Bank szukał kupca prawie dwa lata. W marcu 1907 roku miał Skowarnki na dług
 
 We wrześniu 1908 roku gazeta podała, że majątek kupił Paech, porucznik rezerwy. Dostał 2304 morgi, czyli niecałe 600 hektarów. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10) W grudniu 1910 roku pisał jednak o „swoim majątku” na 3600 mórg. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=20) To znowu mniej więcej tyle, ile było na początku. Skąd wziął resztę ziemi, nie wiemy.
 
-W sierpniu 1913 roku gazeta podała, że majątek kupił Neitzke. Zapłacił 900 000 marek za 3000 mórg. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
+W sierpniu 1913 roku gazeta podała, że majątek kupił Neitzke. Zapłacił 900 000 marek za 3000 mórg. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21) Cztery lata później, w czasie wojny, sprzedał go za 1 200 000 marek. Nowym właścicielem został Ludwig, jak podała gazeta w sierpniu 1917 roku. Majątek miał wtedy 3200 mórg, z tego ponad tysiąc mórg lasu. [130](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_180_170168/page/n5)
 
-W grudniu 1917 roku gazeta z Torunia pisała, że w powiecie człuchowskim majątki wciąż zmieniają właścicieli. Niektóre przeszły już w trzecie i czwarte ręce, a ceny ciągle rosły. Wśród sprzedanych wymieniła Skowarnki. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285) Kto je kupił, nie podała. We wrześniu 1918 roku ogłoszenie dworu podpisał już „zarząd dóbr Kaestnera”. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9)
+W grudniu 1917 roku gazeta z Torunia pisała, że w powiecie człuchowskim majątki wciąż zmieniają właścicieli. Niektóre przeszły już w trzecie i czwarte ręce, a ceny ciągle rosły. Wśród sprzedanych wymieniła Skowarnki. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285) Kto je kupił, nie podała. Może chodziło o sierpniową sprzedaż Ludwigowi, a może już o następną. We wrześniu 1918 roku ogłoszenie dworu podpisał już „zarząd dóbr Kaestnera”. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9)
 
 ### Dziewiętnaście nazwisk
 
@@ -437,6 +437,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **IX 1908** — Gazeta podaje, że majątek kupił porucznik Paech. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10)
 
 **VIII 1913** — Gazeta podaje, że Neitzke kupił majątek za 900 000 marek. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
+
+**VIII 1917** — Gazeta podaje, że Neitzke sprzedał majątek za 1 200 000 marek. [130](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_180_170168/page/n5)
 
 **XII 1917** — Gazeta wymienia Skowarnki wśród sprzedanych majątków. [124](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_292_170285)
 
@@ -1057,6 +1059,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VI 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) · PL  
    S. 1: „Pod napięciem”, awaria prądu w Cierzniach, Uniechowie, Uniechówku i Skowarnkach. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [„Die Presse”, Toruń, nr 180, VIII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_180_170168/page/n5) · DE  
+   Wiadomość z Czarnego z 1 sierpnia: Neitzke sprzedaje Schönwerder. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
