@@ -92,7 +92,7 @@ Kilka dni później do Barwic uciekali już następni. Stary kapitan von Lembcke
 
 Uciekał najpewniej Johann Friedrich Gustav von Versen, były oficer dragonów i powiatowy poborca podatków. Jego syn Gustav służył w pomorskich huzarach. W 1812 roku poszedł z Napoleonem na Rosję i tam zginął. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
 
-Majątek dostał drugi syn, Karl, urodzony tutaj w 1797 roku. W styczniu 1854 roku rotmistrz von Versen ze Schönwerder, najpewniej on, został posłem do pruskiego sejmu. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272) Jego syn Heinrich urodził się tu w 1835 roku i doszedł do stopnia generała. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
+Majątek dostał drugi syn, Karl, urodzony tutaj w 1797 roku. W styczniu 1854 roku rotmistrz von Versen ze Schönwerder, najpewniej on, został posłem do pruskiego sejmu. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272) Jego syn Heinrich urodził się tu w 1835 roku i doszedł do stopnia generała. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) W 1864 roku walczył jako młody oficer w wojnie z Danią. Został ciężko ranny i dostał order. Zmarł w Schöneberg pod Berlinem. Gazeta napisała o tym w listopadzie 1900 roku. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4) [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
 
 ![Ojciec i dwaj synowie](assets/versen1899.webp)
 
@@ -170,6 +170,24 @@ Wiadomość z Debrzna o śmierci leśniczego Vogla, z 10 stycznia 1891 roku.
 
 Pan Holtz wydzierżawił tu wojsku na dziesięć lat plac ćwiczeń. We wrześniu 1891 roku miała na nim ćwiczyć cała brygada, czyli kilka tysięcy ludzi. Jedzenie dla żołnierzy i koni kupowano w [Debrznie](https://adamzorib.github.io/debrzno/). Tak mocno podrożało, że podniosły się nawet ceny stancji. [76](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_204_245775/page/n2) Dwa lata później wyznaczono przymusową licytację majątku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278) Jak długo wojsko tu ćwiczyło, nie wiemy.
 
+### Maszyna do ziemniaków
+
+Jesienią 1891 roku przez kilka dni próbowano w okolicy nowej maszyny do kopania ziemniaków. Pracowała na dwóch polach: u pana Schmidta w Cierzniach i u pana Holtza w Skowarnkach. Zbudował ją Bathke, właściciel majątku w Cierzniach. Ciągnęły ją dwa konie albo dwa woły. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) Możliwe, że to ten sam Bathke, który w 1873 roku na wyborach [urządził losowanie z nożem](https://adamzorib.github.io/cierznie/#noz1873). Mógł to być też ktoś z jego rodziny.
+
+Pole Schmidta było mokre i tak zarośnięte, że przypominało łąkę. Maszyna wyrzucała ziemniaki na pas szeroki na metr. Zbierało je od sześciorga do ośmiorga dzieci ze szkoły, do naczyń z przeciętych beczek po śledziach. W Skowarnkach ziemia była trochę lepsza i maszyna spisała się „znakomicie”. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4)
+
+Bathke dorobił też urządzenie, które miało zbierać ziemniaki zamiast ludzi. Zrezygnował z niego, bo nie oddzielało kamieni, darni i grud gliny. Same maszyny chciał wyrabiać masowo i sprzedawać po 100 do 125 marek. Kilku gospodarzy zamówiło je już na następną jesień. Opisał to gazecie jeden z uczestników prób, więc mógł trochę chwalić. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) Czy Bathke zrobił więcej takich maszyn, nie wiemy.
+
+### Rower bez szosy
+
+W lipcu 1896 roku w gazecie z Grudziądza ukazało się ogłoszenie. Grünewald, inspektor gospodarczy ze Schönwerder, sprzedawał „prawie nowy” rower z mocnymi oponami. Chciał za niego 120 marek. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_165_257728/page/n7) Inspektor to był zarządca, najpewniej w tutejszym majątku.
+
+![„Ein fast neues Zweirad”](assets/u_rower1896a.webp)
+
+Po polsku: prawie nowy rower. Schönwerder bei Peterswalde to Skowarnki koło Cierzni. [79](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_165_257728/page/n7)
+
+Pod koniec sierpnia rower wciąż był na sprzedaż, za tyle samo. Tym razem Grünewald napisał dlaczego: „bo nie ma tu dojazdu do szosy”. Zgadzał się na dogodną spłatę. Mógł też wziąć w zamian „pożyteczne rzeczy”. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_203_257766/page/n3) Czy ktoś się zamienił, nie wiemy.
+
 ### Zakaz targów
 
 W listopadzie 1897 roku bydło w majątku zachorowało na pryszczycę, zaraźliwą chorobę pyska i racic. Na dworcu w [Bińczu](https://adamzorib.github.io/bincze/) nie wolno było ładować do wagonów krów, owiec i świń, a w Debrznie odwołano targ. Zwierząt nie wolno też było pędzić na cotygodniowe targi w Debrznie i [Lędyczku](https://adamzorib.github.io/ledyczek/). [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) W lipcu 1898 roku choroba wróciła. Znowu zakazano pędzić zwierzęta na targi w Lędyczku i Debrznie. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4)
@@ -178,7 +196,7 @@ Na początku sierpnia 1898 roku gazeta podała, że w szkole w Schönwerder j
 
 ### Sześćset owiec
 
-W 1903 roku majątek miał 892 hektary, 638 owiec, 105 sztuk bydła, 38 koni i parową gorzelnię. Prowadził go najpewniej zarządca wyznaczony przez sąd. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W czerwcu 1905 roku Karl Bauer kupił majątek Schönwerder za 466 500 marek. Wcześniej należał do prawnika nazwiskiem Calow. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) Gazeta napisała, że majątek leży koło Lipki. Najpewniej chodziło jednak o Skowarnki, bo rok później sprzedawała je pani Bauer. W październiku 1906 roku tutejsze dobra kupił od pani Bauer bank z Berlina. Takie banki dzieliły majątki na gospodarstwa. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) Tu do tego chyba nie doszło. W 1910 roku dwór miał tyle samo ziemi co przedtem. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+W 1903 roku majątek miał 892 hektary, 638 owiec, 105 sztuk bydła, 38 koni i parową gorzelnię. Prowadził go najpewniej zarządca wyznaczony przez sąd. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W czerwcu 1905 roku Karl Bauer kupił majątek Schönwerder za 466 500 marek. Wcześniej należał do prawnika nazwiskiem Calow. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) Gazeta napisała, że majątek leży koło Lipki. Najpewniej chodziło jednak o Skowarnki, bo rok później sprzedawała je pani Bauer. W październiku 1906 roku tutejsze dobra kupił od pani Bauer bank z Berlina. Takie banki dzieliły majątki na gospodarstwa. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) Tu do tego chyba nie doszło. W 1910 roku dwór miał tyle samo ziemi co przedtem. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
 
 Mieszkały na niej wtedy 143 osoby. Osiemnaście z nich mówiło po polsku. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
 
@@ -292,13 +310,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **2 IX 1891** — Książę Albrecht pruski przyjeżdża tu na paradę wojska. [71](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_206_245778/page/n2)
 
+**Jesień 1891** — Próby maszyny do kopania ziemniaków. [78](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4)
+
 **24 X 1893** — Dzień drugiej licytacji majątku. [37](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_209_246278)
+
+**VIII 1896** — Inspektor Grünewald nadal sprzedaje rower, bo nie ma tu dojazdu do szosy. [80](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_203_257766/page/n3)
 
 **XI 1897** — Pryszczyca w majątku. Zakaz ładowania bydła na dworcu w Bińczu. [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4)
 
 **1899** — Muzeum pisze o rzymskiej monecie. [2](https://www.digitale-sammlungen.de/de/view/bsb12021498?page=332)
 
 **IV 1900** — Młynarz Noetzel szuka czeladnika. [38](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_078_260177)
+
+**XI 1900** — Wiadomość o śmierci generała Heinricha von Versena. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4)
 
 **1903** — Majątek ma 638 owiec i gorzelnię. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up)
 
@@ -374,6 +398,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Karl von Versen** — rotmistrz, właściciel, najpewniej poseł
 
+**Heinrich von Versen** — generał, urodził się tutaj w 1835 roku
+
 **Carl Buchholz** — młynarz, 1832 rok
 
 **Rudolph, Albert i Ludwig Holtzowie** — właściciele, 1868–1893
@@ -387,6 +413,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Böse** — robotnik z Krzemieniewa, zaginął zimą 1888/1889 roku
 
 **Vogel** — leśniczy, zginął w 1891 roku
+
+**Bathke** — właściciel majątku w Cierzniach, zbudował maszynę do ziemniaków
+
+**Grünewald** — inspektor gospodarczy, sprzedawał rower w 1896 roku
 
 **W. Winkelmann** — prowadził gorzelnię, oddał monetę do muzeum
 
@@ -560,7 +590,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 274, nr 2881–2883: wieś 60 mieszkańców, młyn 3, leśniczówka 2. — Odczyt ze skanu · XII 2026
 
 18. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów w latach 1796–1802: wieś nad jeziorem, dalej na północ młyn, leśniczówka i „Königl. Schönwerdersches Revier”. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów w latach 1796–1802: wieś nad jeziorem, dalej na północ młyn, leśniczówka i „Königl. Schönwerdersches Revier”. — Odczyt ze skanu · XII 2026
 
 19. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1829](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=352) · DE  
    Zarządzenie z 6 IV 1829: wieś, młyn i leśniczówka przydzielone jako goście do kościoła ewangelickiego w Krzemieniewie. — Odczyt ze skanu · XII 2026
@@ -738,6 +768,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 77. [„Der Gesellige”, Grudziądz, nr 225, 1893](https://archive.org/details/kpbc.umk.pl.KM_02475_1893_225_246297/page/n6) · DE  
    Ogłoszenie komornika z Debrzna z 22 września: rzeczy po poruczniku Holtzu — Odczyt ze skanu · XII 2026
+
+78. [„Der Gesellige”, Grudziądz, nr 269, 17 listopada 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_269_245845/page/n4) · DE  
+   List jednego z gospodarzy: maszyna Bathkego do kopania ziemniaków próbowana w Peterswalde i u Holtza w Schönwerder. Dalszy ciąg na następnej stronie. — Odczyt ze skanu · XII 2026
+
+79. [„Der Gesellige”, Grudziądz, nr 165, 16 lipca 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_165_257728/page/n7) · DE  
+   Ogłoszenie: Grünewald, inspektor gospodarczy ze Schönwerder koło Peterswalde, sprzedaje prawie nowy rower za 120 marek — Odczyt ze skanu · XII 2026
+
+80. [„Der Gesellige”, Grudziądz, nr 203, 29 sierpnia 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_203_257766/page/n3) · DE  
+   Drugie ogłoszenie Grünewalda: rower na sprzedaż, bo nie ma tu dojazdu do szosy — Odczyt ze skanu · XII 2026
+
+81. [„Der Gesellige”, Grudziądz, nr 268, 15 listopada 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4) · DE  
+   Wiadomość o śmierci generała majora Heinricha von Versena, urodzonego w Schönwerder w Prusach Zachodnich — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
