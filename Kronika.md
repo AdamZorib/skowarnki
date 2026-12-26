@@ -96,6 +96,10 @@ Majątek dostał drugi syn, Karl, urodzony tutaj w 1797 roku. W styczniu 1854
 
 Karl miał więcej dzieci. Najstarszy syn, Otto, umarł 13 września 1859 roku w Gdańsku. Miał trzydzieści cztery lata. Do gazety napisali o tym rodzice, rotmistrz von Versen i jego żona, z domu von Wangenheim. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7) [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) Dwa lata wcześniej doktorem filozofii uniwersytetu w Lipsku został Alexander von Versen ze Schönwerder, który zajmował się rolnictwem. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S3FWW3Z2OKQSK3WL5OR4FKRJL46SEUEF?issuepage=6) Powiatu gazeta nie podała, ale to najpewniej ktoś z tej samej rodziny.
 
+Alexander von Versen, najpewniej ten sam, pisał też dla rolników. W 1854 roku berlińska gazeta wydrukowała odezwę „Do rolników Niemiec”. Polecała ona jego książkę „Die Natur in ihrem Walten”, czyli „Natura w działaniu”. Nazwała go praktycznym rolnikiem, który dobrze poznał nauki przyrodnicze. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PQQK5M267PLGYRARVWC6KZA2ZCQVSKM?issuepage=10) Od kwietnia 1856 roku wydawał w Gdańsku gazetę dla rolników „Ceres”. Wychodziła w piątki. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RKGQRJRALCCJ4GM2477UYEIYGKLEONAQ?issuepage=6)
+
+13 stycznia 1857 roku rolnicy w Heepen pod Bielefeldem spierali się, czy pole musi czasem leżeć odłogiem. Jeden z nich przeczytał fragment książki Versena. Było tam napisane, że to niepotrzebne, jeśli ziemię się osusza, nawozi i dobrze uprawia. Prawie wszyscy uznali jednak, że odłóg jest potrzebny. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQKQ2FTXNEOLU7TN5W3L6NTEPAQFJUOB?issuepage=3) Skąd był autor, te trzy gazety nie podają.
+
 ![Ojciec i dwaj synowie](assets/versen1899.webp)
 
 Rodzina von Versen w księdze szlacheckiej. Przy pierwszym synu dopisek: „poległ w Rosji, 1812”. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
@@ -346,6 +350,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **I 1854** — Rotmistrz von Versen zostaje posłem. [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272)
 
+**IV 1856** — Alexander von Versen zaczyna wydawać w Gdańsku gazetę dla rolników. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RKGQRJRALCCJ4GM2477UYEIYGKLEONAQ?issuepage=6)
+
 **13 IX 1859** — W Gdańsku umiera Otto von Versen, najstarszy syn dziedzica. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7)
 
 **25 IV 1868** — Rudolph Holtz ogłasza zaręczyny z Emmą Gamp. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217)
@@ -474,6 +480,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Karl von Versen** — rotmistrz, właściciel, najpewniej poseł
 
 **Heinrich von Versen** — generał, urodził się tutaj w 1835 roku
+
+**Alexander von Versen** — pisał dla rolników, wydawał gazetę „Ceres”
 
 **Carl Buchholz** — młynarz, 1832 rok
 
@@ -936,6 +944,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 108. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 26 II 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82609) · PL  
    S. 14: zajęcia dla dzieci w Skowarnkach i Uniechówku podczas ferii. — Tekst rozpoznany maszynowo · XII 2026
+
+109. [Berlinische Nachrichten, 5 IX 1854](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4PQQK5M267PLGYRARVWC6KZA2ZCQVSKM?issuepage=10) · DE  
+   S. 10: zachęta do kupna książki Alexandra von Versena. — Tekst rozpoznany maszynowo · XII 2026
+
+110. [Berlinische Nachrichten, 10 VII 1856](https://www.deutsche-digitale-bibliothek.de/newspaper/item/RKGQRJRALCCJ4GM2477UYEIYGKLEONAQ?issuepage=6) · DE  
+   S. 6: nowa gazeta „Ceres” w Gdańsku. — Tekst rozpoznany maszynowo · XII 2026
+
+111. [Bielefelder Kreisblatt, 7 II 1857](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LQKQ2FTXNEOLU7TN5W3L6NTEPAQFJUOB?issuepage=3) · DE  
+   S. 3: rolnicy czytają na zebraniu fragment książki Versena. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
