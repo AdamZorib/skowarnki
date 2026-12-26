@@ -132,7 +132,7 @@ Do 1829 roku tutejsi ewangelicy nie należeli do żadnej parafii. W kwietniu p
 
 ### Pustkowie numer 1
 
-Pustkowie to samotna zagroda daleko od wsi. Jesienią 1848 roku sąd w Człuchowie ogłosił licytację pustkowia Schönwerder numer 1, najpewniej koło Skowarnek. Trzymali je w dzierżawie wieczystej Carl Drews i jego żona Marie Auguste z domu Koch. Samo prawo dzierżawy wyceniono na ponad tysiąc talarów, a budynki na 600. Czynsz wynosił osiem talarów rocznie. Termin wyznaczono na początek stycznia 1849 roku. [114](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) Jak skończyła się licytacja, nie wiemy.
+Pustkowie to samotna zagroda daleko od wsi. Latem 1848 roku sąd w Człuchowie ogłosił licytację pustkowia Schönwerder numer 1, najpewniej koło Skowarnek. Trzymali je w dzierżawie wieczystej Carl Drews i jego żona Marie Auguste z domu Koch. Samo prawo dzierżawy wyceniono na ponad tysiąc talarów, a budynki na 600. Czynsz wynosił osiem talarów rocznie. Licytację wyznaczono na 3 listopada, a potem jeszcze raz na początek stycznia 1849 roku. [114](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642) [115](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) Jak skończyła się licytacja, nie wiemy.
 
 ## 1871–1945 · Licytacja, rzepik i drzewo
 
@@ -256,13 +256,13 @@ Właściciele często się tu zmieniali. W 1918 roku ogłoszenie podpisał „
 
 Majątek miał wtedy 3600 mórg, około 900 hektarów. Szukał młodego człowieka, który chciał się uczyć gospodarowania. Taki uczeń zwykle nie dostawał pensji, tylko sam płacił za utrzymanie. Ile, miano dopiero uzgodnić. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
-Nazwisko Menza drukowano różnie. W sierpniu 1919 roku w urzędowym spisie pól ze zbożem na siew właścicielem Skowarnek jest „Mentz”. Miał tu 42 i pół hektara żyta. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) To ten sam człowiek. We wrześniu 1920 roku inna gazeta wydrukowała z kolei „Meng”. Naprawdę nazywał się Hans Menz. Tak podpisał w październiku 1919 roku ogłoszenie o zaręczynach z Käthe Kreuzberg z domu Kemp. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
+Nazwisko Menza drukowano różnie. W sierpniu 1919 roku w urzędowym spisie pól ze zbożem na siew właścicielem Skowarnek jest „Mentz”. Miał tu 42 i pół hektara żyta. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) To ten sam człowiek. We wrześniu 1920 roku inna gazeta wydrukowała z kolei „Meng”. Naprawdę nazywał się Hans Menz. Tak podpisał w październiku 1919 roku ogłoszenie o zaręczynach z Käthe Kreuzberg z domu Kemp. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
 
 ![Hans Menz się zaręcza](assets/u_menz1919.webp)
 
-Rotmistrz Hans Menz ze Skowarnek ogłasza zaręczyny. Kölnische Zeitung, 17 października 1919 roku. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
+Rotmistrz Hans Menz ze Skowarnek ogłasza zaręczyny. Kölnische Zeitung, 17 października 1919 roku. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
 
-W styczniu 1926 roku majątek nadal należał do Menza. Piętnastego sąd w Debrznie wyznaczył mu nadzór. Menz sam o to prosił. Miało go to uchronić przed bankructwem. Jego interesów pilnował Ernst Barz z Buchhof. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) W kwietniu sąd skończył nadzór, bo Menz przez trzy miesiące nie złożył dobrego wniosku o układ z wierzycielami. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25)
+W styczniu 1926 roku majątek nadal należał do Menza. Piętnastego sąd w Debrznie wyznaczył mu nadzór. Menz sam o to prosił. Miało go to uchronić przed bankructwem. Jego interesów pilnował Ernst Barz z Buchhof. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) W kwietniu sąd skończył nadzór, bo Menz przez trzy miesiące nie złożył dobrego wniosku o układ z wierzycielami. [118](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25)
 
 Keferstein to nazwisko znane wtedy w powiecie. W 1925 roku człowiek o tym nazwisku kierował w Człuchowie związkiem rolników i nacjonalistyczną partią DNVP. Sąd skazał go na 130 marek grzywny za obrażenie przywódców katolickiej partii Centrum i naczelnika okręgu z [Koczały](https://adamzorib.github.io/koczala/). Pisała o tym wroga mu gazeta z Berlina. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LW33JR2H7LNTGVPPB3M7CV4F4XHGXO73?issuepage=6) Walter Keferstein, właściciel majątku Lisewo, zmarł w sierpniu 1928 roku. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) Czy któryś z nich miał Skowarnki, nie wiemy.
 
@@ -368,7 +368,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **12 X 1832** — Dzień licytacji młyna Carla Buchholza. [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491)
 
-**I 1849** — Termin licytacji pustkowia numer 1. [114](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up)
+**3 XI 1848** — Pierwszy termin licytacji pustkowia numer 1. [114](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642)
 
 **I 1854** — Rotmistrz von Versen zostaje posłem. [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272)
 
@@ -422,7 +422,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **26 V 1920** — Gazeta socjaldemokratów drukuje przed wyborami skargę na szkołę obok chlewa. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
 
-**15 I 1926** — Sąd wyznacza nadzór nad majątkiem Hansa Menza. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26)
+**15 I 1926** — Sąd wyznacza nadzór nad majątkiem Hansa Menza. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26)
 
 **III 1927** — Zarząd Kefersteina szuka praktykanta. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
@@ -984,16 +984,19 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 113. [Amtsblatt der Regierung zu Marienwerder, 1824, s. 267–268](https://archive.org/details/bub_gb__pwDAAAAcAAJ/page/n440/mode/1up) · DE  
    sprzedaż sprzętów i bydła w młynie, sierpień 1824 roku — Odczyt ze skanu · XII 2026
 
-114. [Amtsblatt der Regierung zu Marienwerder, 1848, s. 649](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) · DE  
+114. [Amtsblatt der Regierung zu Marienwerder, 1848](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642) · DE  
+   pierwszy termin licytacji pustkowia Schönwerder nr 1, 3 listopada 1848 roku — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Amtsblatt der Regierung zu Marienwerder, 1848, s. 649](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) · DE  
    licytacja pustkowia Schönwerder nr 1, małżeństwo Drews — Tekst rozpoznany maszynowo · XII 2026
 
-115. [Kölnische Zeitung, 17 X 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2) · DE  
+116. [Kölnische Zeitung, 17 X 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2) · DE  
    S. 2: Hans Menz ze Skowarnek ogłasza zaręczyny. — Odczyt ze skanu · XII 2026
 
-116. [Deutscher Reichsanzeiger, 19 I 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) · DE  
+117. [Deutscher Reichsanzeiger, 19 I 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) · DE  
    S. 26: nadzór sądu nad majątkiem Hansa Menza. — Odczyt ze skanu · XII 2026
 
-117. [Deutscher Reichsanzeiger, 20 IV 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25) · DE  
+118. [Deutscher Reichsanzeiger, 20 IV 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25) · DE  
    S. 25: koniec nadzoru. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
