@@ -306,9 +306,9 @@ W 1985 roku działał tu punkt biblioteczny, czyli miejsce, gdzie można było
 
 PGR zlikwidowano i ludzie stracili pracę. W 1999 roku mieszkańcy odłączyli się od Uniechowa i założyli własne sołectwo. Tłumaczyli to „poczuciem zapomnienia”. [63](https://bip.debrzno.pl/200.html?file=3787) W styczniu 2002 roku drogę z Uniechowa zasypały dwumetrowe zaspy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
 
-W 2003 roku gmina wybrała Skowarnki do programu odnowy wsi. Kilku innym sołtysom się to nie podobało. Sołtys Boboszewa chciał losowania. „My szliśmy po cierniach. Nie czekaliśmy na pieniądze gminne”, odpowiedział sołtys Krzysztof Wieczorek. W końcu inni przyjęli decyzję gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) Dwa lata później w dawnej kotłowni otwarto świetlicę. Kosztowała około stu tysięcy złotych „i mnóstwo pracy włożonej przez mieszkańców”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Z tej okazji dożynki całej gminy Debrzno urządzono właśnie w Skowarnkach. Wystąpiły zespoły folklorystyczne, między innymi Słowinki z Debrzna. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Rok wcześniej zbudowano też wodociąg od strony Uniechowa. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Przedtem, jak wspominał sołtys, woda „była bardzo paskudna”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+W 2003 roku gmina wybrała Skowarnki do programu odnowy wsi. Kilku innym sołtysom się to nie podobało. Sołtys Boboszewa chciał losowania. „My szliśmy po cierniach. Nie czekaliśmy na pieniądze gminne”, odpowiedział sołtys Krzysztof Wieczorek. W końcu inni przyjęli decyzję gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) Dwa lata później w dawnej kotłowni otwarto świetlicę. Kosztowała około stu tysięcy złotych „i mnóstwo pracy włożonej przez mieszkańców”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Z tej okazji dożynki całej gminy Debrzno urządzono właśnie w Skowarnkach. Wystąpiły zespoły folklorystyczne, między innymi Słowinki z Debrzna. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Kiedy zaczynano remont kotłowni, byli tacy, „którzy pukali się w czoło”, wspominał sołtys. Mówili, że nic z tego nie wyjdzie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) W 2004 roku zbudowano też wodociąg od strony Uniechowa. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Przedtem, jak wspominał sołtys, woda „była bardzo paskudna”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
-Domy po PGR były jednak w złym stanie. Wiosną 2005 roku w jednym z nich deszcz lał się do pokoi i trzeba było podstawiać wiadra. Remont zaczął się dzień po wizycie dziennikarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783)
+Domy po PGR były jednak w złym stanie. Wiosną 2005 roku w jednym z nich deszcz lał się do pokoi i trzeba było podstawiać wiadra. Remont zaczął się dzień po wizycie dziennikarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783) Rok wcześniej, w ostatnią niedzielę maja 2004 roku, w kilku wsiach, także w Skowarnkach, nagle skoczyło napięcie i paliły się telewizory. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) Więcej o tym jest w [kronice Uniechowa](https://adamzorib.github.io/uniechow/#napiecie).
 
 ### Jeże na eksport
 
@@ -317,6 +317,14 @@ Przyjechał kiedyś „jakiś facet z gór” i zaproponował ludziom, że bę
 Z drutu i brzozowych gałązek robiła dziki, sowy, wiewiórki i jeże. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783) W 2002 roku jeże sprzedawano już w Szwecji. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67400) W 2003 roku wyroby Wójcików dostały 94,5 punktu na sto. Był to najlepszy wynik w konkursie, który obejmował cztery województwa. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596) Umiała posługiwać się wiertarką i piłą motorową. Mąż przywoził gałęzie, córki pomagały szyć. „Tu trzeba przecież mieć ręce jak imadła”, mówili ci, którzy spróbowali. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67400)
 
 W tym samym czasie Stanisław Michalak, dawny pracownik PGR, rzeźbił ludzi przy pracy, ptaki i zwierzęta. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558)
+
+### Wrotycz i dzik z certyfikatem
+
+Po upadku PGR Maria Wójcik zarabiała na zbieraniu ziół. Kiedy zajęła się brzozą, dalej skupowała je od innych. Latem 2006 roku pod jej warsztat podjechał samochód. Trzej młodzi mieszkańcy Krzemieniewa wyładowali kilkadziesiąt kilogramów wrotyczu, ziela o żółtych kwiatach. Pracowali trzy godziny i dostali około 19 złotych. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+Rok wcześniej gazeta napisała, że jej figury mają certyfikat fundacji „Cepelia”. Za każdy taki dokument trzeba było płacić. Dostały go więc tylko te wyroby, które sprzedawały się najlepiej: dzik, dzban, koszyczek, drzewko, sowa i jeż. Wiewiórka była nowością i na tej liście jej nie ma. Kupujący, jak mówiła, mieli dzięki certyfikatowi odliczać podatek VAT. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783)
+
+W 2010 roku pokazała swoje wyroby na targach w Debrznie. Gazeta napisała, że robi je od 1999 roku. Zaczęła dla firmy, która „z czasem przestała zamawiać”. Teraz, mówiła, robi to hobbystycznie i czasem coś sprzedaje. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82647)
 
 ### Sześćset pięćdziesiąte urodziny
 
@@ -459,6 +467,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **wiosna 2003** — Spór o program odnowy wsi. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549)
 
 **XII 2003** — Najwyższa nota dla wyrobów z brzozy. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596)
+
+**30 V 2004** — Za wysokie napięcie w sieci, także w Skowarnkach. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234)
+
+**V 2005** — Gazeta pisze o certyfikacie „Cepelii” dla figur z brzozy. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783)
 
 **10 IX 2005** — Dożynki i otwarcie świetlicy w kotłowni. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
 
@@ -1033,6 +1045,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 125. [Deutsche Tageszeitung, Berlin, 28 I 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U53WCYUNIXAD3MOPLP7BYVQTWLLG257E?issuepage=11) · DE  
    S. 11: dwór „Schönwerder, Krs. Schlochau” sprzedaje barana. — Odczyt ze skanu · XII 2026
+
+126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 V 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783) · PL  
+   S. 13: „Certyfikat na dzika... Brzozowe z atestem”. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 X 2010](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82647) · PL  
+   S. 14: targi rękodzieła w Debrznie. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 11 VIII 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628) · PL  
+   S. 13: „Silni razem”, wypowiedź sołtysa Skowarnek. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 VI 2004](https://bibliotekacyfrowa.eu/dlibra/publication/edition/78234) · PL  
+   S. 1: „Pod napięciem”, awaria prądu w Cierzniach, Uniechowie, Uniechówku i Skowarnkach. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
