@@ -192,7 +192,7 @@ Pod koniec sierpnia rower wciąż był na sprzedaż, za tyle samo. Tym razem Gr�
 
 W listopadzie 1897 roku bydło w majątku zachorowało na pryszczycę, zaraźliwą chorobę pyska i racic. Na dworcu w [Bińczu](https://adamzorib.github.io/bincze/) nie wolno było ładować do wagonów krów, owiec i świń, a w Debrznie odwołano targ. Zwierząt nie wolno też było pędzić na cotygodniowe targi w Debrznie i [Lędyczku](https://adamzorib.github.io/ledyczek/). [73](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_271_264812/page/n4) W lipcu 1898 roku choroba wróciła. Znowu zakazano pędzić zwierzęta na targi w Lędyczku i Debrznie. [72](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_162_259218/page/n4)
 
-Na początku sierpnia 1898 roku gazeta podała, że w szkole w Schönwerder jest wolne miejsce. Był tam tylko jeden nauczyciel. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n4)
+Na początku sierpnia 1898 roku gazeta podała, że w szkole w Schönwerder jest wolne miejsce. Był tam tylko jeden nauczyciel. [74](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_179_259237/page/n4) W wykazie z listopada 1900 roku posada jest nadal jedna, a szkoła wspólna dla katolików i ewangelików. [82](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560)
 
 ### Sześćset owiec
 
@@ -780,6 +780,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [„Der Gesellige”, Grudziądz, nr 268, 15 listopada 1900](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4) · DE  
    Wiadomość o śmierci generała majora Heinricha von Versena, urodzonego w Schönwerder w Prusach Zachodnich — Odczyt ze skanu · XII 2026
+
+82. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 484, powiat Schlochau, nr 76: Schönwerder, oba wyznania („par.”), jedna posada nauczyciela. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
