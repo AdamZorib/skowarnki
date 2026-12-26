@@ -1003,7 +1003,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    sprzedaż sprzętów i bydła w młynie, sierpień 1824 roku — Odczyt ze skanu · XII 2026
 
 116. [Amtsblatt der Regierung zu Marienwerder, 1848](https://www.digitale-sammlungen.de/de/view/bsb10014920?page=642) · DE  
-   pierwszy termin licytacji pustkowia Schönwerder nr 1, 3 listopada 1848 roku — Tekst rozpoznany maszynowo · XII 2026
+   s. 384: pierwszy termin licytacji pustkowia Schönwerder nr 1, 3 listopada 1848 roku, z wyceną — Odczyt ze skanu · XII 2026
 
 117. [Amtsblatt der Regierung zu Marienwerder, 1848, s. 649](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) · DE  
    licytacja pustkowia Schönwerder nr 1, małżeństwo Drews — Tekst rozpoznany maszynowo · XII 2026
