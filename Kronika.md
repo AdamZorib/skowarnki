@@ -94,6 +94,8 @@ Uciekał najpewniej Johann Friedrich Gustav von Versen, były oficer dragonów i
 
 Majątek dostał drugi syn, Karl, urodzony tutaj w 1797 roku. W styczniu 1854 roku rotmistrz von Versen ze Schönwerder, najpewniej on, został posłem do pruskiego sejmu. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272) Jego syn Heinrich urodził się tu w 1835 roku i doszedł do stopnia generała. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) W 1864 roku walczył jako młody oficer w wojnie z Danią. Został ciężko ranny i dostał order. Zmarł w Schöneberg pod Berlinem. Gazeta napisała o tym w listopadzie 1900 roku. [81](https://archive.org/details/kpbc.umk.pl.KM_02475_1900_268_260960/page/n4) [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
 
+Karl miał więcej dzieci. Najstarszy syn, Otto, umarł 13 września 1859 roku w Gdańsku. Miał trzydzieści cztery lata. Do gazety napisali o tym rodzice, rotmistrz von Versen i jego żona, z domu von Wangenheim. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7) [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725) Dwa lata wcześniej doktorem filozofii uniwersytetu w Lipsku został Alexander von Versen ze Schönwerder, który zajmował się rolnictwem. [100](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S3FWW3Z2OKQSK3WL5OR4FKRJL46SEUEF?issuepage=6) Powiatu gazeta nie podała, ale to najpewniej ktoś z tej samej rodziny.
+
 ![Ojciec i dwaj synowie](assets/versen1899.webp)
 
 Rodzina von Versen w księdze szlacheckiej. Przy pierwszym synu dopisek: „poległ w Rosji, 1812”. [15](https://www.digitale-sammlungen.de/de/view/bsb12031707?page=725)
@@ -321,6 +323,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **12 X 1832** — Dzień licytacji młyna Carla Buchholza. [20](https://www.digitale-sammlungen.de/de/view/bsb10014904?page=491)
 
 **I 1854** — Rotmistrz von Versen zostaje posłem. [22](https://www.digitale-sammlungen.de/de/view/bsb10487672?page=272)
+
+**13 IX 1859** — W Gdańsku umiera Otto von Versen, najstarszy syn dziedzica. [101](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7)
 
 **25 IV 1868** — Rudolph Holtz ogłasza zaręczyny z Emmą Gamp. [25](https://www.digitale-sammlungen.de/de/view/bsb10486295?page=217)
 
@@ -877,6 +881,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Merseburger Tageblatt”, 4 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8) · DE  
    S. 8: ogłoszenie zarządu Kefersteina: majątek szuka praktykanta. To samo ogłoszenie: „Saale-Zeitung”, 5 III 1927 — Odczyt tekstu maszynowego · XII 2026
+
+100. [Leipziger Zeitung, 13 X 1857](https://www.deutsche-digitale-bibliothek.de/newspaper/item/S3FWW3Z2OKQSK3WL5OR4FKRJL46SEUEF?issuepage=6) · DE  
+   S. 6: nowi doktorzy filozofii uniwersytetu w Lipsku, od kwietnia do września 1857 roku. — Odczyt ze skanu · XII 2026
+
+101. [Berlinische Nachrichten, 20 IX 1859](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OQQFCAIE6RJTEQ7ULU33I2ZA76CWNBEL?issuepage=7) · DE  
+   S. 7: rodzice zawiadamiają o śmierci Ottona von Versena. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
