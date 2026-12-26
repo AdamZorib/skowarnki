@@ -228,13 +228,13 @@ W [PGR](https://adamzorib.github.io/czarne/slownik.html#pgr) pracowali tu prawie
 
 Dawna szkoła w Skowarnkach. Kto i kiedy zrobił zdjęcie, nie wiemy. Wikimedia Commons, domena publiczna. [66](https://commons.wikimedia.org/wiki/File:Skowarnki_Stara_szko%C5%82a.jpg)
 
-W grudniu 1987 roku gazeta napisała, że na osiedlu PGR otwarto sklep. Sklepy były więc już we wszystkich wsiach gminy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
+W 1985 roku działał tu punkt biblioteczny, czyli miejsce, gdzie można było wypożyczyć książki. Prowadzono go społecznie, czyli bez zapłaty. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) W grudniu 1987 roku gazeta napisała, że na osiedlu PGR otwarto sklep. Sklepy były więc już we wszystkich wsiach gminy. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
 
 ### Na swoim
 
 PGR zlikwidowano i ludzie stracili pracę. W 1999 roku mieszkańcy odłączyli się od Uniechowa i założyli własne sołectwo. Tłumaczyli to „poczuciem zapomnienia”. [63](https://bip.debrzno.pl/200.html?file=3787) W styczniu 2002 roku drogę z Uniechowa zasypały dwumetrowe zaspy. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67387)
 
-W 2003 roku gmina wybrała Skowarnki do programu odnowy wsi. Kilku innym sołtysom się to nie podobało. Sołtys Boboszewa chciał losowania. „My szliśmy po cierniach. Nie czekaliśmy na pieniądze gminne”, odpowiedział sołtys Krzysztof Wieczorek. W końcu inni przyjęli decyzję gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) Dwa lata później w dawnej kotłowni otwarto świetlicę. Kosztowała około stu tysięcy złotych „i mnóstwo pracy włożonej przez mieszkańców”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
+W 2003 roku gmina wybrała Skowarnki do programu odnowy wsi. Kilku innym sołtysom się to nie podobało. Sołtys Boboszewa chciał losowania. „My szliśmy po cierniach. Nie czekaliśmy na pieniądze gminne”, odpowiedział sołtys Krzysztof Wieczorek. W końcu inni przyjęli decyzję gminy. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549) Dwa lata później w dawnej kotłowni otwarto świetlicę. Kosztowała około stu tysięcy złotych „i mnóstwo pracy włożonej przez mieszkańców”. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957) Rok wcześniej zbudowano też wodociąg od strony Uniechowa. [84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) Przedtem, jak wspominał sołtys, woda „była bardzo paskudna”. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
 
 Domy po PGR były jednak w złym stanie. Wiosną 2005 roku w jednym z nich deszcz lał się do pokoi i trzeba było podstawiać wiadra. Remont zaczął się dzień po wizycie dziennikarza. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81783)
 
@@ -254,13 +254,17 @@ Latem 2006 roku wieś szykowała się do jubileuszu. W oknie sklepu leżał pr
 
 W grudniu tego roku mieszkańcy usiedli w świetlicy do wspólnej wigilii. Były jasełka i pierogi z kapustą. Kolędy śpiewano po polsku i po ukraińsku. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81647)
 
+### Gwóźdź na czas
+
+W maju 2005 roku dzieci ze Skowarnek zagrały w Debrznie sztukę „Kocie królestwo”. [85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781) Jesienią 2006 roku bawiły się na festynie z dziećmi ze świetlic w [Starym Gronowie](https://adamzorib.github.io/stare-gronowo/), [Słupi](https://adamzorib.github.io/slupia/), [Cierzniach](https://adamzorib.github.io/cierznie/) i [Rozworach](https://adamzorib.github.io/rozwory/). Festyn był najpewniej w Skowarnkach, bo tak zaczyna się tytuł wiadomości. Dzieci miały dziesięć konkurencji. Osobną wymyślono dla opiekunek. Wbijały na czas gwóźdź w pieniek. Najszybszej zajęło to 3,23 sekundy. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637)
+
 ### Dwór, szkoła, jeziora
 
 ![Dwór jesienią](assets/dwor2007.webp)
 
 Fot. Saszka89, Wikimedia Commons, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.pl). [65](https://commons.wikimedia.org/wiki/File:Skowarnki_Palac.jpg)
 
-Dwór stoi do dziś w parku i jest prywatny. W dawnej szkole jest kaplica. [63](https://bip.debrzno.pl/200.html?file=3787) W jeziorach Czarnowo Duże i Czarnowo Małe żyje różanka, mała ryba pod ochroną. [63](https://bip.debrzno.pl/200.html?file=3787) W 2021 roku w Skowarnkach mieszkały 184 osoby. [64](https://pl.wikipedia.org/wiki/Skowarnki)
+Dwór stoi do dziś w parku i jest prywatny. W dawnej szkole jest kaplica. [63](https://bip.debrzno.pl/200.html?file=3787) W jeziorach Czarnowo Duże i Czarnowo Małe żyje różanka, mała ryba pod ochroną. [63](https://bip.debrzno.pl/200.html?file=3787) W 2002 roku spis naliczył tu 196 osób w 55 gospodarstwach domowych. W osiemnastu z nich mieszkało pięć osób albo więcej. [87](https://www.polskawliczbach.pl/osada_Skowarnki) W 2021 roku w Skowarnkach mieszkały 184 osoby. [64](https://pl.wikipedia.org/wiki/Skowarnki)
 
 ## Kalendarium
 
@@ -338,6 +342,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1971** — PGR szuka ludzi do pracy. [50](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70990) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71265)
 
+**III 1985** — We wsi działa punkt biblioteczny. [83](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346)
+
 **XII 1987** — Gazeta pisze o nowym sklepie na osiedlu PGR. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
 
 **1999** — Skowarnki mają własne sołectwo. [63](https://bip.debrzno.pl/200.html?file=3787)
@@ -351,6 +357,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **10 IX 2005** — Dożynki i otwarcie świetlicy w kotłowni. [60](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81957)
 
 **5 VIII 2006** — Wieś świętuje 650 lat. [61](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81628)
+
+**X 2006** — Gazeta opisuje festyn świetlic. [86](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637)
 
 **XII 2006** — Wspólna wigilia i kolędy w dwóch językach. [62](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81647)
 
@@ -371,6 +379,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 163 | 15 domów. [40](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=178) |
 | 1905 | 138 | 12 domów. [42](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n70/mode/1up) |
 | 1910 | 143 | 10 domów. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) |
+| 2002 | 196 | Spis powszechny. [87](https://www.polskawliczbach.pl/osada_Skowarnki) |
 | 2008 | 164 | Dane gminy. [63](https://bip.debrzno.pl/200.html?file=3787) |
 | 2021 | 184 | Spis powszechny. [64](https://pl.wikipedia.org/wiki/Skowarnki) |
 
@@ -783,6 +792,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=560) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 484, powiat Schlochau, nr 76: Schönwerder, oba wyznania („par.”), jedna posada nauczyciela. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+83. [Głos Pomorza, 22 III 1985, nr 69 (10195)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3346) · PL  
+   Punkty biblioteczne prowadzone społecznie w Buce, Drozdowie, Prusinowie i Skowarnkach. — Tekst rozpoznany maszynowo · XII 2026
+
+84. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 20 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81638) · PL  
+   Płatny tekst gminy Debrzno. 2004 rok: budowa wodociągu Uniechów Wybudowanie–Skowarnki. — Tekst rozpoznany maszynowo · XII 2026
+
+85. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 V 2005, nr 18 (347)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81781) · PL  
+   Przegląd teatrów dziecięcych w Debrznie. Dzieci ze Skowarnek zagrały „Kocie królestwo”. — Tekst rozpoznany maszynowo · XII 2026
+
+86. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 13 X 2006](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81637) · PL  
+   „Skowarnki. Integracja świetlic”: pierwszy Festyn Integracyjny Świetlic Środowiskowych gminy Debrzno. Miejsce tylko z tytułu. — Tekst rozpoznany maszynowo · XII 2026
+
+87. [Osada Skowarnki w liczbach, polskawliczbach.pl](https://www.polskawliczbach.pl/osada_Skowarnki) · PL  
+   Spis powszechny 2002: 196 mieszkańców, 55 gospodarstw domowych, w tym 18 liczących pięć osób lub więcej. — Opracowanie wtórne · odczyt XII 2026
 
 ## O opracowaniu
 
