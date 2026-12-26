@@ -252,11 +252,17 @@ Podwórza szkoły nie ogrodzono. Ściany między izbą lekcyjną a chlewem mia�
 
 ### Kto tu rządził?
 
-Kto był wtedy właścicielem, trudno powiedzieć. W 1918 roku ogłoszenie podpisał „zarząd dóbr Kaestnera”. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) We wrześniu 1920 roku mieszkali tu Hans Meng, rotmistrz w stanie spoczynku, i jego żona Käthe. Właśnie urodził im się syn. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) W marcu 1927 roku podpis brzmiał już „zarząd dóbr Kefersteina”. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
+Właściciele często się tu zmieniali. W 1918 roku ogłoszenie podpisał „zarząd dóbr Kaestnera”. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) We wrześniu 1920 roku mieszkali tu Hans Menz, rotmistrz w stanie spoczynku, i jego żona Käthe. Właśnie urodził im się syn. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) W marcu 1927 roku podpis brzmiał już „zarząd dóbr Kefersteina”. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
 Majątek miał wtedy 3600 mórg, około 900 hektarów. Szukał młodego człowieka, który chciał się uczyć gospodarowania. Taki uczeń zwykle nie dostawał pensji, tylko sam płacił za utrzymanie. Ile, miano dopiero uzgodnić. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
-Jest jeszcze jedno nazwisko. W sierpniu 1919 roku w urzędowym spisie pól ze zbożem na siew właścicielem Skowarnek jest „Mentz”. Miał tu 42 i pół hektara żyta. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) Możliwe, że to Meng, tylko źle wydrukowany.
+Nazwisko Menza drukowano różnie. W sierpniu 1919 roku w urzędowym spisie pól ze zbożem na siew właścicielem Skowarnek jest „Mentz”. Miał tu 42 i pół hektara żyta. [103](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GQOKYO4B6UOF3Q45BBTY7ZLCX4TXT3YO?issuepage=6) To ten sam człowiek. We wrześniu 1920 roku inna gazeta wydrukowała z kolei „Meng”. Naprawdę nazywał się Hans Menz. Tak podpisał w październiku 1919 roku ogłoszenie o zaręczynach z Käthe Kreuzberg z domu Kemp. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
+
+![Hans Menz się zaręcza](assets/u_menz1919.webp)
+
+Rotmistrz Hans Menz ze Skowarnek ogłasza zaręczyny. Kölnische Zeitung, 17 października 1919 roku. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2)
+
+W styczniu 1926 roku majątek nadal należał do Menza. Piętnastego sąd w Debrznie wyznaczył mu nadzór. Menz sam o to prosił. Miało go to uchronić przed bankructwem. Jego interesów pilnował Ernst Barz z Buchhof. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) W kwietniu sąd skończył nadzór, bo Menz przez trzy miesiące nie złożył dobrego wniosku o układ z wierzycielami. [117](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25)
 
 Keferstein to nazwisko znane wtedy w powiecie. W 1925 roku człowiek o tym nazwisku kierował w Człuchowie związkiem rolników i nacjonalistyczną partią DNVP. Sąd skazał go na 130 marek grzywny za obrażenie przywódców katolickiej partii Centrum i naczelnika okręgu z [Koczały](https://adamzorib.github.io/koczala/). Pisała o tym wroga mu gazeta z Berlina. [104](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LW33JR2H7LNTGVPPB3M7CV4F4XHGXO73?issuepage=6) Walter Keferstein, właściciel majątku Lisewo, zmarł w sierpniu 1928 roku. [105](https://www.deutsche-digitale-bibliothek.de/newspaper/item/YVEIY4UCT5JSCEKRKXJ6S5Q7JG6QIC3D?issuepage=21) Czy któryś z nich miał Skowarnki, nie wiemy.
 
@@ -415,6 +421,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VII 1919** — Dwór szuka dziesięciorga młodych ludzi do żniw. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
 
 **26 V 1920** — Gazeta socjaldemokratów drukuje przed wyborami skargę na szkołę obok chlewa. [102](https://www.deutsche-digitale-bibliothek.de/newspaper/item/D7G5U4IB5KKTMPYSSGQCDQL4A2FNTANX?issuepage=3)
+
+**15 I 1926** — Sąd wyznacza nadzór nad majątkiem Hansa Menza. [116](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26)
 
 **III 1927** — Zarząd Kefersteina szuka praktykanta. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
@@ -929,7 +937,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 7: ogłoszenie „Landaufenthalt”: dziesięcioro młodych do żniw — Odczyt ze skanu · XII 2026
 
 98. [„Deutsche Tageszeitung”, 22 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) · DE  
-   S. 4: Hans Meng i jego żona donoszą o narodzinach syna — Odczyt ze skanu · XII 2026
+   S. 4: Hans Menz i jego żona donoszą o narodzinach syna. W druku z błędem: „Meng” — Odczyt ze skanu · XII 2026
 
 99. [„Merseburger Tageblatt”, 4 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8) · DE  
    S. 8: ogłoszenie zarządu Kefersteina: majątek szuka praktykanta. To samo ogłoszenie: „Saale-Zeitung”, 5 III 1927 — Odczyt tekstu maszynowego · XII 2026
@@ -978,6 +986,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 114. [Amtsblatt der Regierung zu Marienwerder, 1848, s. 649](https://archive.org/details/bub_gb_i8sDAAAAcAAJ/page/n1048/mode/1up) · DE  
    licytacja pustkowia Schönwerder nr 1, małżeństwo Drews — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Kölnische Zeitung, 17 X 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DIMXSYSZZO5H6CQFZX75KDC7FCMQ4ICX?issuepage=2) · DE  
+   S. 2: Hans Menz ze Skowarnek ogłasza zaręczyny. — Odczyt ze skanu · XII 2026
+
+116. [Deutscher Reichsanzeiger, 19 I 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/BYE7XO4JAMHYUDQG266DIKR4MCF5ZVYR?issuepage=26) · DE  
+   S. 26: nadzór sądu nad majątkiem Hansa Menza. — Odczyt ze skanu · XII 2026
+
+117. [Deutscher Reichsanzeiger, 20 IV 1926](https://www.deutsche-digitale-bibliothek.de/newspaper/item/AGBYLKPBHE24BB3R7UBJOHHEEUHGMO7X?issuepage=25) · DE  
+   S. 25: koniec nadzoru. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
