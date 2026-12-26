@@ -196,13 +196,37 @@ Na początku sierpnia 1898 roku gazeta podała, że w szkole w Schönwerder j
 
 ### Sześćset owiec
 
-W 1903 roku majątek miał 892 hektary, 638 owiec, 105 sztuk bydła, 38 koni i parową gorzelnię. Prowadził go najpewniej zarządca wyznaczony przez sąd. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W czerwcu 1905 roku Karl Bauer kupił majątek Schönwerder za 466 500 marek. Wcześniej należał do prawnika nazwiskiem Calow. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) Gazeta napisała, że majątek leży koło Lipki. Najpewniej chodziło jednak o Skowarnki, bo rok później sprzedawała je pani Bauer. W październiku 1906 roku tutejsze dobra kupił od pani Bauer bank z Berlina. Takie banki dzieliły majątki na gospodarstwa. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) Tu do tego chyba nie doszło. W 1910 roku dwór miał tyle samo ziemi co przedtem. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+W 1903 roku majątek miał 892 hektary, 638 owiec, 105 sztuk bydła, 38 koni i parową gorzelnię. Prowadził go najpewniej zarządca wyznaczony przez sąd. [41](https://archive.org/details/WestPrussia-AddressBooks/Westpreussisches%20Gueter-Adressbuch-%201903/page/n181/mode/1up) W czerwcu 1905 roku Karl Bauer kupił majątek Schönwerder za 466 500 marek. Wcześniej należał do prawnika nazwiskiem Calow. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2) Gazeta napisała, że majątek leży koło Lipki. Najpewniej chodziło jednak o Skowarnki, bo rok później sprzedawała je pani Bauer. Berlińska gazeta pisała o tym zakupie już w styczniu 1904 roku. Według niej Bauer kupił w powiecie człuchowskim majątek Schönwerder, około 2000 mórg, za 295 000 marek. [88](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XS6O3SQE436N3UGUKM3FFU7ZHP377HSU?issuepage=8) Dlaczego daty i ceny są różne, nie wiemy. W październiku 1906 roku tutejsze dobra kupił od pani Bauer bank z Berlina. Takie banki dzieliły majątki na gospodarstwa. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up) Tu do tego chyba nie doszło. W 1910 roku dwór miał tyle samo ziemi co przedtem. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
 
 Mieszkały na niej wtedy 143 osoby. Osiemnaście z nich mówiło po polsku. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up)
+
+### Dziesięć pokoi nad jeziorem
+
+Bank szukał kupca prawie dwa lata. W marcu 1907 roku miał Skowarnki na długiej liście majątków. Oferował 884 hektary z młynem i gorzelnią. [89](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRCPL4FMZWVRMGNV5XSWL6VV535PODLM?issuepage=33) W listopadzie ogłoszenie mówiło już tylko o 576 hektarach. Zachwalało dwór w starym parku nad jeziorem, z salą, dziesięcioma pokojami i wodociągiem. Były też buki, które miały do osiemdziesięciu lat, i jeziora pełne ryb. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6AQ7DBUWCRYKWTRWZEXB4GZRYZLSFTAK?issuepage=10)
+
+We wrześniu 1908 roku gazeta podała, że majątek kupił Paech, porucznik rezerwy. Dostał 2304 morgi, czyli niecałe 600 hektarów. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10) W grudniu 1910 roku pisał jednak o „swoim majątku” na 3600 mórg. [92](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=20) To znowu mniej więcej tyle, ile było na początku. Skąd wziął resztę ziemi, nie wiemy.
+
+W sierpniu 1913 roku gazeta podała, że majątek kupił Neitzke. Zapłacił 900 000 marek za 3000 mórg. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
 
 ### Dziewiętnaście nazwisk
 
 W indeksie list strat z I wojny światowej jest dziewiętnaście osób z dopiskiem Schönwerder w naszym powiecie. Przy czterech stoi, że nie żyją. [45](https://doi.org/10.5281/zenodo.18330751) Zwykle wpisywano miejsce urodzenia, więc część tych ludzi mogła mieszkać już gdzie indziej. Cały majątek liczył wtedy niecałe półtorej setki mieszkańców. [44](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n65/mode/1up) Samych list nie oglądaliśmy, tylko ich spis.
+
+### Kieszonkowe za żniwa
+
+Pod koniec wojny i zaraz po niej dwór w Skowarnkach stale szukał rąk do pracy. W sierpniu 1918 roku potrzebował fachowca, który uporządkuje 200 mórg łąk nad rzeką. [94](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLIP2CDD7B2RG2Q3YDEKU747ASWOLNU3?issuepage=6) We wrześniu szukał pługa parowego, żeby zaorać około 1000 mórg. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) W styczniu 1919 roku chciał zatrudnić przodownika z całą grupą: dwadzieścia dziewcząt, sześciu mężczyzn i czterech chłopaków. [96](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XCG2WDSL26F6DM7Q5D6PKCXCUUCR3B4?issuepage=4)
+
+W lipcu 1919 roku ukazało się ogłoszenie „Landaufenthalt”, czyli „Pobyt na wsi”. Dziesięcioro młodych ludzi miało przyjechać na osiem tygodni do żniw. Dwór dawał jedzenie, nocleg i 50 marek kieszonkowego miesięcznie. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7) Czy ktoś się zgłosił, nie wiemy.
+
+![„Landaufenthalt”](assets/u_praca1919.webp)
+
+Po polsku: pobyt na wsi. Dwór szuka dziesięciorga młodych ludzi do żniw, na osiem tygodni. Schönwerder to Skowarnki. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
+
+### Kto tu rządził?
+
+Kto był wtedy właścicielem, trudno powiedzieć. W 1918 roku ogłoszenie podpisał „zarząd dóbr Kaestnera”. [95](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) We wrześniu 1920 roku mieszkali tu Hans Meng, rotmistrz w stanie spoczynku, i jego żona Käthe. Właśnie urodził im się syn. [98](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) W marcu 1927 roku podpis brzmiał już „zarząd dóbr Kefersteina”. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
+
+Majątek miał wtedy 3600 mórg, około 900 hektarów. Szukał młodego człowieka, który chciał się uczyć gospodarowania. Taki uczeń zwykle nie dostawał pensji, tylko sam płacił za utrzymanie. Ile, miano dopiero uzgodnić. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
 ### Żuraw i czarny bocian
 
@@ -333,6 +357,16 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1905** — Karl Bauer kupuje majątek, najpewniej ten. [75](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77549598/page/n2)
 
 **X 1906** — Dobra kupuje bank z Berlina. [43](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77592429/page/n1/mode/1up)
+
+**XI 1907** — Bank ogłasza sprzedaż majątku z dworem nad jeziorem. [90](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6AQ7DBUWCRYKWTRWZEXB4GZRYZLSFTAK?issuepage=10)
+
+**IX 1908** — Gazeta podaje, że majątek kupił porucznik Paech. [91](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10)
+
+**VIII 1913** — Gazeta podaje, że Neitzke kupił majątek za 900 000 marek. [93](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21)
+
+**VII 1919** — Dwór szuka dziesięciorga młodych ludzi do żniw. [97](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7)
+
+**III 1927** — Zarząd Kefersteina szuka praktykanta. [99](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8)
 
 **1938** — Opis doliny Szczyry z żurawiem i czarnym bocianem. [48](https://archive.org/details/dlibra.bibliotekaelblaska.pl.1938_300.164062574)
 
@@ -807,6 +841,42 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 87. [Osada Skowarnki w liczbach, polskawliczbach.pl](https://www.polskawliczbach.pl/osada_Skowarnki) · PL  
    Spis powszechny 2002: 196 mieszkańców, 55 gospodarstw domowych, w tym 18 liczących pięć osób lub więcej. — Opracowanie wtórne · odczyt XII 2026
+
+88. [„Norddeutsche allgemeine Zeitung”, 27 I 1904](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XS6O3SQE436N3UGUKM3FFU7ZHP377HSU?issuepage=8) · DE  
+   S. 8: Bauer kupił Schönwerder w powiecie człuchowskim za 295 000 marek — Odczyt ze skanu · XII 2026
+
+89. [„Berliner Börsen-Zeitung”, 9 III 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/FRCPL4FMZWVRMGNV5XSWL6VV535PODLM?issuepage=33) · DE  
+   S. 33: lista majątków banku Landbank, numer 229: Schönwerder, 884 hektary — Odczyt ze skanu · XII 2026
+
+90. [„Deutsche Tageszeitung”, 10 XI 1907](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6AQ7DBUWCRYKWTRWZEXB4GZRYZLSFTAK?issuepage=10) · DE  
+   S. 10: ogłoszenie o sprzedaży majątku Schönwerder, 576 hektarów — Odczyt ze skanu · XII 2026
+
+91. [„Berliner Börsen-Zeitung”, 2 IX 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/NNVFA2FKJTXQLS7HBADCMFRCKWYN6ZOI?issuepage=10) · DE  
+   S. 10: Landbank sprzedał majątek porucznikowi rezerwy Paechowi — Odczyt ze skanu · XII 2026
+
+92. [„Deutsche Tageszeitung”, 31 XII 1910](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4WBUW6NCOUT4AQNFW6BEZDKYT57W6ENW?issuepage=20) · DE  
+   S. 20: ogłoszenie Paecha z wielkością majątku — Odczyt ze skanu · XII 2026
+
+93. [„Berliner Tageblatt”, 27 VIII 1913](https://www.deutsche-digitale-bibliothek.de/newspaper/item/R2HGROBE7APHBZTTGBVC6GWDQ5MSB63H?issuepage=21) · DE  
+   S. 21: Neitzke kupił majątek za 900 000 marek — Odczyt ze skanu · XII 2026
+
+94. [„Deutsche Tageszeitung”, 7 VIII 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GLIP2CDD7B2RG2Q3YDEKU747ASWOLNU3?issuepage=6) · DE  
+   S. 6: ogłoszenie: majątek szuka łąkarza — Odczyt ze skanu · XII 2026
+
+95. [„Deutsche Tageszeitung”, 6 IX 1918](https://www.deutsche-digitale-bibliothek.de/newspaper/item/U4FFDO2L243JCO2IRH3EXAHOY7GJONYD?issuepage=9) · DE  
+   S. 9: ogłoszenie zarządu Kaestnera: pług parowy na 1000 mórg — Odczyt ze skanu · XII 2026
+
+96. [„Deutsche Tageszeitung”, 24 I 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/5XCG2WDSL26F6DM7Q5D6PKCXCUUCR3B4?issuepage=4) · DE  
+   S. 4: ogłoszenie: przodownik z trzydziestoma ludźmi — Odczyt ze skanu · XII 2026
+
+97. [„Deutsche Tageszeitung”, 16 VII 1919](https://www.deutsche-digitale-bibliothek.de/newspaper/item/GJCJSFPYGJNIIWNUUFEHK22NV2NUT6DQ?issuepage=7) · DE  
+   S. 7: ogłoszenie „Landaufenthalt”: dziesięcioro młodych do żniw — Odczyt ze skanu · XII 2026
+
+98. [„Deutsche Tageszeitung”, 22 IX 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/EPXYW723G5YA7CHZBLMDET3GPKNIEO4P?issuepage=4) · DE  
+   S. 4: Hans Meng i jego żona donoszą o narodzinach syna — Odczyt ze skanu · XII 2026
+
+99. [„Merseburger Tageblatt”, 4 III 1927](https://www.deutsche-digitale-bibliothek.de/newspaper/item/WYERFRDWW65VOJLWA6HNK573FP2YSA7K?issuepage=8) · DE  
+   S. 8: ogłoszenie zarządu Kefersteina: majątek szuka praktykanta. To samo ogłoszenie: „Saale-Zeitung”, 5 III 1927 — Odczyt tekstu maszynowego · XII 2026
 
 ## O opracowaniu
 
