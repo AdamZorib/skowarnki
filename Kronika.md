@@ -20,6 +20,8 @@ Notatka o monecie: „znaleziona w Schönwerder, w powiecie człuchowskim, na
 
 24 września 1356 roku w [Człuchowie](https://adamzorib.github.io/czluchow/) wielki mistrz krzyżacki Winrich von Kniprode dał te dobra Mikołajowi Soldanowi. W dokumencie stoi Nyclaus Soldans, „nasz wierny”. Dostał 34 [łany](https://adamzorib.github.io/czarne/slownik.html#lan). Miał za to stawać na wojnę jako jeden zbrojny w pancerzu z płyt. Miał też pomagać, gdy zakon budował zamki, i wtedy, gdy je burzył. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-58)
+
 Zwykłej opłaty od pługa nie płacił. Mistrz zauważył, że majątek „ma dużo wrzosowisk”. Wystarczyło mu dwadzieścia korców owsa rocznie na świętego Marcina. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Słowo „heyde” z dokumentu może też znaczyć suchy bór.
 
 ![Dokument dla Soldana](assets/nadanie1356.webp)
@@ -32,6 +34,8 @@ W spisie z 1570 roku wieś ma tylko 24 łany. Tyle samo podaje indeks do wyda
 
 Majątek Soldana leżał nad wodą, ale jedno jezioro miał kto inny. Należało do rycerza Pawła Stangego ze [Strzeczony](https://adamzorib.github.io/strzeczona/). 27 sierpnia 1357 roku komtur potwierdził, że Stange sprzedał je Soldanowi, za zgodą i radą swojej żony Katarzyny. Jezioro nazywało się wtedy Tirzebeczin. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Które to z dwóch dzisiejszych jezior, nie wiemy.
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-66)
+
 ![Tirzebeczin](assets/jezioro1357.webp)
 
 Dokument komtura Henryka von Thaba w druku z 1921 roku. W szóstym wierszu pod nagłówkiem nazwa jeziora, w siódmym słowo „vorkouft”, czyli sprzedał. [4](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -39,6 +43,8 @@ Dokument komtura Henryka von Thaba w druku z 1921 roku. W szóstym wierszu p
 ### Prośba o spalony młyn
 
 W 1445 roku gospodarzył tu Lorentcz. 1 czerwca jego sprawę załatwił sam wielki mistrz Konrad von Erlichshausen. Lorentcz przyszedł do niego „z pilnymi, pokornymi prośbami”. Chodziło o miejsce po młynie w jego własnej wsi. Zakon dał je kiedyś komu innemu. W ostatnich wojnach młyn spłonął i od dawna stało tam pustkowie. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-181)
 
 Lorentcz dostał miejsce za wierną służbę. Mógł zbudować młyn o jednym kole i nic za niego nie płacić, ale tylko do śmierci. Potem młyn wracał do zakonu. [5](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -171,6 +177,16 @@ Dwór albo młyn w Skowarnkach miał prawo paść zwierzęta w lasach królews
 Potem poszedł nad inne jeziora, w stronę Krzemieniewa. Zobaczył tam młody las pełen ciekawych roślin. „Te młodniki to pod względem botanicznym najlepsze, co tu widziałem!”, zanotował. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) Była to jedna z jego ostatnich wypraw. Zmarł 18 września, a notatki opracował kto inny. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101) [69](https://de.wikipedia.org/wiki/Robert_Caspary)
 
 W 1891 roku opisano jeszcze jedno jezioro przy wsi, Barschsee, czyli Okoniowe. Miało pięć hektarów i sześć metrów głębokości. Leżało w sosnowym lesie i należało do państwa. Rosły w nim żółte grążele, a oprócz okoni żyły szczupaki, liny, karasie i raki. [71](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n131)
+
+### Pękła lina od sieci
+
+W niedzielę 24 czerwca 1888 roku trzej ludzie z majątku wypłynęli łodzią na ryby: gorzelnik, ogrodnik i robotnik dniówkowy. Pękła lina od sieci. Robotnik wychylił się, żeby ją złapać, i wpadł głową w dół do jeziora. Dwaj pozostali chcieli go wyciągnąć. Wtedy łódź się przewróciła. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_152_153739/page/n1)
+
+Ogrodnik umiał pływać. Gazeta napisała, że pewnie by się uratował, ale chwycił go tonący gorzelnik. Utonęli wszyscy trzej. Każdy miał rodzinę. Tylko gorzelnik zostawił swoją w dobrych warunkach. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_152_153739/page/n1) Nazwisk gazeta nie podała. Nie wiemy też, które to było jezioro.
+
+![Wypadek na jeziorze](assets/u_lina1888.webp)
+
+„Unglücksfall”, czyli nieszczęśliwy wypadek w majątku Schönwerder, dziś w Skowarnkach. Wiadomość z 27 czerwca 1888 roku. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_152_153739/page/n1)
 
 ### Zaginiony robotnik Böse
 
@@ -360,6 +376,10 @@ Dawna szkoła w Skowarnkach. Kto i kiedy zrobił zdjęcie, nie wiemy. Wikimedi
 
 W jeziorach Czarnowo Duże i Czarnowo Małe żyje różanka, mała ryba pod ochroną. [63](https://bip.debrzno.pl/200.html?file=3787) Jesienią 2009 roku słupski okręg Polskiego Związku Wędkarskiego wygrał przetarg na jezioro przy Skowarnkach. Gazeta nazwała je Ostrów Duży. Od 1 grudnia mogli tam łowić członkowie związku. [64](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82466)
 
+Strona gminy opisuje przy Skowarnkach dwa jeziora, Wielkie i Małe. Małe leży w samej wsi. Z Wielkim łączy je sztuczny przepływ. Woda stoi w nich na różnej wysokości, więc przegrodzono go tamami. W Małym rosną w jednym miejscu białe grzybienie, czyli lilie wodne. Bywa w nim przyducha: w wodzie brakuje tlenu i ryby się duszą. Strona gminy podaje, że ostatni raz było tak w 1985 roku. [132](https://debrzno.pl/czas-wolny/jeziora-i-rzeki/)
+
+W Skowarnkach rośnie też dąb o obwodzie 450 centymetrów. 31 sierpnia 2000 roku radni uznali go za pomnik przyrody. [133](https://debrzno.pl/czas-wolny/pomniki-przyrody/)
+
 W 2002 roku spis naliczył tu 196 osób w 55 gospodarstwach domowych. W osiemnastu z nich mieszkało pięć osób albo więcej. [89](https://www.polskawliczbach.pl/osada_Skowarnki) W 2021 roku w Skowarnkach mieszkały 184 osoby. [66](https://pl.wikipedia.org/wiki/Skowarnki)
 
 ## Kalendarium
@@ -407,6 +427,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1887** — Robert Krause uczy 42 dzieci. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n91/mode/1up)
 
 **15 VIII 1887** — Caspary znajduje mieszańca rzepików. [34](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=101)
+
+**24 VI 1888** — Trzej ludzie z majątku toną w jeziorze. [131](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_152_153739/page/n1)
 
 **1 V 1889** — Robotnicy znajdują w jeziorze ciało Bösego. [35](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81690649/page/n1/mode/1up)
 
@@ -457,6 +479,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **XII 1987** — Gazeta pisze o nowym sklepie na osiedlu PGR. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3848)
 
 **1999** — Skowarnki mają własne sołectwo. [63](https://bip.debrzno.pl/200.html?file=3787)
+
+**31 VIII 2000** — Dąb zostaje pomnikiem przyrody. [133](https://debrzno.pl/czas-wolny/pomniki-przyrody/)
 
 **wiosna 2003** — Spór o program odnowy wsi. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74549)
 
@@ -1047,6 +1071,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 130. [„Die Presse”, Toruń, nr 180, VIII 1917](https://archive.org/details/kpbc.umk.pl.KM_01427_1917_II_180_170168/page/n5) · DE  
    Wiadomość z Czarnego z 1 sierpnia: Neitzke sprzedaje Schönwerder. — Odczyt ze skanu · XII 2026
 
+131. [„Thorner Presse”, nr 152, 1888](https://archive.org/details/kpbc.umk.pl.KM_01427_1888_152_153739/page/n1) · DE  
+   S. 2, wiadomość z Debrzna z 27 czerwca: trzej ludzie z majątku Schönwerder, półtorej mili od miasta, utonęli przy łowieniu ryb. — Odczyt ze skanu · XII 2026
+
+132. [Gmina Debrzno, strona o jeziorach i rzekach](https://debrzno.pl/czas-wolny/jeziora-i-rzeki/) · PL  
+   Małe i duże jezioro w Skowarnkach: tamy, grzybienie, przyducha w 1985 roku. — Strona internetowa · XII 2026
+
+133. [Gmina Debrzno, strona o pomnikach przyrody](https://debrzno.pl/czas-wolny/pomniki-przyrody/) · PL  
+   Dąb w Skowarnkach, obwód 450 centymetrów, uchwała z 31 sierpnia 2000 roku. — Strona internetowa · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Artykuły z gazet po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1928–1946 wiemy bardzo mało. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty łacińskie i niemieckie omówiono po polsku. Artykuły z gazet po 1945 roku i część starszych druków czytaliśmy z tekstu rozpoznanego maszynowo, dlatego mogą zawierać błędy. O latach 1928–1946 wiemy bardzo mało. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Skowarnek, w: Ziemia Czarne, https://adamzorib.github.io/skowarnki/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
