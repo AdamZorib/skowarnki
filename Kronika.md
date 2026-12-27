@@ -519,7 +519,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Mikołaj Soldan** — dostał majątek w 1356 roku
 
-**Paweł Stange i Katarzyna** — sprzedali jezioro w 1357 roku
+**Paweł Stange i Katarzyna** — rycerz sprzedał jezioro w 1357 roku, żona dała zgodę
 
 **Lorentcz** — prosił o spalony młyn, 1445 rok
 
