@@ -86,7 +86,7 @@ Po Ciecholewskich wieś wzięli Kleistowie. [8](https://polona.pl/preview/19815c
 
 ### Ucieczka do Barwic
 
-W styczniu 1807 roku Prusy przegrywały wojnę z Napoleonem. Od strony Czarnego nadchodziło polskie wojsko. Pan von Versen ze Skowarnek uciekł przez Szczecinek do Barwic. Razem z nim dotarł tam pan von Brun. 30 stycznia przynieśli wiadomość, że Polacy są już w Czarnem i chcą wejść na Pomorze. [16](https://www.digitale-sammlungen.de/de/view/bsb11575325?page=80)
+W styczniu 1807 roku Prusy przegrywały wojnę z Napoleonem. Od strony Czarnego nadchodziło polskie wojsko. Pan von Versen ze Skowarnek uciekł przez Szczecinek do Barwic. Razem z nim dotarł tam pan von Brun. 30 stycznia przynieśli wiadomość, że Polacy są już w Czarnem i chcą wejść na Pomorze. [16](https://www.digitale-sammlungen.de/de/view/bsb11575325?page=80) Była prawdziwa. [Generał Łubieński](https://adamzorib.github.io/czarne/miasto/#piki1807) wszedł tam dzień wcześniej.
 
 Kilka dni później do Barwic uciekali już następni. Stary kapitan von Lembcke szedł przez las nocą, wpadł do wody i zranił nogę. Burmistrz Hollatz i tak kazał mu odejść, tak jak wszystkim uciekinierom. Mieszczanom zabronił ich przyjmować, choćby na krótko. [16](https://www.digitale-sammlungen.de/de/view/bsb11575325?page=80) Czy von Versen jeszcze tam był, nie wiemy. Majątku nie stracił.
 
